@@ -8,6 +8,8 @@ kind: "guide"
 title: "Terjemahan otomatis Telegram"
 description: "Ikuti grup asing tanpa mengubah bahasa pesan pribadi."
 steps:
-  - "Di Pengaturan → Terjemahan, aktifkan terjemahan otomatis dan periksa pengaturan di grup."
-  - "Cocokkan nama, alamat, dan tanggal dengan teks asli."
+  - "Di Pengaturan → Terjemahan pilih bahasa tujuan dan aktifkan terjemahan otomatis."
+  - "Buka Terjemahan di menu grup dan cek terjemahan otomatis untuk obrolan ini."
+  - "Cocokkan nama, tanggal dan tempat pertemuan dengan teks asli."
+tip: "Cek bahasa yang dikecualikan dan pengaturan grup. Menu terjemahan tidak muncul di obrolan rahasia."
 ---

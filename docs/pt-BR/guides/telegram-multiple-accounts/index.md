@@ -8,7 +8,8 @@ kind: "guide"
 title: "Várias contas do Telegram"
 description: "Separe trabalho e lazer sem sair da conta."
 steps:
-  - "No perfil, toque em Adicionar conta e entre com outro número."
-  - "Confira o perfil antes de enviar."
-  - "Para organizar assuntos na mesma conta, use pastas."
+  - "No perfil, toque em Adicionar conta."
+  - "Entre com o segundo número e selecione o perfil na lista."
+  - "Confira a foto do perfil e abra o grupo certo antes de enviar."
+tip: "Para separar assuntos da mesma conta, use pastas de conversas."
 ---

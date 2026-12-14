@@ -11,12 +11,12 @@
     <div data-group>
       <h2>{{ ui.features }}</h2>
       <nav class="catalog">
-        {% assign topics = 'client,assistant,summaries,translation,accounts' | split: ',' %}
-        {% assign icons = 'globe,spark,notes,translate,people' | split: ',' %}
+        {% assign topics = 'client,accounts,translation,summaries,assistant' | split: ',' %}
+        {% assign icons = 'globe,people,translate,notes,spark' | split: ',' %}
         {% assign articles = site.pages | where: 'lang', page.lang %}
         {% for topic in topics %}
           {% assign article = articles | where: 'view', topic | first %}
-          <a href="{{ t.root }}{{ site.data.routes[topic] }}" data-match="{{ topic }} {{ article.steps | join: ' ' | escape }} {{ article.detail | escape }}">
+          <a href="{{ t.root }}{{ site.data.routes[topic] }}" data-match="{{ topic }} {{ article.steps | join: ' ' | escape }} {{ article.tip | escape }}">
             <svg class="icon tile" aria-hidden="true"><use href="#{{ icons[forloop.index0] }}"/></svg>
             <div><strong>{{ article.title | escape }}</strong><span>{{ article.description | escape }}</span></div>
             <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg>

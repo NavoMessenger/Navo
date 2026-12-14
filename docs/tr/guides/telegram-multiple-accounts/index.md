@@ -8,7 +8,8 @@ kind: "guide"
 title: "Birden fazla Telegram hesabı"
 description: "Çıkış yapmadan iş ve özel hayatı ayırın."
 steps:
-  - "Profilde Hesap ekle seçeneğiyle ikinci numaranızı kullanın."
-  - "Göndermeden önce hesabı kontrol edin."
-  - "Aynı hesapta konuları klasörlere ayırın."
+  - "Profilde Hesap ekle’yi seçin."
+  - "İkinci numaranızla giriş yapıp listeden profili seçin."
+  - "Göndermeden önce profil resmini kontrol edip doğru grubu açın."
+tip: "Aynı hesapta konuları ayırmak için sohbet klasörlerini kullanın."
 ---

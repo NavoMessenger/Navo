@@ -79,20 +79,29 @@
   });
   mobile.addEventListener?.('change', () => { if (menu.open) closePicker(); });
 
-  const switcher = document.querySelector('.switcher');
-  if (!switcher) return;
-  const buttons = [...switcher.querySelectorAll('button')];
-  function select(active) {
-    buttons.forEach(button => {
-      button.setAttribute('aria-pressed', String(button === active));
-      document.getElementById(button.getAttribute('aria-controls')).hidden = button !== active;
-    });
+  const directory = document.querySelector('.chapters details');
+  if (directory) {
+    const narrow = matchMedia('(max-width: 820px)');
+    const adapt = () => { directory.open = !narrow.matches; };
+    adapt();
+    narrow.addEventListener?.('change', adapt);
   }
-  buttons.forEach(button => button.addEventListener('click', () => select(button)));
-  select(buttons[0]);
-  switcher.hidden = false;
 
-  if (!window.HTMLDialogElement) return;
+  const switcher = document.querySelector('.switcher');
+  if (switcher) {
+    const buttons = [...switcher.querySelectorAll('button')];
+    function select(active) {
+      buttons.forEach(button => {
+        button.setAttribute('aria-pressed', String(button === active));
+        document.getElementById(button.getAttribute('aria-controls')).hidden = button !== active;
+      });
+    }
+    buttons.forEach(button => button.addEventListener('click', () => select(button)));
+    select(buttons[0]);
+    switcher.hidden = false;
+  }
+
+  if (!window.HTMLDialogElement || !document.querySelector('.home-shot__frame')) return;
   const viewer = document.createElement('dialog');
   viewer.className = 'zoom';
   viewer.innerHTML = '<form method="dialog"><button autofocus>×</button></form><img alt="">';

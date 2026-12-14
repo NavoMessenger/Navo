@@ -7,5 +7,9 @@ view: "client"
 kind: "guide"
 title: "Klien alternatif Telegram"
 description: "Coba cara lain mengikuti grup yang ramai dengan akun Anda."
-detail: "Navo menggunakan Flutter dan TDLib. Buka grup yang Anda kenal, lalu bandingkan terjemahan, folder, dan ringkasan opsional. Aplikasi resmi tetap bisa digunakan."
+steps:
+  - "Masuk dengan akun Telegram dan periksa profil di grup yang Anda kenal."
+  - "Atur obrolan dalam folder atau coba terjemahan di satu grup."
+  - "AI bersifat opsional. Tinjau kebijakan penyedia sebelum mengaktifkannya. Aplikasi resmi tetap bisa digunakan."
+tip: "Navo memakai Flutter dan TDLib. Baca kode sumber serta kebijakan privasi."
 ---

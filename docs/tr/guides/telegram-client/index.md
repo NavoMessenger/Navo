@@ -7,5 +7,9 @@ view: "client"
 kind: "guide"
 title: "Alternatif Telegram istemcisi"
 description: "Mevcut hesabınızla yoğun grupları takip etmenin farklı bir yolunu deneyin."
-detail: "Navo, Flutter ve TDLib kullanır. Bildiğiniz bir grupta çeviriyi, klasörleri ve isteğe bağlı özetleri karşılaştırın. Resmî uygulamayı da kullanabilirsiniz."
+steps:
+  - "Telegram hesabınızla giriş yapın ve tanıdık bir grupta profili kontrol edin."
+  - "Sohbetleri klasörlere ayırın veya bir grupta çeviriyi deneyin."
+  - "Yapay zekâ isteğe bağlıdır. Önce sağlayıcının koşullarını inceleyin. Resmî uygulamayı da kullanabilirsiniz."
+tip: "Navo, Flutter ve TDLib kullanır. Kaynak kodunu ve gizlilik politikasını inceleyin."
 ---

@@ -8,7 +8,8 @@ kind: "guide"
 title: "Ringkasan grup Telegram"
 description: "Mau melihat keputusan minggu ini atau pertanyaan yang belum dijawab?"
 steps:
-  - "Cek ringkasan pesan belum dibaca untuk melihat siapa yang menunggu."
-  - "Pilih 24 jam atau 7 hari untuk ringkasan grup."
-  - "Periksa pesan asli sebelum membagikan gambar."
+  - "Aktifkan asisten AI di Pengaturan dan pilih penyedia."
+  - "Buka ringkasan pesan belum dibaca dari menu obrolan. Saat ada 10 pesan atau lebih, pemberitahuan bisa muncul."
+  - "Pilih 24 jam atau 7 hari di ringkasan obrolan. Cek keputusan di pesan asli sebelum membagikan gambar."
+tip: "Sudah dibaca semua? Gunakan rentang waktu di ringkasan obrolan."
 ---

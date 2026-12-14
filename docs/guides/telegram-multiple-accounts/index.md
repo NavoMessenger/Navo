@@ -8,7 +8,8 @@ kind: "guide"
 title: "Multiple Telegram accounts"
 description: "Separate work from your weekend group without signing out."
 steps:
-  - "Open your profile, choose Add account and sign in with the second number."
-  - "Check the active profile before sending."
-  - "For two topics on the same account, use folders instead."
+  - "Open your profile and select Add account."
+  - "Sign in with your second number. Return to the account list and select the profile you want to use."
+  - "Before sending, check the avatar and open the intended group under that profile."
+tip: "Need to separate topics within one account? Group those conversations into chat folders instead."
 ---

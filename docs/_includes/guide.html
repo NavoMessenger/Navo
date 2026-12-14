@@ -1,16 +1,39 @@
-<article class="story">
-  <div class="story-inner">
-    <div class="story-text">
-      <nav class="trail">
-        <a href="{{ t.root }}">Navo</a> <span aria-hidden="true">/</span>
-        {% if page.kind == 'guide' %}
-        <a href="{{ t.root }}guides/">{{ t.guides }}</a>
-        {% else %}
-        <a href="{{ t.root }}download.html">{{ t.download }}</a>
-        {% endif %}
-      </nav>
-      <h1>{{ page.title | escape }}</h1>
-      <p class="intro">{{ page.description | escape }}</p>
+{% assign chapters = 'client,accounts,translation,summaries,assistant' | split: ',' %}
+{% assign marks = 'globe,people,translate,notes,spark' | split: ',' %}
+{% assign route = site.data.routes %}
+<div class="handbook">
+  <div class="book-inner">
+    <nav class="trail">
+      <a href="{{ t.root }}">Navo</a><span aria-hidden="true">/</span>
+      <a href="{{ t.root }}guides/">{{ t.guides }}</a><span aria-hidden="true">/</span>
+      <span>{% if page.kind == 'guide' %}{{ ui.features }}{% else %}{{ ui.install }}{% endif %}</span>
+    </nav>
+    <aside class="chapters">
+      <details open>
+        <summary>{{ ui.all }} <svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+        <nav>
+          <strong>{{ ui.features }}</strong>
+          {% for key in chapters %}
+            {% if key == page.view %}{% assign position = forloop.index0 %}{% endif %}
+            <a href="{{ t.root }}{{ route[key] }}"{% if key == page.view %} aria-current="page"{% endif %}>
+              <svg class="icon" aria-hidden="true"><use href="#{{ marks[forloop.index0] }}"/></svg>{{ ui[key] }}
+            </a>
+          {% endfor %}
+          <strong>{{ ui.install }}</strong>
+          {% for platform in site.data.packages %}
+            <a href="{{ t.root }}{{ route[platform.id] }}"{% if platform.id == page.view %} aria-current="page"{% endif %}>
+              <svg class="icon" aria-hidden="true"><use href="#os-logo-{{ platform.id }}"/></svg><bdi>{{ platform.name }}</bdi>
+            </a>
+          {% endfor %}
+          <a class="return" href="{{ t.root }}guides/"><svg class="icon" aria-hidden="true"><use href="#search"/></svg>{{ ui.searchGuide }}</a>
+        </nav>
+      </details>
+    </aside>
+    <article class="chapter">
+      <header>
+        <h1>{{ page.title | escape }}</h1>
+        <p>{{ page.description | escape }}</p>
+      </header>
       {% if page.kind == 'platform' %}
         {% for platform in site.data.packages %}
           {% if platform.id == page.view %}
@@ -18,64 +41,88 @@
           {% endif %}
         {% endfor %}
         <h2>{{ t.start }}</h2>
-      {% else %}
-        <h2>{{ t.how }}</h2>
-      {% endif %}
-      {% if page.steps %}
-      <ol class="instructions">
-        {% for step in page.steps %}<li>{{ step | escape }}</li>{% endfor %}
-      </ol>
-      {% else %}
-      <p>{{ page.detail | escape }}</p>
-      {% endif %}
-      {% if page.view == 'assistant' or page.view == 'summaries' %}
-        <p class="note">{{ t.aiNotice }} <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
-      {% endif %}
-      {% if page.view == 'client' %}
-        <p><a href="https://github.com/NavoMessenger/Navo-Client">GitHub · Navo-Client</a> · <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
-      {% endif %}
-      {% if page.kind == 'platform' %}
+        <p>{{ page.detail | escape }}</p>
+        {% if page.view == 'windows' %}
+          <dl class="files" dir="ltr">
+          {% for platform in site.data.packages %}{% if platform.id == 'windows' %}
+          {% for link in platform.links %}
+            <dt>{{ link.name }}</dt><dd><code data-filename="{{ link.asset }}">{{ link.url | split: '/' | last | replace: '%2B','+' }}</code></dd>
+          {% endfor %}
+          {% endif %}{% endfor %}
+          </dl>
+        {% else %}
+          <figure class="platform-view">
+            {% if page.view == 'macos' %}
+            <a class="home-shot__frame" href="/images/preview/macos/chat.webp"><img src="/images/preview/macos/chat.webp" alt="Navo · macOS · {{ t.chat }}" width="1586" height="992"></a>
+            {% else %}
+            <a class="home-shot__frame" href="/images/preview/mobile/chats.webp"><img src="/images/preview/mobile/chats.webp" alt="Navo · {{ t.phone }} · {{ t.chats }}" width="910" height="1729"></a>
+            {% endif %}
+            <figcaption>{{ ui.illustration }}</figcaption>
+          </figure>
+        {% endif %}
         <p><a href="{{ help }}support.html">{{ t.support }}</a> · <a href="https://github.com/NavoMessenger/Navo/releases">GitHub Releases</a></p>
       {% else %}
-        <a class="home-btn home-btn--primary" href="#download">{{ t.get }}</a>
-      {% endif %}
-    </div>
-    <div class="story-media">
-      {% if page.view == 'summaries' or page.view == 'translation' %}
-        <div class="story-demo">
-          <strong>🚲 {{ t.club }}</strong>
-          {% if page.view == 'translation' %}
-          {% assign original = site.data.product.en %}
-          {% if page.lang == 'en' %}{% assign original = site.data.product.es %}{% endif %}
-          <p dir="auto" lang="{{ original.lang }}">{{ original.example }}</p>
-          <details open>
-            <summary>{{ t.translate }}</summary>
-            <p>{{ t.example }}</p>
-          </details>
-          {% else %}
-          <p>{{ t.hook }}</p>
-          <details open>
-            <summary>{{ t.ai }}</summary>
-            <p>{{ t.example }}</p>
-          </details>
+        <h2>{{ t.how }}</h2>
+        <ol class="instructions">
+          {% for step in page.steps %}<li>{{ step | escape }}</li>{% endfor %}
+        </ol>
+        {% if page.view == 'summaries' or page.view == 'translation' or page.view == 'assistant' %}
+          <section class="conversation">
+            <header>
+              <strong>{% if page.view == 'assistant' %}Maya{% else %}🚲 {{ t.club }}{% endif %}</strong>
+              <span>{{ ui.example }}</span>
+            </header>
+            {% if page.view == 'translation' %}
+              {% assign original_lang = 'en' %}
+              {% if page.lang == 'en' %}{% assign original_lang = 'es' %}{% endif %}
+              <p dir="auto" lang="{{ original_lang }}">{{ site.data.ui[original_lang].sample }}</p>
+              {% assign answer = ui.sample %}{% assign label = t.translate %}
+            {% elsif page.view == 'summaries' %}
+              <p>{{ t.hook }}</p>
+              {% assign answer = t.example %}{% assign label = t.ai %}
+            {% else %}
+              <p>{{ ui.question }}</p>
+              {% assign answer = ui.reply %}{% assign label = ui.assistant %}
+            {% endif %}
+            <details open>
+              <summary><svg class="icon" aria-hidden="true"><use href="#{{ marks[position] }}"/></svg>{{ label }}<svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+              <p>{{ answer }}</p>
+            </details>
+          </section>
+        {% else %}
+          <figure class="chapter-view">
+            {% if page.view == 'accounts' %}
+              <a class="home-shot__frame" href="/images/preview/mobile/drawer.webp"><img width="910" height="1729" src="/images/preview/mobile/drawer.webp" alt="{{ ui.accounts }}"></a>
+              <a class="home-shot__frame" href="/images/preview/macos/drawer.webp"><img width="1586" height="992" src="/images/preview/macos/drawer.webp" alt="{{ ui.folders }}"></a>
+            {% else %}
+              <a class="home-shot__frame" href="/images/preview/mobile/chat.webp"><img width="909" height="1730" src="/images/preview/mobile/chat.webp" alt="{{ t.phone }} · {{ t.chat }}"></a>
+              <a class="home-shot__frame" href="/images/preview/macos/chat.webp"><img width="1586" height="992" src="/images/preview/macos/chat.webp" alt="macOS · {{ t.chat }}"></a>
+            {% endif %}
+            <figcaption>{{ ui.illustration }}</figcaption>
+          </figure>
+        {% endif %}
+        <aside class="chapter-tip">
+          <h2>{{ ui.check }}</h2>
+          <p>{{ page.tip | escape }}</p>
+          {% if page.view == 'assistant' or page.view == 'summaries' %}
+            <p>{{ t.aiNotice }} <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
+          {% elsif page.view == 'client' %}
+            <p><a href="https://github.com/NavoMessenger/Navo-Client">GitHub · Navo-Client</a> · <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
           {% endif %}
-        </div>
-      {% elsif page.view == 'macos' %}
-        <img class="story-desktop" src="/images/screenshots/macos/chat.png" alt="Navo · macOS · {{ t.chat }}" width="1280" height="933">
-      {% elsif page.view == 'windows' %}
-        <div class="story-demo" dir="ltr"><strong>Windows 10 / 11 · x64</strong>
-        {% for platform in site.data.packages %}{% if platform.id == 'windows' %}
-        {% for link in platform.links %}
-          <p><b>{{ link.name }}</b><br><code data-filename="{{ link.asset }}">{{ link.url | split: '/' | last | replace: '%2B','+' }}</code></p>
-        {% endfor %}
-        {% endif %}{% endfor %}
-        </div>
-      {% else %}
-        {% assign shot = 'chats' %}{% assign caption = t.chats %}
-        {% if page.view == 'accounts' %}{% assign shot = 'drawer' %}{% assign caption = t.profile %}{% endif %}
-        {% if page.view == 'assistant' %}{% assign shot = 'chat' %}{% assign caption = t.chat %}{% endif %}
-        <img class="story-phone" src="/images/screenshots/mobile/{{ shot }}.png" alt="Navo · {{ t.phone }} · {{ caption }}" width="720" height="1602">
+        </aside>
+        <nav class="turn-page">
+          {% if position > 0 %}
+            {% assign n = position | minus: 1 %}{% assign prev = chapters[n] %}
+            <a href="{{ t.root }}{{ route[prev] }}"><small>{{ ui.prev }}</small>{{ ui[prev] }}</a>
+          {% endif %}
+          {% if position < 4 %}
+            {% assign n = position | plus: 1 %}{% assign next = chapters[n] %}
+            <a href="{{ t.root }}{{ route[next] }}"><small>{{ ui.next }}</small>{{ ui[next] }}</a>
+          {% else %}
+            <a href="{{ t.root }}guides/"><small>{{ t.guides }}</small>{{ ui.all }}</a>
+          {% endif %}
+        </nav>
       {% endif %}
-    </div>
+    </article>
   </div>
-</article>
+</div>

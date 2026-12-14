@@ -8,6 +8,8 @@ kind: "guide"
 title: "Tradução automática no Telegram"
 description: "Leia um grupo estrangeiro e mantenha o idioma original nas conversas privadas."
 steps:
-  - "Em Configurações → Tradução, ative a tradução automática e confira a opção no grupo."
-  - "Compare nomes, endereços e datas com o original."
+  - "Em Configurações → Tradução, defina o idioma de destino e ative a tradução automática."
+  - "Abra Tradução no menu do grupo e confira a opção da conversa."
+  - "Compare nomes, datas e local de encontro com o original."
+tip: "Confira os idiomas excluídos e a opção do grupo. O menu de tradução não aparece em chats secretos."
 ---

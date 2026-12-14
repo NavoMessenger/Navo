@@ -8,6 +8,8 @@ kind: "guide"
 title: "Telegram AI assistant"
 description: "A friend asks if you can bring two bikes. Get a draft, then check the promise yourself."
 steps:
-  - "In Settings, enable the AI assistant, choose your provider and set replies to Suggest only."
-  - "In a private chat, edit the draft before sending it."
+  - "Open Settings → AI assistant. Enable it and select your provider and model."
+  - "In Private chat smart reply, choose Suggest only. This leaves the final send to you."
+  - "Open a private chat with a person. Review the proposed reply, correct any promises or numbers, then send it."
+tip: "No draft? Check that replies are enabled for this conversation. Avoid Auto-send if you want to review every reply."
 ---

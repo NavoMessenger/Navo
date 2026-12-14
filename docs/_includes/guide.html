@@ -4,7 +4,7 @@
       <nav class="trail">
         <a href="{{ t.root }}">Navo</a> <span aria-hidden="true">/</span>
         {% if page.kind == 'guide' %}
-        <a href="{{ t.root }}#guides">{{ t.guides }}</a>
+        <a href="{{ t.root }}guides/">{{ t.guides }}</a>
         {% else %}
         <a href="{{ t.root }}download.html">{{ t.download }}</a>
         {% endif %}
@@ -21,7 +21,13 @@
       {% else %}
         <h2>{{ t.how }}</h2>
       {% endif %}
+      {% if page.steps %}
+      <ol class="instructions">
+        {% for step in page.steps %}<li>{{ step | escape }}</li>{% endfor %}
+      </ol>
+      {% else %}
       <p>{{ page.detail | escape }}</p>
+      {% endif %}
       {% if page.view == 'assistant' or page.view == 'summaries' %}
         <p class="note">{{ t.aiNotice }} <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
       {% endif %}

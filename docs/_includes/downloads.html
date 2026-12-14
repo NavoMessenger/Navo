@@ -5,7 +5,7 @@
       <h1>{{ t.get }}</h1>
       <p>{{ t.title }}</p>
       {% elsif page.kind == "platform" %}
-      <h2>{{ t.title }}</h2>
+      <h2>{{ ui.choose }}</h2>
       {% else %}
       <h2>{{ t.get }}</h2>
       {% endif %}
@@ -14,8 +14,9 @@
       {% for platform in site.data.packages %}
       {% if platform.id == page.view %}{% continue %}{% endif %}
       <li id="{{ platform.id }}">
+        <span class="os-icon"><svg class="icon" aria-hidden="true"><use href="#os-logo-{{ platform.id }}"/></svg></span>
         <div>
-          <a class="home-platforms__name" href="{{ t.root }}{{ site.data.routes[platform.id] }}" dir="ltr">{{ platform.name }} ↗</a>
+          <a class="home-platforms__name" href="{{ t.root }}{{ site.data.routes[platform.id] }}" dir="ltr">{{ platform.name }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a>
           {% if page.view == 'download' %}<p>{{ t[platform.id] }}</p>{% endif %}
         </div>
         <div class="home-platforms__actions">

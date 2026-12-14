@@ -1,0 +1,27 @@
+<details class="languages">
+  <summary aria-label="{{ ui.language }} · {{ t.name }}">
+    <svg class="icon" aria-hidden="true"><use href="#globe"/></svg>
+    <span>{{ t.name }}</span>
+    <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+  </summary>
+  <div class="language-panel" data-filter>
+    <div class="panel-title"><strong>{{ ui.language }}</strong>
+      <button type="button" aria-label="{{ ui.close }}" class="dismiss" hidden>×</button>
+    </div>
+    <label class="finder" hidden>
+      <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+      <input type="search" placeholder="{{ ui.searchLang }}" aria-label="{{ ui.searchLang }}" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="language-grid">
+      {% for item in site.data.product %}
+        {% assign code = item[0] %}
+        <a data-match="{{ site.data.ui[code].aliases }} {{ item[0] }}" lang="{{ item[0] }}" hreflang="{{ item[0] }}"
+           href="{{ item[1].root }}{{ suffix }}"{% if item[0] == page.lang %} aria-current="page"{% endif %}>
+          <span dir="auto">{{ item[1].name }}</span>
+          {% if item[0] == page.lang %}<svg class="icon" aria-hidden="true"><use href="#check"/></svg>{% endif %}
+        </a>
+      {% endfor %}
+    </div>
+    <p role="status" hidden>{{ ui.empty }}</p>
+  </div>
+</details>

@@ -7,5 +7,7 @@ view: "assistant"
 kind: "guide"
 title: "Assistente de IA para Telegram"
 description: "Um amigo pede duas bicicletas. Confira o rascunho antes de prometer."
-detail: "Ative o assistente nas configurações, escolha o provedor e o modo de sugestões. Edite a resposta na conversa privada antes de enviar."
+steps:
+  - "Ative o assistente nas configurações, escolha o provedor e o modo de sugestões."
+  - "Edite a resposta na conversa privada antes de enviar."
 ---

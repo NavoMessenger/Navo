@@ -7,5 +7,8 @@ view: "accounts"
 kind: "guide"
 title: "Banyak akun Telegram"
 description: "Pisahkan urusan kerja dan hobi tanpa keluar dari akun."
-detail: "Di profil pilih Tambah akun dan masuk dengan nomor kedua. Cek profil sebelum mengirim pesan. Gunakan folder untuk topik berbeda di akun yang sama."
+steps:
+  - "Di profil pilih Tambah akun dan masuk dengan nomor kedua."
+  - "Cek profil sebelum mengirim pesan."
+  - "Gunakan folder untuk topik berbeda di akun yang sama."
 ---

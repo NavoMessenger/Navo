@@ -1,0 +1,8 @@
+---
+layout: product
+nav_exclude: true
+lang: ar
+permalink: /ar/guides/
+kind: library
+view: guides
+---

@@ -1,0 +1,42 @@
+<section class="intro-band">
+  <div class="intro-layout">
+    <div class="intro-copy">
+      <h1 dir="ltr">Navo <span>Messenger</span></h1>
+      <p class="subtitle">{{ t.title }}</p>
+      <p class="description">{{ t.lead }}</p>
+      <div class="stores">
+        <a href="https://play.google.com/store/apps/details?id=im.navo.app" data-action="play" dir="ltr"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Google Play</a>
+        <a href="https://apps.apple.com/app/id6809187469" data-action="appstore" dir="ltr"><svg class="icon" aria-hidden="true"><use href="#apple"/></svg>App Store</a>
+      </div>
+      <div class="other-os">
+        <a href="{{ t.root }}{{ site.data.routes.android }}"><svg class="icon" aria-hidden="true"><use href="#os-logo-android"/></svg>APK</a>
+        <a href="{{ t.root }}{{ site.data.routes.windows }}"><svg class="icon" aria-hidden="true"><use href="#os-logo-windows"/></svg>Windows</a>
+        <a href="{{ t.root }}{{ site.data.routes.macos }}"><svg class="icon" aria-hidden="true"><use href="#os-logo-macos"/></svg>macOS</a>
+      </div>
+    </div>
+    <div class="scene">
+      <svg class="flight" aria-hidden="true" viewBox="0 0 600 620">
+        <circle cx="307" cy="310" r="252" fill="#fff" opacity=".34"/>
+        <circle cx="307" cy="310" r="286" fill="none" stroke="#fff" stroke-width="2" opacity=".65"/>
+        <path d="M-12 316C40 274 140 188 70 163S54 264 175 178Q400 202 525 99" stroke="#4e9dfb" stroke-width="2.5" stroke-dasharray="6 9" stroke-linecap="round" fill="none"/>
+        <g transform="translate(492 28) rotate(9 50 50)">
+          <path fill="#2876f7" d="M0 51 104 0 83 99 44 73 31 90 27 62Z"/>
+          <path fill="#62b6ff" d="m0 51 104-51-77 62Z"/>
+          <path fill="#164ec2" d="m27 62 77-62-64 66-9 24Z"/>
+          <path fill="#fff" d="m27 62 70-56-58 60-8 24Z"/>
+        </g>
+      </svg>
+      <div class="mock">
+        <div class="status" aria-hidden="true" dir="ltr"><b>9:41</b><i></i><svg viewBox="0 0 50 14" width="50"><path d="M0 12V9h3v3zm5 0V6h3v6zm5 0V3h3v9zm5 0V0h3v12zm9-10h22v10H24zm24 3h2v4h-2z" fill="currentColor"/></svg></div>
+        <div class="club"><span aria-hidden="true">🚲</span>{{ t.club }}</div>
+        <img src="/images/ride.svg" width="420" height="328" fetchpriority="high" alt="">
+        <p class="question">{{ t.hook }}</p>
+        <div class="composer" aria-hidden="true"><span>＋</span><i></i><span>↑</span></div>
+      </div>
+      <a class="brief" href="{{ t.root }}{{ site.data.routes.summaries }}">
+        <strong><svg class="icon" aria-hidden="true"><use href="#spark"/></svg>{{ t.ai }}<svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></strong>
+        {{ t.example }}
+      </a>
+    </div>
+  </div>
+</section>

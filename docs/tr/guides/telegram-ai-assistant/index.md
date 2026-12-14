@@ -7,5 +7,7 @@ view: "assistant"
 kind: "guide"
 title: "Telegram için yapay zekâ asistanı"
 description: "Arkadaşınız iki bisiklet istiyor. Söz vermeden önce taslağı kontrol edin."
-detail: "Ayarlardan asistanı açın, sağlayıcıyı ve öneri modunu seçin. Özel sohbette taslağı düzenleyip kendiniz gönderin."
+steps:
+  - "Ayarlardan asistanı açın, sağlayıcıyı ve öneri modunu seçin."
+  - "Özel sohbette taslağı düzenleyip kendiniz gönderin."
 ---

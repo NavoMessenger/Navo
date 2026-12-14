@@ -7,5 +7,8 @@ view: "translation"
 kind: "guide"
 title: "Automatic chat translation in Telegram"
 description: "Keep up with a multilingual group without translating every conversation."
-detail: "Open Settings → Translation. Enable automatic translation, then check the switch inside the group. Compare names, addresses and dates with the original."
+steps:
+  - "Open Settings → Translation."
+  - "Enable automatic translation, then check the switch inside the group."
+  - "Compare names, addresses and dates with the original."
 ---

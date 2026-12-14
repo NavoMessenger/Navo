@@ -1,6 +1,6 @@
 <section class="reading" id="guides">
   <div class="home-section__inner">
-    <h2>{{ t.guides }}</h2>
+    <div class="section-title"><h2>{{ t.guides }}</h2><a href="{{ t.root }}guides/">{{ ui.all }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a></div>
     <nav class="reading-links">
       {% assign topics = 'assistant,translation,summaries,accounts,client' | split: ',' %}
       {% for topic in topics %}

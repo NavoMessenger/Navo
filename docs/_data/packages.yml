@@ -1,0 +1,30 @@
+- id: android
+  name: Android
+  links:
+    - name: Google Play
+      url: https://play.google.com/store/apps/details?id=im.navo.app
+    - name: APK · ARM64
+      asset: android
+      url: https://github.com/NavoMessenger/Navo/releases/download/4.3.3/navo-4.3.3%2B26102507-arm64-v8a-release.apk
+- id: ios
+  name: iOS · iPhone / iPad
+  links:
+    - name: App Store
+      url: https://apps.apple.com/app/id6809187469
+    - name: TestFlight
+      url: https://testflight.apple.com/join/mC3AXH8K
+- id: windows
+  name: Windows · x64
+  links:
+    - name: EXE
+      asset: windows
+      url: https://github.com/NavoMessenger/Navo/releases/download/4.2.1/navo-4.2.2%2B26092104-windows-setup.exe
+    - name: ZIP
+      asset: portable
+      url: https://github.com/NavoMessenger/Navo/releases/download/4.2.1/navo-4.2.2%2B26092104-windows.zip
+- id: macos
+  name: macOS · Apple Silicon
+  links:
+    - name: DMG
+      asset: macos
+      url: https://github.com/NavoMessenger/Navo/releases/download/4.3.3/navo-4.3.3%2B26102605-macos-arm64.dmg

@@ -41,6 +41,17 @@ footer_content: >-
   <a href="/terms.html">Terms</a> ·
   <a href="https://github.com/NavoMessenger/Navo">GitHub</a>
 
+exclude:
+  - DNS.md
+  - GITHUB_SETUP.md
+  - images/README.md
+
+defaults:
+  - scope:
+      path: "hiso/admin"
+    values:
+      sitemap: false
+
 # Serve Digital Asset Links for Android App Links (dotfolders are ignored by default).
 include:
   - .well-known

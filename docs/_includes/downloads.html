@@ -1,0 +1,31 @@
+<section class="home-section home-platforms" id="download">
+  <div class="home-section__inner">
+    <header class="home-section__header">
+      {% if page.view == 'download' %}
+      <h1>{{ t.get }}</h1>
+      <p>{{ t.title }}</p>
+      {% else %}
+      <h2>{{ t.get }}</h2>
+      {% endif %}
+    </header>
+    <ul class="home-platforms__list">
+      {% for platform in site.data.packages %}
+      <li id="{{ platform.id }}">
+        <div>
+          <strong class="home-platforms__name" dir="ltr">{{ platform.name }}</strong>
+          {% if page.view == 'download' %}<p>{{ t[platform.id] }}</p>{% endif %}
+        </div>
+        <div class="home-platforms__actions">
+          {% for link in platform.links %}
+          <a class="home-btn {% if forloop.first %}home-btn--primary{% else %}home-btn--secondary{% endif %}" href="{{ link.url }}"{% if link.asset %} data-release-platform="{{ link.asset }}"{% endif %}>{{ link.name }}</a>
+          {% endfor %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="home-platforms__more">
+      {% if page.view == 'index' %}<a href="{{ t.root }}download.html">{{ t.get }}</a> · {% endif %}
+      <a href="https://github.com/NavoMessenger/Navo/releases">GitHub Releases</a>
+    </p>
+  </div>
+</section>

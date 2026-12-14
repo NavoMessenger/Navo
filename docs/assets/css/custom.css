@@ -1679,3 +1679,51 @@ body.home *::after {
     flex: 1 1 auto;
   }
 }
+
+/* Localized product and installation pages */
+.languages { position: relative; }
+.languages summary { cursor: pointer; font-size: .9rem; }
+.languages div {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + .75rem);
+  background: white;
+  padding: .5rem;
+  border-radius: var(--navo-radius);
+  box-shadow: 0 12px 40px #0f172433;
+  max-height: 70vh;
+  overflow: auto;
+  width: 13rem;
+}
+.languages a { display: block; padding: .55rem .8rem; }
+.languages a:hover, .languages a[aria-current] { background: var(--navo-surface); }
+.product .home-hero__brand { font-size: clamp(2rem, 5vw, 4.1rem); line-height: 1.1; }
+.product .home-hero__content > * { max-width: 33rem; }
+.product .home-hero__lead { color: white; }
+.product .home-platforms__list li { scroll-margin-top: 5rem; }
+.product .home-platforms__list li > div:first-child { flex: 1 1 27rem; }
+.product .home-platforms__list p { margin: .35rem 0 0; color: #d5e0ee; }
+.product .home-platforms h1 { font-size: clamp(1.8rem, 5vw, 3rem); margin: 0; }
+.product .home-btn--primary { background: #175ccd; }
+.product .home-hero__content, .product .home-hero__visual, .product .home-hero__cta { animation: none; }
+.product .home-hero__atmosphere { background: linear-gradient(135deg, #0b3f9a, #1964cb); }
+@media (min-width: 900px) {
+  .product .home-hero::after { background: linear-gradient(90deg, #073787, #0844a4 38%, #0844a4e8 46%, transparent 65%); }
+  .product .home-hero__content > * { max-width: min(49%, 33rem); }
+  .product[dir="rtl"] .home-hero__content { direction: rtl; margin-inline-start: auto; }
+  .product[dir="rtl"] .home-hero__content > * { margin-inline-start: auto; text-align: right; }
+}
+@media (max-width: 700px) {
+  .product .home-nav__desktop-link { display: none; }
+  .product .home-nav__inner { padding-inline: .8rem; gap: .5rem; }
+  .product .home-nav__links { gap: .6rem; }
+  .product .home-hero { min-height: 0; }
+  .product .home-hero__content { padding-top: 2rem; }
+}
+
+.product .home-hero__cta { max-width: 24rem; }
+.product .home-hero__cta a { padding-inline: 1rem; }
+@media (max-width: 899px) {
+  .product .home-hero__visual img { width: 160%; max-height: none; margin-left: -55%; }
+  .product .home-hero__visual { direction: ltr; }
+}

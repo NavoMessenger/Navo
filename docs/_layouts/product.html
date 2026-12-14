@@ -8,6 +8,10 @@
   {% assign suffix = 'download.html' %}
   {% capture title %}{{ t.get }} · Android APK, iOS, Windows, macOS{% endcapture %}
   {% capture description %}{{ t.get }} · Google Play / APK ARM64 · iPhone / iPad (App Store) · Windows x64 (EXE, ZIP) · macOS (Apple Silicon DMG).{% endcapture %}
+{% elsif page.kind %}
+  {% assign suffix = site.data.routes[page.view] %}
+  {% capture title %}{{ page.title }}{% if page.kind == 'guide' %} | Navo Messenger{% endif %}{% endcapture %}
+  {% assign description = page.description %}
 {% endif %}
 {% assign url = page.url | absolute_url %}
 <!DOCTYPE html>
@@ -26,6 +30,19 @@
   <meta property="og:description" content="{{ description | escape }}">
   <meta property="og:url" content="{{ url }}">
   {% include head_custom.html %}
+  {% if page.kind == 'guide' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "inLanguage": {{ page.lang | jsonify }},
+    "url": {{ url | jsonify }},
+    "author": {"@type": "Organization", "name": "Navo Messenger"}
+  }
+  </script>
+  {% else %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,12 +56,15 @@
     "downloadUrl": "{{ t.root | append: 'download.html' | absolute_url }}"
   }
   </script>
+  {% endif %}
+  <script src="/assets/js/site-count.js" defer></script>
 </head>
-<body class="home product">
+<body class="home product" data-section="{{ page.view }}">
 <header class="home-nav">
   <div class="home-nav__inner">
     <a class="home-nav__brand" href="{{ t.root }}">Navo</a>
     <nav class="home-nav__links">
+      <a href="#guides" class="home-nav__desktop-link">{{ t.guides }}</a>
       <a href="{{ t.root }}download.html">{{ t.download }}</a>
       <a class="home-nav__desktop-link" href="{{ help }}support.html">{{ t.support }}</a>
       <details class="languages">
@@ -67,11 +87,11 @@
       <p class="home-hero__slogan">{{ t.title }}</p>
       <p class="home-hero__lead">{{ t.lead }}</p>
       <div class="home-hero__cta">
-        <a class="home-btn home-btn--secondary" href="https://play.google.com/store/apps/details?id=im.navo.app">Google Play</a>
-        <a class="home-btn home-btn--secondary" href="https://apps.apple.com/app/id6809187469">App Store</a>
-        <a class="home-btn home-btn--secondary" href="{{ t.root }}download.html#android">APK</a>
-        <a class="home-btn home-btn--secondary" href="{{ t.root }}download.html#windows">Windows</a>
-        <a class="home-btn home-btn--secondary" href="{{ t.root }}download.html#macos">macOS</a>
+        <a class="home-btn home-btn--secondary" data-action="play" href="https://play.google.com/store/apps/details?id=im.navo.app">Google Play</a>
+        <a class="home-btn home-btn--secondary" data-action="appstore" href="https://apps.apple.com/app/id6809187469">App Store</a>
+        <a class="home-btn home-btn--secondary" href="{{ t.root }}{{ site.data.routes.android }}">APK</a>
+        <a class="home-btn home-btn--secondary" href="{{ t.root }}{{ site.data.routes.windows }}">Windows</a>
+        <a class="home-btn home-btn--secondary" href="{{ t.root }}{{ site.data.routes.macos }}">macOS</a>
       </div>
     </div>
     <div class="home-hero__visual">
@@ -86,9 +106,9 @@
         <p>{{ t.example }}</p>
       </header>
       <div class="home-features__grid">
-        <article class="home-feature"><h3>{{ t.ai }}</h3><p>{{ t.summary }}</p></article>
-        <article class="home-feature"><h3>{{ t.translate }}</h3><p>{{ t.translation }}</p></article>
-        <article class="home-feature"><h3>{{ t.accounts }}</h3><p>{{ t.switching }}</p></article>
+        <article class="home-feature"><h3><a href="{{ t.root }}{{ site.data.routes.summaries }}">{{ t.ai }} ↗</a></h3><p>{{ t.summary }}</p></article>
+        <article class="home-feature"><h3><a href="{{ t.root }}{{ site.data.routes.translation }}">{{ t.translate }} ↗</a></h3><p>{{ t.translation }}</p></article>
+        <article class="home-feature"><h3><a href="{{ t.root }}{{ site.data.routes.accounts }}">{{ t.accounts }} ↗</a></h3><p>{{ t.switching }}</p></article>
         <article class="home-feature"><h3>{{ t.badges }}</h3><p>{{ t.badge }}</p></article>
       </div>
     </div>
@@ -122,7 +142,10 @@
     </div>
   </section>
   {% endif %}
+  {% if page.kind %}{% include guide.html %}{% endif %}
+  {% if page.view == 'index' %}{% include topics.html %}{% endif %}
   {% include downloads.html %}
+  {% unless page.view == 'index' %}{% include topics.html %}{% endunless %}
 </main>
 <footer class="home-footer" id="open-source">
   <div class="home-footer__inner">

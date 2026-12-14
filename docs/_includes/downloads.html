@@ -4,27 +4,28 @@
       {% if page.view == 'download' %}
       <h1>{{ t.get }}</h1>
       <p>{{ t.title }}</p>
+      {% elsif page.kind == "platform" %}
+      <h2>{{ t.title }}</h2>
       {% else %}
       <h2>{{ t.get }}</h2>
       {% endif %}
     </header>
     <ul class="home-platforms__list">
       {% for platform in site.data.packages %}
+      {% if platform.id == page.view %}{% continue %}{% endif %}
       <li id="{{ platform.id }}">
         <div>
-          <strong class="home-platforms__name" dir="ltr">{{ platform.name }}</strong>
+          <a class="home-platforms__name" href="{{ t.root }}{{ site.data.routes[platform.id] }}" dir="ltr">{{ platform.name }} ↗</a>
           {% if page.view == 'download' %}<p>{{ t[platform.id] }}</p>{% endif %}
         </div>
         <div class="home-platforms__actions">
-          {% for link in platform.links %}
-          <a class="home-btn {% if forloop.first %}home-btn--primary{% else %}home-btn--secondary{% endif %}" href="{{ link.url }}"{% if link.asset %} data-release-platform="{{ link.asset }}"{% endif %}>{{ link.name }}</a>
-          {% endfor %}
+          {% include package-links.html %}
         </div>
       </li>
       {% endfor %}
     </ul>
     <p class="home-platforms__more">
-      {% if page.view == 'index' %}<a href="{{ t.root }}download.html">{{ t.get }}</a> · {% endif %}
+      {% if page.view != 'download' %}<a href="{{ t.root }}download.html">{{ t.get }}</a> · {% endif %}
       <a href="https://github.com/NavoMessenger/Navo/releases">GitHub Releases</a>
     </p>
   </div>

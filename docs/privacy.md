@@ -7,7 +7,7 @@ nav_order: 4
 
 # Navo Privacy Policy
 
-**Last updated:** 12 September 2026
+**Last updated:** 15 December 2026
 
 [简体中文](zh-CN/privacy.html)
 
@@ -130,6 +130,10 @@ Availability depends on build configuration. These services are not described as
 | Sentry | May receive errors, crashes, stack traces, hang or memory-growth diagnostics, breadcrumbs, app version/build/channel, runtime, operating-system, and device information needed to diagnose faults. Navo configures `sendDefaultPii` as false and Dart transaction tracing sampling as zero, but those settings do not mean that an error event contains no personal or identifying technical information. See [Sentry's Privacy Policy](https://sentry.io/privacy/). |
 
 SDK retention is controlled by the applicable Navo project settings and provider terms. Navo does not promise a universal fixed retention period for these records.
+
+### Website visits and download clicks
+
+We use Supabase to count page views and the first download link clicked per page load. The aggregate table contains only UTC day, page category, page language, country code when available, event type and count. This counter sets no cookies, creates no visitor ID and stores no IP addresses, full URLs or messages in the table. The service provider may receive ordinary network request data when processing requests. The website skips this counter when the browser signals Do Not Track or Global Privacy Control. Clicks do not confirm installation.
 
 ## 8. Optional AI features
 

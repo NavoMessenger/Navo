@@ -1,0 +1,3 @@
+{% for link in platform.links %}
+<a class="home-btn {% if forloop.first %}home-btn--primary{% else %}home-btn--secondary{% endif %}" href="{{ link.url }}" data-action="{{ link.action }}"{% if link.asset %} data-release-platform="{{ link.asset }}"{% endif %}>{{ link.name }}</a>
+{% endfor %}

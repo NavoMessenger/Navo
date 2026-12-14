@@ -26,6 +26,8 @@
         if (match) {
           link.href = match.browser_download_url;
           link.title = match.name;
+          const label = document.querySelector('[data-filename="' + link.dataset.releasePlatform + '"]');
+          if (label) label.textContent = match.name;
         }
       });
     })

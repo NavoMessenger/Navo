@@ -1,0 +1,11 @@
+{
+  "assistant": "guides/telegram-ai-assistant/",
+  "translation": "guides/telegram-auto-translation/",
+  "summaries": "guides/telegram-chat-summary/",
+  "accounts": "guides/telegram-multiple-accounts/",
+  "client": "guides/telegram-client/",
+  "android": "download/android/",
+  "ios": "download/ios/",
+  "macos": "download/macos/",
+  "windows": "download/windows/"
+}

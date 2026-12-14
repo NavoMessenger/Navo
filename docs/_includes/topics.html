@@ -1,0 +1,14 @@
+<section class="reading" id="guides">
+  <div class="home-section__inner">
+    <h2>{{ t.guides }}</h2>
+    <nav class="reading-links">
+      {% assign topics = 'assistant,translation,summaries,accounts,client' | split: ',' %}
+      {% for topic in topics %}
+        {% unless topic == page.view %}
+        {% assign field = topic | append: 'Title' %}
+        <a href="{{ t.root }}{{ site.data.routes[topic] }}">{{ t[field] }} <span aria-hidden="true">↗</span></a>
+        {% endunless %}
+      {% endfor %}
+    </nav>
+  </div>
+</section>

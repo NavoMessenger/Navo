@@ -30,7 +30,16 @@
     "windows": "Run the x64 installer on Windows 10 or 11, or extract the ZIP before opening Navo.",
     "notice": "Navo is an independent client unaffiliated with Telegram. Features vary by version and platform.",
     "root": "/",
-    "get": "Download Navo Messenger"
+    "get": "Download Navo Messenger",
+    "guides": "Guides",
+    "how": "Try it",
+    "start": "Before you start",
+    "aiNotice": "Your provider may receive message excerpts. Leave AI off for sensitive chats.",
+    "assistantTitle": "Telegram AI assistant",
+    "translationTitle": "Automatic chat translation in Telegram",
+    "summariesTitle": "Telegram group summaries",
+    "accountsTitle": "Multiple Telegram accounts",
+    "clientTitle": "An alternative Telegram client"
   },
   "zh-CN": {
     "lang": "zh-CN",
@@ -63,7 +72,16 @@
     "windows": "在 Windows 10 或 11 上运行 x64 安装程序，或将 ZIP 完整解压后打开 Navo。",
     "notice": "Navo 是独立的第三方客户端，与 Telegram 无隶属关系。部分功能因平台和版本而异。",
     "root": "/zh-CN/",
-    "get": "下载 Navo Messenger"
+    "get": "下载 Navo Messenger",
+    "guides": "使用指南",
+    "how": "操作步骤",
+    "start": "开始前",
+    "aiNotice": "所选 AI 服务可能收到消息片段。涉及敏感内容时，请关闭 AI。",
+    "assistantTitle": "Telegram AI 助手与回复建议",
+    "translationTitle": "Telegram 聊天自动翻译",
+    "summariesTitle": "Telegram 群聊摘要与未读简报",
+    "accountsTitle": "Telegram 多账号管理",
+    "clientTitle": "第三方 Telegram 客户端怎么选"
   },
   "ru": {
     "lang": "ru",
@@ -96,7 +114,16 @@
     "windows": "В Windows 10 или 11 запустите установщик x64 или распакуйте ZIP и откройте Navo.",
     "notice": "Navo — независимый клиент, не связанный с Telegram. Функции зависят от платформы и версии.",
     "root": "/ru/",
-    "get": "Скачать Navo Messenger"
+    "get": "Скачать Navo Messenger",
+    "guides": "Руководства",
+    "how": "Как пользоваться",
+    "start": "Перед началом",
+    "aiNotice": "Провайдер может получить фрагменты сообщений. Отключите ИИ для конфиденциальных бесед.",
+    "assistantTitle": "ИИ-помощник для Telegram",
+    "translationTitle": "Автоперевод чатов Telegram",
+    "summariesTitle": "Сводка чата Telegram",
+    "accountsTitle": "Несколько аккаунтов Telegram",
+    "clientTitle": "Альтернативный клиент Telegram"
   },
   "es": {
     "lang": "es",
@@ -129,7 +156,16 @@
     "windows": "En Windows 10 u 11, ejecuta el instalador x64 o descomprime el ZIP antes de abrir Navo.",
     "notice": "Navo es un cliente independiente sin afiliación con Telegram. Las funciones varían según la plataforma y la versión.",
     "root": "/es/",
-    "get": "Descargar Navo Messenger"
+    "get": "Descargar Navo Messenger",
+    "guides": "Guías",
+    "how": "Cómo funciona",
+    "start": "Antes de empezar",
+    "aiNotice": "El proveedor puede recibir fragmentos de mensajes. Desactiva la IA en conversaciones sensibles.",
+    "assistantTitle": "Asistente de IA para Telegram",
+    "translationTitle": "Traducción automática en Telegram",
+    "summariesTitle": "Resúmenes de grupos de Telegram",
+    "accountsTitle": "Varias cuentas de Telegram",
+    "clientTitle": "Cliente alternativo de Telegram"
   },
   "pt-BR": {
     "lang": "pt-BR",
@@ -162,7 +198,16 @@
     "windows": "No Windows 10 ou 11, execute o instalador x64 ou extraia o ZIP antes de abrir o Navo.",
     "notice": "O Navo é um cliente independente sem vínculo com o Telegram. Os recursos variam conforme a plataforma e a versão.",
     "root": "/pt-BR/",
-    "get": "Baixar o Navo Messenger"
+    "get": "Baixar o Navo Messenger",
+    "guides": "Guias",
+    "how": "Como usar",
+    "start": "Antes de começar",
+    "aiNotice": "O provedor pode receber trechos das mensagens. Desative a IA em conversas sensíveis.",
+    "assistantTitle": "Assistente de IA para Telegram",
+    "translationTitle": "Tradução automática no Telegram",
+    "summariesTitle": "Resumo de grupos do Telegram",
+    "accountsTitle": "Várias contas do Telegram",
+    "clientTitle": "Cliente alternativo do Telegram"
   },
   "ar": {
     "lang": "ar",
@@ -195,7 +240,16 @@
     "windows": "شغّل مثبّت x64 على Windows 10 أو 11 أو فك ضغط ملف ZIP قبل فتح Navo.",
     "notice": "‏Navo عميل مستقل لا يتبع تيليجرام. تختلف المزايا حسب المنصة والإصدار.",
     "root": "/ar/",
-    "get": "تنزيل Navo Messenger"
+    "get": "تنزيل Navo Messenger",
+    "guides": "الأدلة",
+    "how": "طريقة الاستخدام",
+    "start": "قبل البدء",
+    "aiNotice": "قد يتلقى المزوّد مقتطفات من الرسائل. أوقف المساعد للمحادثات الحساسة.",
+    "assistantTitle": "مساعد الذكاء الاصطناعي لتيليجرام",
+    "translationTitle": "الترجمة التلقائية في تيليجرام",
+    "summariesTitle": "تلخيص مجموعات تيليجرام",
+    "accountsTitle": "حسابات تيليجرام متعددة",
+    "clientTitle": "عميل بديل لتيليجرام"
   },
   "fa": {
     "lang": "fa",
@@ -228,7 +282,16 @@
     "windows": "در ویندوز ۱۰ یا ۱۱ نصب‌کنندهٔ x64 را اجرا کنید یا پیش از باز کردن Navo فایل ZIP را استخراج کنید.",
     "notice": "ناوو کلاینتی مستقل است و وابسته به تلگرام نیست. امکانات به نسخه و پلتفرم بستگی دارد.",
     "root": "/fa/",
-    "get": "دانلود Navo Messenger"
+    "get": "دانلود Navo Messenger",
+    "guides": "راهنماها",
+    "how": "روش استفاده",
+    "start": "پیش از شروع",
+    "aiNotice": "ارائه‌دهنده ممکن است بخش‌هایی از پیام‌ها را دریافت کند. برای گفت‌وگوهای حساس دستیار را خاموش کنید.",
+    "assistantTitle": "دستیار هوش مصنوعی تلگرام",
+    "translationTitle": "ترجمهٔ خودکار تلگرام",
+    "summariesTitle": "خلاصهٔ گروه تلگرام",
+    "accountsTitle": "چند حساب تلگرام",
+    "clientTitle": "کلاینت جایگزین تلگرام"
   },
   "tr": {
     "lang": "tr",
@@ -261,7 +324,16 @@
     "windows": "Windows 10 veya 11’de x64 yükleyicisini çalıştırın ya da Navo’yu açmadan önce ZIP dosyasını çıkarın.",
     "notice": "Navo, Telegram ile bağlantısı olmayan bağımsız bir istemcidir. Özellikler platforma ve sürüme göre değişir.",
     "root": "/tr/",
-    "get": "Navo Messenger’ı indir"
+    "get": "Navo Messenger’ı indir",
+    "guides": "Rehberler",
+    "how": "Nasıl kullanılır?",
+    "start": "Başlamadan önce",
+    "aiNotice": "Sağlayıcı mesaj parçalarını alabilir. Hassas sohbetlerde asistanı kapatın.",
+    "assistantTitle": "Telegram için yapay zekâ asistanı",
+    "translationTitle": "Telegram sohbetlerinde otomatik çeviri",
+    "summariesTitle": "Telegram grup özetleri",
+    "accountsTitle": "Birden fazla Telegram hesabı",
+    "clientTitle": "Alternatif Telegram istemcisi"
   },
   "id": {
     "lang": "id",
@@ -294,7 +366,16 @@
     "windows": "Di Windows 10 atau 11, jalankan penginstal x64 atau ekstrak ZIP sebelum membuka Navo.",
     "notice": "Navo adalah klien independen yang tidak berafiliasi dengan Telegram. Fitur bergantung pada platform dan versi.",
     "root": "/id/",
-    "get": "Unduh Navo Messenger"
+    "get": "Unduh Navo Messenger",
+    "guides": "Panduan",
+    "how": "Cara menggunakan",
+    "start": "Sebelum memulai",
+    "aiNotice": "Penyedia dapat menerima cuplikan pesan. Matikan AI untuk percakapan sensitif.",
+    "assistantTitle": "Asisten AI untuk Telegram",
+    "translationTitle": "Terjemahan otomatis Telegram",
+    "summariesTitle": "Ringkasan grup Telegram",
+    "accountsTitle": "Banyak akun Telegram",
+    "clientTitle": "Klien alternatif Telegram"
   },
   "ja": {
     "lang": "ja",
@@ -327,6 +408,15 @@
     "windows": "Windows 10 または 11 で x64 インストーラーを実行するか、ZIP を展開して Navo を起動します。",
     "notice": "Navo は Telegram とは提携していない独立したクライアントです。機能は環境やバージョンによって異なります。",
     "root": "/ja/",
-    "get": "Navo Messenger をダウンロード"
+    "get": "Navo Messenger をダウンロード",
+    "guides": "ガイド",
+    "how": "使い方",
+    "start": "始める前に",
+    "aiNotice": "メッセージの一部がプロバイダーに送られる場合があります。機密性の高い会話では AI をオフにしてください。",
+    "assistantTitle": "Telegram の AI アシスタント",
+    "translationTitle": "Telegram チャットの自動翻訳",
+    "summariesTitle": "Telegram グループの要約",
+    "accountsTitle": "Telegram の複数アカウント",
+    "clientTitle": "Telegram の代替クライアント"
   }
 }

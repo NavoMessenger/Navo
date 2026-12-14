@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/images/banner.png" alt="Navo" width="720" />
-</p>
-
 # Navo
 
 [English](README.md) | **简体中文**
@@ -47,6 +43,23 @@
 
 > **免责声明** — Navo 是一个**独立、非官方**项目，**与 Telegram 无隶属、背书或关联关系**。"Telegram" 为其各自所有者的商标。请自行承担风险，并遵守 Telegram 的[服务条款](https://telegram.org/tos)与 [API 条款](https://core.telegram.org/api/terms)。
 
+## 手机与 macOS
+
+<p align="center">
+  <a href="docs/images/preview/mobile/chats.webp"><img src="docs/images/preview/mobile/chats.webp" width="23%" alt="Navo · 手机 · 聊天列表" /></a>
+  <a href="docs/images/preview/mobile/chat.webp"><img src="docs/images/preview/mobile/chat.webp" width="23%" alt="Navo · 手机 · 对话" /></a>
+  <a href="docs/images/preview/mobile/drawer.webp"><img src="docs/images/preview/mobile/drawer.webp" width="23%" alt="Navo · 手机 · 账号" /></a>
+  <a href="docs/images/preview/mobile/moments.webp"><img src="docs/images/preview/mobile/moments.webp" width="23%" alt="Navo · 手机 · 动态" /></a>
+</p>
+
+<p align="center">
+  <a href="docs/images/preview/macos/chat.webp"><img src="docs/images/preview/macos/chat.webp" width="31%" alt="Navo · macOS · 对话" /></a>
+  <a href="docs/images/preview/macos/drawer.webp"><img src="docs/images/preview/macos/drawer.webp" width="31%" alt="Navo · macOS · 聊天文件夹" /></a>
+  <a href="docs/images/preview/macos/moments.webp"><img src="docs/images/preview/macos/moments.webp" width="31%" alt="Navo · macOS · 动态" /></a>
+</p>
+
+<p align="center"><em>界面示意图，实际显示以应用为准。</em></p>
+
 ## 快速开始
 
 1. **Android** — 从 [Google Play](https://play.google.com/store/apps/details?id=im.navo.app) 安装，或从 [Latest Release](https://github.com/NavoMessenger/Navo/releases/latest) 下载 APK。
@@ -81,25 +94,6 @@ iOS 目前通过 [TestFlight](https://testflight.apple.com/join/mC3AXH8K) 提供
 - 一对一语音与视频通话
 - 浅色 / 深色主题，以及可自定义应用图标
 - 注重隐私的功能，如关键词屏蔽与举报工具
-
-## 截图
-
-### 手机
-
-<p align="center">
-  <img src="docs/images/screenshots/mobile/chats.png" width="200" alt="手机 — 消息列表" />
-  <img src="docs/images/screenshots/mobile/chat.png" width="200" alt="手机 — 会话" />
-  <img src="docs/images/screenshots/mobile/drawer.png" width="200" alt="手机 — 侧边栏与账号" />
-  <img src="docs/images/screenshots/mobile/moments.png" width="200" alt="手机 — 动态" />
-</p>
-
-### macOS
-
-<p align="center">
-  <img src="docs/images/screenshots/macos/chat.png" width="360" alt="macOS — 分栏会话" />
-  <img src="docs/images/screenshots/macos/drawer.png" width="360" alt="macOS — 侧边栏与账号" />
-  <img src="docs/images/screenshots/macos/moments.png" width="360" alt="macOS — 动态" />
-</p>
 
 ## 路线图
 

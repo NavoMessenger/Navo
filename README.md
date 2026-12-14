@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/images/banner.png" alt="Navo" width="720" />
-</p>
-
 # Navo
 
 **English** | [简体中文](README.zh-CN.md)
@@ -47,6 +43,23 @@ Choose your platform and install Navo in one click.
 
 > **Disclaimer** — Navo is an **independent, unofficial** project. It is **not affiliated with, endorsed by, or connected to Telegram**. "Telegram" is a trademark of its respective owner. Use at your own risk and in accordance with Telegram's [Terms of Service](https://telegram.org/tos) and [API Terms](https://core.telegram.org/api/terms).
 
+## Phone and macOS
+
+<p align="center">
+  <a href="docs/images/preview/mobile/chats.webp"><img src="docs/images/preview/mobile/chats.webp" width="23%" alt="Navo · Phone · Chats" /></a>
+  <a href="docs/images/preview/mobile/chat.webp"><img src="docs/images/preview/mobile/chat.webp" width="23%" alt="Navo · Phone · Conversation" /></a>
+  <a href="docs/images/preview/mobile/drawer.webp"><img src="docs/images/preview/mobile/drawer.webp" width="23%" alt="Navo · Phone · Accounts" /></a>
+  <a href="docs/images/preview/mobile/moments.webp"><img src="docs/images/preview/mobile/moments.webp" width="23%" alt="Navo · Phone · Moments" /></a>
+</p>
+
+<p align="center">
+  <a href="docs/images/preview/macos/chat.webp"><img src="docs/images/preview/macos/chat.webp" width="31%" alt="Navo · macOS · Conversation" /></a>
+  <a href="docs/images/preview/macos/drawer.webp"><img src="docs/images/preview/macos/drawer.webp" width="31%" alt="Navo · macOS · Chat folders" /></a>
+  <a href="docs/images/preview/macos/moments.webp"><img src="docs/images/preview/macos/moments.webp" width="31%" alt="Navo · macOS · Moments" /></a>
+</p>
+
+<p align="center"><em>Interface illustrations · The app may look different.</em></p>
+
 ## Quick start
 
 1. **Android** — Install from [Google Play](https://play.google.com/store/apps/details?id=im.navo.app), or grab the APK from [Latest Release](https://github.com/NavoMessenger/Navo/releases/latest).
@@ -81,25 +94,6 @@ Sign in with your existing Telegram account to message friends and groups in a c
 - One-to-one voice and video calls
 - Light and dark themes, plus customizable app icons
 - Privacy-minded controls such as keyword blocking and reporting tools
-
-## Screenshots
-
-### Phone
-
-<p align="center">
-  <img src="docs/images/screenshots/mobile/chats.png" width="200" alt="Phone — chat list" />
-  <img src="docs/images/screenshots/mobile/chat.png" width="200" alt="Phone — conversation" />
-  <img src="docs/images/screenshots/mobile/drawer.png" width="200" alt="Phone — profile drawer" />
-  <img src="docs/images/screenshots/mobile/moments.png" width="200" alt="Phone — moments feed" />
-</p>
-
-### macOS
-
-<p align="center">
-  <img src="docs/images/screenshots/macos/chat.png" width="360" alt="macOS — split view chat" />
-  <img src="docs/images/screenshots/macos/drawer.png" width="360" alt="macOS — profile drawer" />
-  <img src="docs/images/screenshots/macos/moments.png" width="360" alt="macOS — moments feed" />
-</p>
 
 ## Roadmap
 

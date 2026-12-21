@@ -32,8 +32,9 @@ def verify(site, routes):
     assert "noindex" in read_html(site, "/pass.html").select_one('meta[name="robots"]')["content"]
     assert ORIGIN + "/sitemap.xml" in (site / "robots.txt").read_text()
     articles = {slug for slug in routes.values() if slug.startswith("guides/") and slug != "guides/"}
-    assert len(articles) == 19
-    workflows = {"qr", "login", "notify", "cache", "media", "search", "saved", "schedule"}
+    assert len(articles) == 25
+    versioned = {"call", "screen", "export", "mini", "privacy", "share"}
+    workflows = versioned | {"qr", "login", "notify", "cache", "media", "search", "saved", "schedule"}
     assert {routes[k] for k in workflows} <= articles
     for lang, root in ROOTS.items():
         catalog = read_html(site, root + routes["guides"])
@@ -109,10 +110,16 @@ def verify(site, routes):
                 assert doc.select_one('a[href="mailto:support@navo.im"]'), path
             else:
                 assert entity["@type"] == "TechArticle" and entity["headline"] == entity["name"], path
+                assert entity["articleSection"] in [n.get_text(strip=True) for n in doc.select(".chapters strong")], path
+                if view in versioned:
+                    assert doc.select_one(".guide-version bdi").text == "Navo 4.3.4", path
+                    assert doc.select_one("article header p").get_text(strip=True) == desc, path
+                    if view in {"privacy", "share"}:
+                        assert doc.select_one('.chapter-tip a[href$="/privacy.html"]'), path
                 if view in workflows:
                     assert entity["datePublished"] <= entity["dateModified"], path
                     assert doc.select_one("#example p").get_text(strip=True), path
-                    if view in {"qr", "login", "notify", "cache", "saved", "schedule"}:
+                    if view in {"qr", "login", "notify", "cache", "saved", "schedule", "call", "screen", "mini"}:
                         assert entity["citation"] == doc.select_one(".sources a")["href"], path
                 assert entity["dateModified"].startswith(doc.time["datetime"]), path
                 assert schema[1]["@type"] == "BreadcrumbList", path

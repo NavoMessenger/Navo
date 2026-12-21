@@ -23,5 +23,11 @@
   "media": "guides/telegram-auto-download/",
   "search": "guides/telegram-search-messages/",
   "saved": "guides/telegram-saved-messages/",
-  "schedule": "guides/telegram-schedule-message/"
+  "schedule": "guides/telegram-schedule-message/",
+  "call": "guides/telegram-video-call/",
+  "screen": "guides/telegram-screen-sharing/",
+  "export": "guides/telegram-export-chat-history/",
+  "mini": "guides/telegram-mini-apps-desktop/",
+  "privacy": "guides/navo-ai-privacy/",
+  "share": "guides/telegram-summary-image/"
 }

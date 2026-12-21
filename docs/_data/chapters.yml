@@ -3,17 +3,23 @@
 - {view: language,    icon: globe,     group: basics,   related: [translation, fix]}
 - {view: qr,          icon: scan,      group: access,   related: [desktop, login, accounts], source: 'https://core.telegram.org/api/qr-login'}
 - {view: login,       icon: code,      group: access,   related: [qr, accounts], source: 'https://telegram.org/faq#login-and-sms'}
-- {view: notify,      icon: bell,      group: access,   related: [accounts, desktop, folders], source: 'https://telegram.org/faq#notification-problems'}
+- {view: notify,      icon: bell,      group: access,   related: [accounts, desktop, folders, call], source: 'https://telegram.org/faq#notification-problems'}
+- {view: call,        icon: camera,    group: calls,    related: [screen, notify, desktop], version: '4.3.4', source: 'https://telegram.org/blog/group-video-calls'}
+- {view: screen,      icon: present,   group: calls,    related: [call, windows, macos], version: '4.3.4', source: 'https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac', publisher: Apple}
 - {view: accounts,    icon: people,    group: organize, related: [desktop, login, notify, folders]}
-- {view: desktop,     icon: desktop,   group: organize, related: [qr, accounts, folders, windows, macos]}
+- {view: desktop,     icon: desktop,   group: organize, related: [qr, accounts, folders, mini, windows, macos]}
 - {view: folders,     icon: folder,    group: organize, related: [search, saved, accounts, desktop]}
-- {view: badge,       icon: badge,     group: organize, related: [accounts, schedule, summaries]}
-- {view: search,      icon: search,    group: messages, related: [saved, folders, summaries]}
-- {view: saved,       icon: bookmark,  group: messages, related: [search, schedule, cache], source: 'https://telegram.org/blog/new-saved-messages-and-9-more'}
+- {view: badge,       icon: badge,     group: organize, related: [accounts, schedule, summaries, share]}
+- {view: search,      icon: search,    group: messages, related: [saved, folders, summaries, export]}
+- {view: saved,       icon: bookmark,  group: messages, related: [search, schedule, cache, export], source: 'https://telegram.org/blog/new-saved-messages-and-9-more'}
 - {view: schedule,    icon: clock,     group: messages, related: [saved, search, notify], source: 'https://telegram.org/blog/scheduled-reminders-themes'}
 - {view: cache,       icon: storage,   group: storage,  related: [media, saved, search], source: 'https://telegram.org/blog/cache-and-stickers'}
 - {view: media,       icon: transfer,  group: storage,  related: [cache, search, accounts]}
-- {view: translation, icon: translate, group: reading,  related: [fix, language]}
+- {view: export,      icon: archive,   group: tools,    related: [search, cache, saved], version: '4.3.4'}
+- {view: mini,        icon: windows2,  group: tools,    related: [desktop, windows, macos], version: '4.3.4', source: 'https://telegram.org/tos/mini-apps'}
+- {view: translation, icon: translate, group: reading,  related: [fix, language, privacy]}
 - {view: fix,         icon: check,     group: reading,  related: [translation, language]}
-- {view: summaries,   icon: notes,     group: reading,  related: [assistant, search, saved, badge]}
-- {view: assistant,   icon: spark,     group: reading,  related: [summaries, schedule, translation]}
+- {view: summaries,   icon: notes,     group: reading,  related: [assistant, search, share, privacy]}
+- {view: assistant,   icon: spark,     group: reading,  related: [summaries, schedule, translation, privacy]}
+- {view: privacy,     icon: shield,    group: reading,  related: [assistant, summaries, translation], version: '4.3.4'}
+- {view: share,       icon: picture,   group: reading,  related: [summaries, badge, privacy], version: '4.3.4'}

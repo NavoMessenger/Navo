@@ -427,6 +427,9 @@ body:has(.language-sheet[open]) { overflow:hidden; }
 .worked { padding:1.3rem; background:var(--wash); border-radius:1.25rem; }
 .worked h2 { font-size:1.1rem; margin:0; }
 .worked p { color:var(--navo-ink); }
+.worked details { margin-block-start:.65rem; }
+.worked summary { cursor:pointer; color:var(--navo-blue-deep); padding-block:.55rem; font-weight:600; }
+.worked details p { margin-top:0; padding:1rem; background:var(--paper); border-radius:1rem; }
 .comparison table { width:100%; border-collapse:collapse; table-layout:fixed; font-size:.96rem; line-height:1.6; }
 .comparison th,.comparison td { text-align:start; padding:.8rem; vertical-align:top; }
 .comparison thead th { color:var(--navo-blue-deep); font-size:1.1rem; }

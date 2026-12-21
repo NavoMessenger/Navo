@@ -1,18 +1,24 @@
 - {view: client,      icon: globe,     group: basics,   related: [compare, accounts, translation]}
 - {view: compare,     icon: compare,   group: basics,   related: [client, translation, summaries]}
 - {view: language,    icon: globe,     group: basics,   related: [translation, fix]}
-- {view: qr,          icon: scan,      group: access,   related: [desktop, login, accounts], source: 'https://core.telegram.org/api/qr-login'}
-- {view: login,       icon: code,      group: access,   related: [qr, accounts], source: 'https://telegram.org/faq#login-and-sms'}
-- {view: notify,      icon: bell,      group: access,   related: [accounts, desktop, folders, call], source: 'https://telegram.org/faq#notification-problems'}
+- {view: qr,          icon: scan,      group: access,   related: [desktop, login, accounts, devices], source: 'https://core.telegram.org/api/qr-login'}
+- {view: login,       icon: code,      group: access,   related: [qr, accounts, applock], source: 'https://telegram.org/faq#login-and-sms'}
+- {view: notify,      icon: bell,      group: access,   related: [accounts, desktop, folders, call, filter], source: 'https://telegram.org/faq#notification-problems'}
+- {view: devices,     icon: devices,   group: safety,   related: [qr, desktop, applock, phone], version: '4.3.4', source: 'https://telegram.org/faq#i-have-access-to-telegram-on-another-device'}
+- {view: phone,       icon: handset,   group: safety,   related: [accounts, devices, privacy], version: '4.3.4', source: 'https://telegram.org/faq#q-who-can-see-my-phone-number'}
+- {view: applock,     icon: padlock,   group: safety,   related: [devices, login, accounts], version: '4.3.4', source: 'https://telegram.org/faq#q-how-do-i-log-out'}
 - {view: call,        icon: camera,    group: calls,    related: [screen, notify, desktop], version: '4.3.4', source: 'https://telegram.org/blog/group-video-calls'}
 - {view: screen,      icon: present,   group: calls,    related: [call, windows, macos], version: '4.3.4', source: 'https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac', publisher: Apple}
-- {view: accounts,    icon: people,    group: organize, related: [desktop, login, notify, folders]}
+- {view: accounts,    icon: people,    group: organize, related: [desktop, login, notify, folders, phone]}
 - {view: desktop,     icon: desktop,   group: organize, related: [qr, accounts, folders, mini, windows, macos]}
-- {view: folders,     icon: folder,    group: organize, related: [search, saved, accounts, desktop]}
-- {view: badge,       icon: badge,     group: organize, related: [accounts, schedule, summaries, share]}
+- {view: folders,     icon: folder,    group: organize, related: [search, saved, accounts, desktop, invite]}
+- {view: badge,       icon: badge,     group: organize, related: [accounts, schedule, summaries, share, invite]}
+- {view: invite,      icon: folderAdd, group: groups,   related: [folders, accounts, badge], version: '4.3.4', source: 'https://telegram.org/blog/shareable-folders-custom-wallpapers'}
+- {view: poll,        icon: chart,     group: groups,   related: [schedule, share, summaries], version: '4.3.4', source: 'https://telegram.org/blog/polls-2-0-vmq'}
+- {view: filter,      icon: funnel,    group: groups,   related: [notify, search, folders], version: '4.3.4'}
 - {view: search,      icon: search,    group: messages, related: [saved, folders, summaries, export]}
 - {view: saved,       icon: bookmark,  group: messages, related: [search, schedule, cache, export], source: 'https://telegram.org/blog/new-saved-messages-and-9-more'}
-- {view: schedule,    icon: clock,     group: messages, related: [saved, search, notify], source: 'https://telegram.org/blog/scheduled-reminders-themes'}
+- {view: schedule,    icon: clock,     group: messages, related: [saved, search, notify, poll], source: 'https://telegram.org/blog/scheduled-reminders-themes'}
 - {view: cache,       icon: storage,   group: storage,  related: [media, saved, search], source: 'https://telegram.org/blog/cache-and-stickers'}
 - {view: media,       icon: transfer,  group: storage,  related: [cache, search, accounts]}
 - {view: export,      icon: archive,   group: tools,    related: [search, cache, saved], version: '4.3.4'}
@@ -22,4 +28,4 @@
 - {view: summaries,   icon: notes,     group: reading,  related: [assistant, search, share, privacy]}
 - {view: assistant,   icon: spark,     group: reading,  related: [summaries, schedule, translation, privacy]}
 - {view: privacy,     icon: shield,    group: reading,  related: [assistant, summaries, translation], version: '4.3.4'}
-- {view: share,       icon: picture,   group: reading,  related: [summaries, badge, privacy], version: '4.3.4'}
+- {view: share,       icon: picture,   group: reading,  related: [summaries, badge, privacy, poll], version: '4.3.4'}

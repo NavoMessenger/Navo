@@ -3,9 +3,9 @@
     <div class="section-title"><h2>{{ t.guides }}</h2><a href="{{ t.root }}guides/">{{ ui.all }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a></div>
     <nav class="reading-links">
       {% if page.view == 'download' %}
-        {% assign topics = 'qr,login,notify,desktop,cache,mini' | split: ',' %}
+        {% assign topics = 'qr,login,notify,desktop,cache,devices' | split: ',' %}
       {% else %}
-        {% assign topics = 'compare,translation,accounts,search,summaries,call' | split: ',' %}
+        {% assign topics = 'compare,translation,accounts,filter,summaries,call' | split: ',' %}
       {% endif %}
       {% for topic in topics %}
         {% unless topic == page.view %}

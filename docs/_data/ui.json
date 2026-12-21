@@ -6,7 +6,7 @@
     "empty": "No matches. Try another word.",
     "close": "Close",
     "heading": "Navo Guides",
-    "intro": "Find a Navo guide by task or search for a problem, from signing in to making a Telegram call, exporting messages or reviewing AI settings.",
+    "intro": "Search Navo guides by task. Check Telegram sessions, hide your number, start a group poll or filter unwanted messages.",
     "features": "App features",
     "install": "Installation",
     "all": "All guides",
@@ -43,7 +43,10 @@
     "telegramHelp": "Contact Telegram support",
     "calls": "Calls and screen sharing",
     "tools": "Exports and Mini Apps",
-    "versionNote": "Based on a development build. Features and menus may differ in released versions."
+    "versionNote": "Based on a development build. Features and menus may differ in released versions.",
+    "safety": "Account privacy and security",
+    "groups": "Groups and message filters",
+    "showAnswer": "See the recommended action"
   },
   "zh-CN": {
     "language": "选择语言",
@@ -52,7 +55,7 @@
     "empty": "没有找到匹配项，试试其他关键词。",
     "close": "关闭",
     "heading": "Navo 使用指南",
-    "intro": "从登录、群聊搜索到视频通话和聊天记录导出，按主题查找 Navo 操作步骤，也可以直接搜索遇到的问题。",
+    "intro": "查找 Navo 操作指南，了解如何管理 Telegram 登录设备、隐藏手机号、发起群投票和过滤消息，也可以直接搜索遇到的问题。",
     "features": "功能指南",
     "install": "安装指南",
     "all": "全部指南",
@@ -89,7 +92,10 @@
     "telegramHelp": "联系 Telegram 支持",
     "calls": "通话与屏幕共享",
     "tools": "导出与小程序",
-    "versionNote": "本文依据开发版编写，已发布版本的功能和菜单可能不同。"
+    "versionNote": "本文依据开发版编写，已发布版本的功能和菜单可能不同。",
+    "safety": "账号与隐私",
+    "groups": "群组与消息管理",
+    "showAnswer": "查看建议做法"
   },
   "ru": {
     "language": "Выберите язык",
@@ -98,7 +104,7 @@
     "empty": "Ничего не найдено. Измените запрос.",
     "close": "Закрыть",
     "heading": "Руководства Navo",
-    "intro": "Выберите тему или введите вопрос о Navo. Здесь можно узнать, как войти в Telegram, начать видеозвонок, выгрузить переписку и настроить ИИ.",
+    "intro": "Найдите в справке Navo, как проверить сеансы Telegram, скрыть номер, запустить опрос в группе или отфильтровать сообщения.",
     "features": "Возможности",
     "install": "Установка",
     "all": "Все руководства",
@@ -135,7 +141,10 @@
     "telegramHelp": "Поддержка Telegram",
     "calls": "Звонки и демонстрация экрана",
     "tools": "Экспорт и мини-приложения",
-    "versionNote": "Руководство составлено по версии в разработке. В выпущенных версиях меню и функции могут отличаться."
+    "versionNote": "Руководство составлено по версии в разработке. В выпущенных версиях меню и функции могут отличаться.",
+    "safety": "Защита аккаунта и конфиденциальность",
+    "groups": "Группы и фильтры сообщений",
+    "showAnswer": "Как поступить"
   },
   "es": {
     "language": "Elegir idioma",
@@ -144,7 +153,7 @@
     "empty": "Sin resultados. Prueba otra palabra.",
     "close": "Cerrar",
     "heading": "Guías de Navo",
-    "intro": "Busca una tarea o un problema en Navo. Aprende a iniciar sesión, hacer videollamadas en Telegram, exportar chats y elegir qué datos compartir con la IA.",
+    "intro": "Busca una guía de Navo para revisar sesiones de Telegram, ocultar tu número, crear encuestas en grupos o filtrar mensajes.",
     "features": "Funciones",
     "install": "Instalación",
     "all": "Todas las guías",
@@ -181,7 +190,10 @@
     "telegramHelp": "Contactar con el soporte de Telegram",
     "calls": "Llamadas y pantalla compartida",
     "tools": "Exportación y mini apps",
-    "versionNote": "Guía basada en una versión en desarrollo. Los menús y las funciones pueden variar en las versiones publicadas."
+    "versionNote": "Guía basada en una versión en desarrollo. Los menús y las funciones pueden variar en las versiones publicadas.",
+    "safety": "Privacidad y seguridad de la cuenta",
+    "groups": "Grupos y filtros de mensajes",
+    "showAnswer": "Ver qué hacer"
   },
   "pt-BR": {
     "language": "Escolha o idioma",
@@ -190,7 +202,7 @@
     "empty": "Nenhum resultado. Tente outra palavra.",
     "close": "Fechar",
     "heading": "Guias do Navo",
-    "intro": "Pesquise sua dúvida ou escolha uma tarefa no Navo. Veja como entrar no Telegram, fazer chamadas, exportar mensagens e revisar as opções de IA.",
+    "intro": "Pesquise nos guias do Navo como conferir sessões do Telegram, ocultar seu número, criar enquetes e filtrar mensagens.",
     "features": "Recursos",
     "install": "Instalação",
     "all": "Todos os guias",
@@ -227,7 +239,10 @@
     "telegramHelp": "Falar com o suporte do Telegram",
     "calls": "Chamadas e compartilhamento de tela",
     "tools": "Exportação e mini apps",
-    "versionNote": "Guia baseado na versão em desenvolvimento. Os recursos e menus podem variar nas versões publicadas."
+    "versionNote": "Guia baseado na versão em desenvolvimento. Os recursos e menus podem variar nas versões publicadas.",
+    "safety": "Privacidade e segurança da conta",
+    "groups": "Grupos e filtros de mensagens",
+    "showAnswer": "Ver como proceder"
   },
   "ar": {
     "language": "اختر اللغة",
@@ -236,7 +251,7 @@
     "empty": "لا توجد نتائج. جرّب كلمة أخرى.",
     "close": "إغلاق",
     "heading": "أدلة Navo",
-    "intro": "ابحث عن سؤالك أو اختر موضوعًا لتتعرف على تسجيل الدخول إلى تيليجرام وإجراء المكالمات وتصدير المحادثات وضبط خيارات الذكاء الاصطناعي في Navo.",
+    "intro": "ابحث في أدلة Navo عن طريقة مراجعة جلسات تيليجرام وإخفاء رقمك وإنشاء تصويت في مجموعة وتصفية الرسائل.",
     "features": "المزايا",
     "install": "التثبيت",
     "all": "كل الأدلة",
@@ -273,7 +288,10 @@
     "telegramHelp": "التواصل مع دعم تيليجرام",
     "calls": "المكالمات ومشاركة الشاشة",
     "tools": "التصدير والتطبيقات المصغّرة",
-    "versionNote": "يعتمد الدليل على إصدار قيد التطوير. قد تختلف القوائم والميزات في الإصدارات المنشورة."
+    "versionNote": "يعتمد الدليل على إصدار قيد التطوير. قد تختلف القوائم والميزات في الإصدارات المنشورة.",
+    "safety": "خصوصية الحساب وأمانه",
+    "groups": "المجموعات وتصفية الرسائل",
+    "showAnswer": "عرض الإجراء المقترح"
   },
   "fa": {
     "language": "انتخاب زبان",
@@ -282,7 +300,7 @@
     "empty": "نتیجه‌ای پیدا نشد. واژهٔ دیگری را امتحان کنید.",
     "close": "بستن",
     "heading": "راهنمای ناوو",
-    "intro": "پرسش خود را جست‌وجو کنید یا از بین راهنماهای Navo موضوعی را انتخاب کنید، از ورود به تلگرام و تماس تصویری تا خروجی گرفتن از چت و تنظیمات هوش مصنوعی.",
+    "intro": "در راهنماهای Navo جست‌وجو کنید و روش بررسی نشست‌های تلگرام، پنهان کردن شماره، ساخت نظرسنجی گروهی و فیلتر پیام‌ها را بخوانید.",
     "features": "امکانات",
     "install": "نصب",
     "all": "همهٔ راهنماها",
@@ -319,7 +337,10 @@
     "telegramHelp": "تماس با پشتیبانی تلگرام",
     "calls": "تماس و اشتراک‌گذاری صفحه",
     "tools": "خروجی گرفتن و مینی‌اپ‌ها",
-    "versionNote": "این راهنما بر اساس نسخهٔ در حال توسعه نوشته شده است. امکانات و منوها در نسخه‌های منتشرشده ممکن است متفاوت باشند."
+    "versionNote": "این راهنما بر اساس نسخهٔ در حال توسعه نوشته شده است. امکانات و منوها در نسخه‌های منتشرشده ممکن است متفاوت باشند.",
+    "safety": "حریم خصوصی و امنیت حساب",
+    "groups": "گروه‌ها و فیلتر پیام‌ها",
+    "showAnswer": "مشاهدهٔ راهکار پیشنهادی"
   },
   "tr": {
     "language": "Dil seçin",
@@ -328,7 +349,7 @@
     "empty": "Sonuç bulunamadı. Başka bir kelime deneyin.",
     "close": "Kapat",
     "heading": "Navo rehberleri",
-    "intro": "Navo’da yapmak istediğiniz işlemi arayın. Telegram’a giriş yapmayı, görüntülü arama başlatmayı, sohbetleri dışa aktarmayı ve yapay zekâ ayarlarını incelemeyi öğrenin.",
+    "intro": "Telegram oturumlarını kontrol etmek, numaranızı gizlemek, anket oluşturmak veya mesajları filtrelemek için Navo rehberlerinde arama yapın.",
     "features": "Özellikler",
     "install": "Kurulum",
     "all": "Tüm rehberler",
@@ -365,7 +386,10 @@
     "telegramHelp": "Telegram desteğine ulaşın",
     "calls": "Aramalar ve ekran paylaşımı",
     "tools": "Dışa aktarma ve mini uygulamalar",
-    "versionNote": "Bu rehber geliştirme sürümüne dayanır. Yayımlanan sürümlerde menüler ve özellikler değişebilir."
+    "versionNote": "Bu rehber geliştirme sürümüne dayanır. Yayımlanan sürümlerde menüler ve özellikler değişebilir.",
+    "safety": "Hesap gizliliği ve güvenlik",
+    "groups": "Gruplar ve mesaj filtreleri",
+    "showAnswer": "Önerilen adımı göster"
   },
   "id": {
     "language": "Pilih bahasa",
@@ -374,7 +398,7 @@
     "empty": "Tidak ada hasil. Coba kata lain.",
     "close": "Tutup",
     "heading": "Panduan Navo",
-    "intro": "Cari jawaban tentang Navo atau pilih topik, mulai dari masuk ke Telegram dan melakukan panggilan hingga mengekspor chat dan memeriksa pengaturan AI.",
+    "intro": "Cari panduan Navo untuk memeriksa perangkat Telegram, menyembunyikan nomor, membuat polling grup, atau menyaring pesan.",
     "features": "Fitur",
     "install": "Instalasi",
     "all": "Semua panduan",
@@ -411,7 +435,10 @@
     "telegramHelp": "Hubungi dukungan Telegram",
     "calls": "Panggilan dan berbagi layar",
     "tools": "Ekspor dan Mini App",
-    "versionNote": "Panduan ini mengacu pada versi pengembangan. Menu dan fitur pada versi yang sudah dirilis bisa berbeda."
+    "versionNote": "Panduan ini mengacu pada versi pengembangan. Menu dan fitur pada versi yang sudah dirilis bisa berbeda.",
+    "safety": "Privasi dan keamanan akun",
+    "groups": "Grup dan filter pesan",
+    "showAnswer": "Lihat langkah yang disarankan"
   },
   "ja": {
     "language": "言語を選択",
@@ -420,7 +447,7 @@
     "empty": "見つかりません。別の言葉をお試しください。",
     "close": "閉じる",
     "heading": "Navo の使い方",
-    "intro": "Navo の使い方を目的別に探せます。Telegram へのログイン、ビデオ通話、履歴の保存、AI の設定など、困っていることを入力してください。",
+    "intro": "Navo の使い方を検索できます。Telegram のログイン端末の確認、電話番号の非表示、グループ投票、メッセージの絞り込みなどを紹介します。",
     "features": "機能ガイド",
     "install": "インストール",
     "all": "すべてのガイド",
@@ -457,6 +484,9 @@
     "telegramHelp": "Telegram サポートに問い合わせる",
     "calls": "通話と画面共有",
     "tools": "エクスポートとミニアプリ",
-    "versionNote": "開発版をもとにしたガイドです。公開版ではメニューや使える機能が異なる場合があります。"
+    "versionNote": "開発版をもとにしたガイドです。公開版ではメニューや使える機能が異なる場合があります。",
+    "safety": "アカウントとプライバシー",
+    "groups": "グループとメッセージの管理",
+    "showAnswer": "対応方法を見る"
   }
 }

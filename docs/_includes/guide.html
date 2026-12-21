@@ -142,7 +142,18 @@
             <figcaption>{{ ui.illustration }}</figcaption>
           </figure>
         {% endif %}
-        {% if page.example %}<section class="worked" id="example"><h2>{{ ui.example }}{% if page.view == 'share' %} · {{ t.club | escape }}{% endif %}</h2><p>{{ page.example | escape }}</p></section>{% endif %}
+        {% if page.example %}
+          <section class="worked" id="example">
+            <h2>{{ ui.example }}{% if page.view == 'share' %} · {{ t.club | escape }}{% endif %}</h2>
+            <p>{{ page.example | escape }}</p>
+            {% if page.outcome %}
+              <details>
+                <summary>{{ ui.showAnswer | escape }}</summary>
+                <p>{{ page.outcome | escape }}</p>
+              </details>
+            {% endif %}
+          </section>
+        {% endif %}
         <aside class="chapter-tip" id="question">
           <h2>{{ page.question | escape }}</h2>
           <p>{{ page.tip | escape }}</p>

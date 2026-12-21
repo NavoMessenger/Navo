@@ -21,7 +21,7 @@
       <nav class="catalog">
         {% for chapter in group.items %}
           {% assign article = local_pages | where: 'view', chapter.view | first %}
-          <a href="{{ article.url }}" data-match="{{ article.search_terms | escape }} {{ article.short | escape }} {{ article.heading | escape }} {{ article.example | escape }} {{ article.steps | join: ' ' | escape }} {{ article.question | escape }} {{ article.tip | escape }}">
+          <a href="{{ article.url }}" data-match="{{ article.search_terms | escape }} {{ article.short | escape }} {{ article.heading | escape }} {{ article.example | escape }} {{ article.outcome | escape }} {{ article.steps | join: ' ' | escape }} {{ article.question | escape }} {{ article.tip | escape }}">
             <svg class="icon tile" aria-hidden="true"><use href="#{{ chapter.icon }}"/></svg>
             <div><strong>{{ article.title | escape }}</strong><span>{{ article.description | escape }}</span></div>
             <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg>

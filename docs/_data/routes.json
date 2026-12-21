@@ -29,5 +29,11 @@
   "export": "guides/telegram-export-chat-history/",
   "mini": "guides/telegram-mini-apps-desktop/",
   "privacy": "guides/navo-ai-privacy/",
-  "share": "guides/telegram-summary-image/"
+  "share": "guides/telegram-summary-image/",
+  "devices": "guides/telegram-active-sessions/",
+  "phone": "guides/telegram-hide-phone-number/",
+  "applock": "guides/telegram-passcode-lock/",
+  "poll": "guides/telegram-create-poll/",
+  "invite": "guides/telegram-shared-folder-link/",
+  "filter": "guides/telegram-keyword-filter/"
 }

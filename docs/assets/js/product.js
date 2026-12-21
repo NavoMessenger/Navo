@@ -20,9 +20,11 @@
     const input = root.querySelector('input');
     input.parentElement.hidden = false;
     const links = [...root.querySelectorAll('[data-match]')];
+    const jumps = root.querySelector('.guide-jumps');
     const texts = links.map(a => normalize(a.textContent + ' ' + a.dataset.match));
     input.addEventListener('input', () => {
       const terms = normalize(input.value).split(/\s+/);
+      if (jumps) jumps.hidden = input.value.trim().length > 0;
       links.forEach((a, i) => { a.hidden = !terms.every(term => texts[i].includes(term)); });
       root.querySelectorAll('[data-group]').forEach(group => {
         group.hidden = !group.querySelector('[data-match]:not([hidden])');
@@ -85,7 +87,14 @@
   const directory = document.querySelector('.chapters details');
   if (directory) {
     const narrow = matchMedia('(max-width: 820px)');
-    const adapt = () => { directory.open = !narrow.matches; };
+    const adapt = () => {
+      directory.open = !narrow.matches;
+      const current = directory.querySelector('[aria-current="page"]');
+      const sidebar = directory.parentElement;
+      if (directory.open && current && current.offsetTop + current.offsetHeight > sidebar.clientHeight) {
+        sidebar.scrollTop = current.offsetTop - sidebar.clientHeight / 2;
+      }
+    };
     adapt();
     narrow.addEventListener?.('change', adapt);
   }

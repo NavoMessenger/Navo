@@ -15,5 +15,13 @@
   "folders": "guides/telegram-chat-folders/",
   "language": "guides/telegram-change-language/",
   "badge": "guides/navo-community-badges/",
-  "support": "support.html"
+  "support": "support.html",
+  "qr": "guides/telegram-qr-login/",
+  "login": "guides/telegram-login-code-not-received/",
+  "notify": "guides/telegram-notifications-not-working/",
+  "cache": "guides/telegram-clear-cache/",
+  "media": "guides/telegram-auto-download/",
+  "search": "guides/telegram-search-messages/",
+  "saved": "guides/telegram-saved-messages/",
+  "schedule": "guides/telegram-schedule-message/"
 }

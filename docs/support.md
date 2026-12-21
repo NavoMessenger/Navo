@@ -14,6 +14,11 @@ fixes:
   - "For stalled media, check free space and try another network."
   - "For missing alerts, check system permissions and whether the chat is muted."
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

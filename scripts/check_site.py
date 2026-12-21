@@ -32,7 +32,16 @@ def verify(site, routes):
     assert "noindex" in read_html(site, "/pass.html").select_one('meta[name="robots"]')["content"]
     assert ORIGIN + "/sitemap.xml" in (site / "robots.txt").read_text()
     articles = {slug for slug in routes.values() if slug.startswith("guides/") and slug != "guides/"}
-    assert len(articles) == 11
+    assert len(articles) == 19
+    workflows = {"qr", "login", "notify", "cache", "media", "search", "saved", "schedule"}
+    assert {routes[k] for k in workflows} <= articles
+    for lang, root in ROOTS.items():
+        catalog = read_html(site, root + routes["guides"])
+        jumps = [a["href"] for a in catalog.select(".guide-jumps a")]
+        assert jumps == ["#" + h["id"] for h in catalog.select("[data-group] h2")], lang
+        support = read_html(site, root + routes["support"])
+        help_urls = {a["href"] for a in support.select(".related a")}
+        assert all(root + routes[k] in help_urls for k in ("login", "qr", "notify", "media", "cache")), lang
     titles, descriptions, inbound, expected = set(), set(), set(), set()
     links = 0
     for view, suffix in routes.items():
@@ -100,13 +109,24 @@ def verify(site, routes):
                 assert doc.select_one('a[href="mailto:support@navo.im"]'), path
             else:
                 assert entity["@type"] == "TechArticle" and entity["headline"] == entity["name"], path
+                if view in workflows:
+                    assert entity["datePublished"] <= entity["dateModified"], path
+                    assert doc.select_one("#example p").get_text(strip=True), path
+                    if view in {"qr", "login", "notify", "cache", "saved", "schedule"}:
+                        assert entity["citation"] == doc.select_one(".sources a")["href"], path
                 assert entity["dateModified"].startswith(doc.time["datetime"]), path
                 assert schema[1]["@type"] == "BreadcrumbList", path
                 assert [i["item"] for i in schema[1]["itemListElement"]] == [
                     ORIGIN + root, ORIGIN + root + "guides/", url
                 ], path
                 assert len(doc.select(".instructions li")) >= 3 and doc.select_one(".chapter-tip h2"), path
-                assert len(doc.select(".related a")) >= 3 and doc.select_one(".turn-page a"), path
+                localized = {root + s for s in articles}
+                sidebar = [a["href"] for a in doc.select(".chapters a") if a["href"] in localized]
+                assert len(sidebar) == len(articles) and len(set(sidebar)) == len(sidebar), path
+                position = sidebar.index(path)
+                turns = sidebar[max(0, position-1):position] + (sidebar[position+1:position+2] or [root + "guides/"])
+                assert [a["href"] for a in doc.select(".turn-page a")] == turns, path
+                assert len(doc.select(".related a")) >= 3, path
                 assert doc.select_one(".chapters a[aria-current]")["href"] == path, path
                 for a in doc.select(".related a, .turn-page a, .chapters a"):
                     assert a["href"].startswith(root) and a.get_text(strip=True), path

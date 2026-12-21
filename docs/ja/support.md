@@ -14,6 +14,11 @@ fixes:
   - "画像や動画の読み込みが止まったら空き容量を確認し、別の回線で試します。"
   - "通知が届かない場合は端末の通知許可とチャットのミュート設定を確認します。"
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

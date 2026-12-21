@@ -14,6 +14,11 @@ fixes:
   - "Si no se descargan fotos o vídeos, comprueba el espacio libre y prueba otra red."
   - "Si faltan avisos, revisa los permisos del sistema y si el chat está silenciado."
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

@@ -14,6 +14,11 @@ fixes:
   - "图片或视频加载停滞时，检查剩余存储空间，尝试切换网络。"
   - "收不到通知时，检查系统通知权限和当前会话是否已静音。"
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

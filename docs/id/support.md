@@ -14,6 +14,11 @@ fixes:
   - "Jika media berhenti dimuat, periksa ruang kosong dan coba jaringan lain."
   - "Jika notifikasi tidak muncul, periksa izin sistem dan apakah obrolan dibisukan."
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

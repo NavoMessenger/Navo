@@ -14,6 +14,11 @@ fixes:
   - "Se a mídia não carregar, verifique o espaço livre e teste outra rede."
   - "Se faltarem notificações, confira as permissões do sistema e veja se a conversa está silenciada."
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

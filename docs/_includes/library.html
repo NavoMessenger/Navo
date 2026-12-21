@@ -9,9 +9,15 @@
   </header>
   <div class="home-section__inner">
     {% assign groups = site.data.chapters | group_by: 'group' %}
+    <nav class="guide-jumps" aria-label="{{ ui.all | escape }}">
+      {% for group in groups %}
+      <a href="#group-{{ group.name }}">{{ ui[group.name] }}</a>
+      {% endfor %}
+      <a href="#group-install">{{ ui.install }} · {{ t.support }}</a>
+    </nav>
     {% for group in groups %}
     <div data-group>
-      <h2>{{ ui[group.name] }}</h2>
+      <h2 id="group-{{ group.name }}">{{ ui[group.name] }}</h2>
       <nav class="catalog">
         {% for chapter in group.items %}
           {% assign article = local_pages | where: 'view', chapter.view | first %}
@@ -25,7 +31,7 @@
     </div>
     {% endfor %}
     <div data-group>
-      <h2>{{ ui.install }} · {{ t.support }}</h2>
+      <h2 id="group-install">{{ ui.install }} · {{ t.support }}</h2>
       <nav class="catalog install">
         {% for platform in site.data.packages %}
           <a href="{{ t.root }}{{ site.data.routes[platform.id] }}" data-match="{{ t[platform.id] | escape }} {{ platform.links | map: 'name' | join: ' ' }}">

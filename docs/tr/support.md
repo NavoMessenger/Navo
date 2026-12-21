@@ -14,6 +14,11 @@ fixes:
   - "Medya yüklenmiyorsa boş alanı kontrol edip başka bir ağ deneyin."
   - "Bildirim gelmiyorsa sistem izinlerini ve sohbetin sessize alınıp alınmadığını kontrol edin."
 help_links:
+  - "login"
+  - "qr"
+  - "notify"
+  - "cache"
+  - "media"
   - "desktop"
   - "fix"
   - "language"

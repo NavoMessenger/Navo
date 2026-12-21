@@ -139,7 +139,7 @@
             <figcaption>{{ ui.illustration }}</figcaption>
           </figure>
         {% endif %}
-        {% if page.example %}<section class="worked"><h2>{{ ui.example }}</h2><p>{{ page.example | escape }}</p></section>{% endif %}
+        {% if page.example %}<section class="worked" id="example"><h2>{{ ui.example }}</h2><p>{{ page.example | escape }}</p></section>{% endif %}
         <aside class="chapter-tip" id="question">
           <h2>{{ page.question | escape }}</h2>
           <p>{{ page.tip | escape }}</p>
@@ -149,6 +149,9 @@
             <p><a href="https://github.com/NavoMessenger/Navo-Client">GitHub · Navo-Client</a> · <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
           {% endif %}
         </aside>
+        {% if current.source %}
+          <p class="sources">{{ ui.source }} · <a href="{{ current.source }}">{{ page.short | escape }} (Telegram)</a>{% if page.view == 'login' %} · <a href="https://telegram.org/support">{{ ui.telegramHelp | escape }}</a>{% endif %}</p>
+        {% endif %}
         <nav class="related">
           <h2>{{ ui.related }}</h2>
           {% for key in current.related %}

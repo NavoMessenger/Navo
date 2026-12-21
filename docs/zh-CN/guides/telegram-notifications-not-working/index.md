@@ -1,0 +1,22 @@
+---
+layout: "product"
+nav_exclude: true
+lang: "zh-CN"
+permalink: "/zh-CN/guides/telegram-notifications-not-working/"
+view: "notify"
+kind: "guide"
+title: "Telegram 消息没有通知或延迟提醒怎么解决？"
+short: "通知排障"
+description: "只有一个群没提醒，先查群静音和当前账号。所有聊天都收不到通知，再检查 Navo 消息通知和手机系统权限。"
+heading: "从会话到系统逐层排查"
+steps:
+  - "切换到收到消息的账号，点群名查看资料，确认没有静音。用同一账号里的另一个群作对照。"
+  - "打开「设置 → 消息通知」，分别检查群组消息、私聊和频道的开关。只缺声音时，检查提示音和设备静音状态。"
+  - "在系统设置里允许 Navo 通知。iPhone 检查专注模式，Android 检查通知类别以及后台或电池限制。"
+  - "让 Navo 留在后台，锁屏后请朋友发一条普通消息。记录发送和提醒时间，每次只改一项设置再试。"
+example: "骑行群只有被提及时才响，其他群正常。先检查骑行群是否静音，再让朋友发一条不带 @ 的消息，确认普通提醒是否恢复。"
+question: "为什么打开应用才看到新消息？"
+tip: "对照锁屏和前台两次测试，切换网络后再试。若仍有延迟，向支持人员说明手机型号、系统、Navo 版本、受影响的会话类型和大致延迟，隐去聊天内容。"
+published_on: "2026-12-21"
+last_modified_at: "2026-12-21"
+---

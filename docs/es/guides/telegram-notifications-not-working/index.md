@@ -19,4 +19,5 @@ question: "¿Por qué solo veo los mensajes al abrir la aplicación?"
 tip: "Compara los resultados con el móvil bloqueado y con Navo abierto. Prueba otra red. Si persiste, indica al soporte el modelo, el sistema, la versión, el tipo de chat y el retraso sin copiar mensajes."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Pide que envíen A al grupo silenciado y B a un chat con avisos. Anota las horas con el móvil bloqueado. Si solo llega el aviso de B, revisa primero el grupo A."
 ---

@@ -10,6 +10,7 @@
       <h2>{{ t.get }}</h2>
       {% endif %}
     </header>
+    {% if page.view == 'index' or page.view == 'download' or page.kind == 'library' %}{% include edition.html %}{% endif %}
     <ul class="home-platforms__list">
       {% for platform in site.data.packages %}
       {% if platform.id == page.view %}{% continue %}{% endif %}

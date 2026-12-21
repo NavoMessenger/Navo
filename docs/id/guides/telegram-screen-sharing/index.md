@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cara berbagi layar saat panggilan Telegram di laptop"
 short: "Berbagi layar"
 search_terms: "share screen Telegram cara berbagi layar saat panggilan Telegram di laptop"
-description: "Navo di Windows dan Mac bisa membagikan satu jendela atau seluruh layar. Di versi ini, Anda belum bisa memulai berbagi layar dari Android atau iPhone."
+description: "Versi pengembangan Navo 4.3.4 mendukung berbagi jendela atau seluruh layar di Windows dan Mac. Android dan iPhone belum bisa memulai berbagi layar."
 heading: "Pilih tampilan dan hentikan berbagi tanpa menutup panggilan"
 steps:
   - "Buka dokumen dan senyapkan notifikasi pribadi. Saat menelepon, tekan tombol berbagi layar lalu cari jendela atau monitor yang diinginkan."

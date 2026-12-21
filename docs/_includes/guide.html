@@ -37,10 +37,13 @@
         {% if page.kind == 'guide' %}
         <small>{{ ui.updated }} <time dir="ltr" datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: '%Y-%m-%d' }}</time></small>
         {% if current.version %}
-        <small class="guide-version"><bdi>Navo {{ current.version }}</bdi> · {{ ui.versionNote | escape }}</small>
+        <small class="guide-version" data-nosnippet><bdi>Navo {{ current.version }}</bdi> · {{ ui.versionNote | escape }}</small>
         {% endif %}
         {% endif %}
       </header>
+      {% if page.kind == 'platform' or page.view == 'client' or page.view == 'compare' %}
+        {% include edition.html %}
+      {% endif %}
       {% if page.kind == 'platform' %}
         {% for platform in site.data.packages %}
           {% if platform.id == page.view %}
@@ -89,7 +92,10 @@
         <ol class="instructions">
           {% for step in page.steps %}<li>{{ step | escape }}</li>{% endfor %}
         </ol>
-        {% if page.view == 'summaries' or page.view == 'translation' or page.view == 'assistant' or page.view == 'fix' %}
+        {% if current.controls and page.lang != 'en' and page.lang != 'zh-CN' %}
+          <p class="control-names">{{ ui.menu }} · <bdi dir="ltr" lang="en">{{ current.controls | escape }}</bdi></p>
+        {% endif %}
+        {% if page.view == 'translation' or page.view == 'assistant' or page.view == 'fix' %}
           <section class="conversation">
             <header>
               <strong>{% if page.view == 'assistant' %}Maya{% else %}🚲 {{ t.club }}{% endif %}</strong>
@@ -98,12 +104,13 @@
             {% if page.view == 'translation' or page.view == 'fix' %}
               {% assign original_lang = 'en' %}
               {% if page.lang == 'en' %}{% assign original_lang = 'zh-CN' %}{% endif %}
-              {% if page.view == 'fix' %}<p dir="ltr" lang="en">OK</p>{% endif %}
-              <p dir="auto" lang="{{ original_lang }}">{{ site.data.ui[original_lang].sample }}</p>
-              {% assign answer = ui.sample %}{% assign label = t.translate %}
-            {% elsif page.view == 'summaries' %}
-              <p>{{ t.hook }}</p>
-              {% assign answer = t.example %}{% assign label = t.ai %}
+              {% assign sample_key = 'sample' %}
+              {% if page.view == 'fix' %}
+                {% assign sample_key = 'translationTest' %}
+                <p dir="ltr" lang="en">OK</p>
+              {% endif %}
+              <p dir="auto" lang="{{ original_lang }}">{{ site.data.ui[original_lang][sample_key] }}</p>
+              {% assign answer = ui[sample_key] %}{% assign label = t.translate %}
             {% else %}
               <p>{{ ui.question }}</p>
               {% assign answer = ui.reply %}{% assign label = ui.assistant %}
@@ -119,10 +126,14 @@
             <p dir="ltr"><span lang="en">English</span> · <span lang="zh-Hans">简体中文</span> · <span lang="zh-Hant">繁體中文</span> · <span lang="ja">日本語</span> · <span lang="ko">한국어</span> · <span lang="fr">Français</span> · <span lang="es">Español</span> · <span lang="de">Deutsch</span></p>
           </section>
         {% elsif page.view == 'desktop' %}
-          <figure class="profiles">
-            <figcaption>{{ ui.illustration }}</figcaption>
-            <div><strong>{{ ui.personal }}</strong><bdi>Alex</bdi><span dir="ltr">••• 01</span></div>
-            <div><strong>{{ ui.work }}</strong><bdi>Alex</bdi><span dir="ltr">••• 02</span><svg class="icon" aria-hidden="true"><use href="#check"/></svg></div>
+          <figure class="switch-frames">
+            {% for n in (1..2) %}
+            <div>
+              <b>{{ n }} · {% if n == 1 %}{{ ui.personal }}{% else %}{{ ui.work }}{% endif %}</b>
+              <img loading="lazy" width="760" height="224" src="/images/guides/account-{{ n }}.png" alt="Alex · 0{{ n }} ✓">
+            </div>
+            {% endfor %}
+            <figcaption>{{ page.illustration | escape }}</figcaption>
           </figure>
           <p>{{ page.session | escape }}</p>
         {% elsif page.view == 'folders' %}
@@ -142,10 +153,30 @@
             <figcaption>{{ ui.illustration }}</figcaption>
           </figure>
         {% endif %}
+        {% if page.check and page.view != 'export' %}<p class="field-check">{{ page.check | escape }}</p>{% endif %}
+        {% include evidence.html %}
         {% if page.example %}
           <section class="worked" id="example">
             <h2>{{ ui.example }}{% if page.view == 'share' %} · {{ t.club | escape }}{% endif %}</h2>
+            {% if page.view == 'share' %}
+            <figure class="share-preview">
+              <a href="/images/guides/share-{{ page.lang }}.png"><img src="/images/guides/share-{{ page.lang }}.png" width="1080" height="{{ ui.shotHeight }}" loading="lazy" decoding="async" alt="{{ page.short | escape }} · {{ t.club | escape }}"></a>
+              <figcaption>{{ page.illustration | escape }}</figcaption>
+            </figure>
+            {% endif %}
             <p>{{ page.example | escape }}</p>
+            {% if page.view == 'export' %}
+              <pre dir="ltr"><code>ZIP
+├─ history.txt
+└─ attachments/42/route.pdf</code></pre>
+              <pre dir="ltr"><code>history.txt
+Navo
+
+[2026-05-31T16:30:00.000Z] 123
+PDF
+attachments/42/route.pdf</code></pre>
+              <p>{{ page.check | escape }}</p>
+            {% endif %}
             {% if page.outcome %}
               <details>
                 <summary>{{ ui.showAnswer | escape }}</summary>
@@ -166,6 +197,12 @@
         {% if current.source %}
           <p class="sources">{{ ui.source }} · <a href="{{ current.source }}">{{ page.short | escape }} ({{ current.publisher | default: 'Telegram' | escape }})</a>{% if page.view == 'login' %} · <a href="https://telegram.org/support">{{ ui.telegramHelp | escape }}</a>{% endif %}</p>
         {% endif %}
+        <p class="sources implementation">
+          {{ ui.source }} · <a href="{{ snapshot }}{{ current.evidence }}"><bdi dir="ltr">Navo · GitHub</bdi></a>
+          {% if page.view == 'devices' %} · <a href="https://core.telegram.org/method/account.resetAuthorization"><bdi>Telegram · 24 h</bdi></a>{% endif %}
+          {% if page.view == 'privacy' %} · <a href="https://www.nvidia.com/en-us/about-nvidia/privacy-policy/">NVIDIA</a> · <a href="https://ollama.com/privacy">Ollama</a>{% endif %}
+          {% if page.view == 'badge' or page.view == 'export' %} · <a href="https://github.com/NavoMessenger/Navo/releases/tag/4.3.3"><bdi>Navo 4.3.3</bdi></a>{% endif %}
+        </p>
         <nav class="related">
           <h2>{{ ui.related }}</h2>
           {% for key in current.related %}

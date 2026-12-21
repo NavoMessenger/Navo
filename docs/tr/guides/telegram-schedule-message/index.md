@@ -19,4 +19,5 @@ question: "Zamanlanmış mesajın metnini nasıl düzenlerim?"
 tip: "Bekleyenler listesinde yeniden zamanlama ve iptal seçenekleri vardır. İlk mesajı gönderilmeden iptal edin, listeden kalktığını kontrol edip yeni metni planlayın. Saat geçtiyse önce sohbet geçmişine bakın."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "UTC+8 bölgesinde 18.00, UTC ile 10.00’dur. Etkinliğin saat dilimini mesaja yazın ve gönderim saatini ayrıca kontrol edin."
 ---

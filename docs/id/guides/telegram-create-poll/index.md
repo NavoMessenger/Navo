@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cara membuat polling anonim di grup Telegram"
 short: "Polling grup"
 search_terms: "polling di Telegram cara bikin polling anonim satu pilihan di grup Telegram"
-description: "Di menu lampiran grup Navo, pilih Poll. Tulis pertanyaan dan 2 hingga 10 opsi. Versi ini membuat polling anonim dengan satu pilihan per orang."
+description: "Di versi pengembangan Navo 4.3.4, pilih Poll dari menu lampiran grup lalu isi 2–10 opsi. Editor ini membuat jajak pendapat anonim dengan satu pilihan."
 heading: "Buat pertanyaan untuk satu keputusan"
 steps:
   - "Buka grup dan tekan tombol lampiran di sebelah kolom pesan. Jika Poll tidak muncul, periksa izin mengirim polling di grup."

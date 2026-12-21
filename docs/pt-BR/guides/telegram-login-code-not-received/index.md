@@ -19,4 +19,5 @@ question: "O suporte do Navo pode gerar outro código?"
 tip: "A entrega é controlada pelo Telegram. Se houver uma falha na tela, informe a versão do Navo e o erro sem dados pessoais. Não compartilhe códigos, senhas ou dados de sessão."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Se o contador reiniciar, anote a forma de envio e o tempo restante. Não compartilhe o código nem capturas da tela de login."
 ---

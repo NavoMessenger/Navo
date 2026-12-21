@@ -27,6 +27,7 @@ def read_html(site, path):
 def verify(site, routes):
     sitemap = ElementTree.parse(site / "sitemap.xml")
     urls = [item.text for item in sitemap.findall(".//{*}loc")]
+    assert len(urls) == 394
     assert len(urls) == len(set(urls)), "Duplicate sitemap URL"
     assert ORIGIN + "/pass.html" not in urls
     assert "noindex" in read_html(site, "/pass.html").select_one('meta[name="robots"]')["content"]
@@ -91,14 +92,17 @@ def verify(site, routes):
                 links += 1
             schema = [json.loads(n.string) for n in doc.select('script[type="application/ld+json"]')]
             assert schema[0]["inLanguage"] == lang, path
-            if view in PLATFORMS or view in ("index", "download"):
-                assert schema[0]["@type"] == "SoftwareApplication", path
-                continue
             assert title not in titles and desc not in descriptions, path
             titles.add(title)
             descriptions.add(desc)
             entity = schema[0]
             assert entity["url"] == url and entity["description"] == desc, path
+            if view in PLATFORMS or view in ("index", "download"):
+                assert entity["@type"] == "WebPage" and entity["name"] == title, path
+                assert entity["about"]["@type"] == "SoftwareApplication", path
+                assert entity["about"]["downloadUrl"] == ORIGIN + root + "download.html", path
+                assert doc.select_one(".release-info"), path
+                continue
             assert entity["name"] == doc.h1.get_text(strip=True), path
             if view == "guides":
                 assert entity["@type"] == "CollectionPage", path
@@ -112,6 +116,25 @@ def verify(site, routes):
                 assert doc.select_one('a[href="mailto:support@navo.im"]'), path
             else:
                 assert entity["@type"] == "TechArticle" and entity["headline"] == entity["name"], path
+                assert entity["datePublished"] <= entity["dateModified"], path
+                references = {a["href"] for a in doc.select(".sources a")}
+                assert entity["citation"] in references, path
+                assert any("/Navo-Client/blob/" in ref for ref in references), path
+                if view == "desktop":
+                    assert len(doc.select(".switch-frames img")) == 2, path
+                if view == "share":
+                    assert ORIGIN + doc.select_one(".share-preview img")["src"] == entity["image"], path
+                if view == "export":
+                    assert "4.3.3" in desc and "attachments/42/route.pdf" in doc.select_one("#example").text, path
+                if view == "badge":
+                    assert "4.3.3" in desc and "4.3.4" in doc.select_one(".instructions").text, path
+                if view in ("media", "export") and lang in ("ru", "ar", "fa", "tr", "id", "pt-BR"):
+                    label = "Auto-download media" if view == "media" else "Export chat history"
+                    assert label in doc.select_one("article").text, path
+                if view == "summaries":
+                    assert len(doc.select(".sequence dd")) == 3, path
+                if view in ("call", "screen"):
+                    assert len(doc.select(".platform-matrix tbody tr")) == 3, path
                 assert entity["articleSection"] in [n.get_text(strip=True) for n in doc.select(".chapters strong")], path
                 related_guides.update(a["href"] for a in doc.select(".related a"))
                 if view in scenarios:
@@ -119,6 +142,7 @@ def verify(site, routes):
                     assert doc.select_one("#example details p").get_text(strip=True), path
                     assert entity["headline"] == doc.h1.get_text(strip=True), path
                 if view in versioned:
+                    assert "4.3.4" in desc, path
                     assert doc.select_one(".guide-version bdi").text == "Navo 4.3.4", path
                     assert doc.select_one("article header p").get_text(strip=True) == desc, path
                     if view in {"privacy", "share"}:

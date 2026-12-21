@@ -19,4 +19,5 @@ question: "Kenapa cache cepat penuh lagi?"
 tip: "Melihat foto, memutar video, dan mengunduh media otomatis bisa mengisi cache kembali. Sesuaikan unduhan otomatis. Simpan salinan terpisah untuk berkas yang boleh disimpan jika aksesnya bisa berakhir."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Catat ukuran cache sebelum dibersihkan, sesudahnya, dan setelah membuka kembali PDF. Jika hanya angka ketiga yang naik, periksa lampiran yang baru dibuka."
 ---

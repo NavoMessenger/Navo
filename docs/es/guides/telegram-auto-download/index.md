@@ -19,4 +19,6 @@ question: "¿Por qué aún veo miniaturas?"
 tip: "Las vistas previas y el contenido en caché pueden seguir visibles. El cambio conserva lo ya descargado. Reproducir un vídeo manualmente puede consumir datos."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: ["Datos móviles", "Vídeos desactivados, archivos activados", "Un vídeo enviado como documento aún puede descargarse.", "Vídeos activados", "Prueba con un vídeo nuevo que no esté en la caché."]
+network: ["Datos móviles", "Vídeos desactivados, archivos activados", "Un vídeo enviado como documento aún puede descargarse.", "Vídeos activados", "Prueba con un vídeo nuevo que no esté en la caché."]
 ---

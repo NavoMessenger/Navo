@@ -18,4 +18,5 @@ question: "Yalnızca gönderen veya tarihle arayabilir miyim?"
 tip: "Navo’nun sohbet içi araması bir kelime gerektirir. Sonuçlardaki ad ve tarih doğru mesajı seçmenize yardımcı olur. Yer veya dosya adı deneyin. Çeviri, resim içindeki yazı ya da silinen mesaj bulunamayabilir."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Çevrilen yer adı sonuç vermiyorsa özgün mesajdan ayırt edici bir kelime kopyalayın. Dosya adını uzantısıyla ayrıca arayın."
 ---

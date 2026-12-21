@@ -17,4 +17,5 @@ question: "¿Por qué siguen algunos botones en inglés?"
 tip: "El paquete de Telegram cubre sus propios textos. Para los demás controles, revisa Idioma de Navo. La lista puede diferir de los idiomas de esta web."
 example: "Puedes usar menús en español, hacer que Telegram siga el idioma de Navo y traducir los mensajes del grupo al portugués."
 last_modified_at: "2026-12-21"
+published_on: "2026-12-21"
 ---

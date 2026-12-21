@@ -19,4 +19,5 @@ question: "Why do messages appear only when I open Navo?"
 tip: "Compare a locked-screen test with Navo open, then try another network. If delays persist, report the device, OS, Navo version, chat type and approximate delay without sharing the conversation."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Send A to a muted group and B to an unmuted chat. Record the delivery times with the phone locked. If only B alerts you, check A’s group settings first."
 ---

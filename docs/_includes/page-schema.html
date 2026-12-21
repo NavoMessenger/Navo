@@ -16,7 +16,9 @@
   {% if page.published_on %}"datePublished": {{ page.published_on | date_to_xmlschema | jsonify }},{% endif %}
   {% assign chapter = site.data.chapters | where: 'view', page.view | first %}
   "articleSection": {{ ui[chapter.group] | jsonify }},
-  {% if chapter.source %}"citation": {{ chapter.source | jsonify }},{% endif %}
+  "citation": {% if chapter.source %}{{ chapter.source | jsonify }}{% else %}{{ snapshot | append: chapter.evidence | jsonify }}{% endif %},
+  {% if page.view == 'share' %}"image": {{ '/images/guides/share-' | append: page.lang | append: '.png' | absolute_url | jsonify }},{% endif %}
+  {% if page.view == 'desktop' %}"image": ["{{ '/images/guides/account-1.png' | absolute_url }}","{{ '/images/guides/account-2.png' | absolute_url }}"],{% endif %}
   "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}{% elsif page.kind == 'library' %},
   "hasPart": [
     {% for chapter in site.data.chapters %}

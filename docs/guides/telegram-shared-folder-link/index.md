@@ -8,7 +8,7 @@ kind: "guide"
 title: "How to join selected chats from a Telegram folder link"
 short: "Shared folder links"
 search_terms: "Telegram shared folder link how to join just one group from a Telegram folder invite"
-description: "Open a trusted shared folder link in Navo. New chats are preselected. Choose Deselect all, check the groups or channels you want and select Add Folder."
+description: "The Navo 4.3.4 preview preselects new chats in shared folders. Use Deselect all and check only the groups or channels you intend to join."
 heading: "Check what you are joining before you accept"
 steps:
   - "Check the current account and who sent the invitation. Open the link and read the folder name and each chat title."

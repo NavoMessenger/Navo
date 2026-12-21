@@ -19,4 +19,5 @@ question: "Bisakah dukungan Navo mengirim kode baru?"
 tip: "Pengiriman kode diatur oleh Telegram. Untuk melaporkan kesalahan tampilan Navo, sertakan versi dan pesan kesalahan yang sudah disamarkan. Rahasiakan kode, kata sandi, dan data sesi Anda."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Jika hitung mundur dimulai lagi, catat metode pengiriman dan sisa waktunya. Jangan bagikan kode atau tangkapan layar masuk."
 ---

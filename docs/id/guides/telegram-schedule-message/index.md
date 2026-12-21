@@ -19,4 +19,5 @@ question: "Bagaimana cara mengedit isi pesan terjadwal?"
 tip: "Daftar pesan menyediakan pilihan ubah jadwal dan batal. Batalkan pesan lama sebelum terkirim, pastikan sudah hilang lalu jadwalkan teks baru. Jika waktunya lewat, periksa riwayat grup agar pesan tidak terkirim dua kali."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Pukul 18.00 di UTC+8 sama dengan 10.00 UTC. Cantumkan zona waktu acara di pesan dan periksa waktu pengiriman secara terpisah."
 ---

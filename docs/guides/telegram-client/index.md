@@ -14,5 +14,6 @@ steps:
   - "AI is optional. Review the provider and privacy settings before enabling it. You can keep the official app installed."
 question: "What should I check before signing in?"
 tip: "Navo is built with Flutter and Telegram’s TDLib. Check the download source, review the code and read which data may go to a translation or AI provider. Allow notifications only if you want alerts. To finish testing, sign out of Navo from the menu next to your account."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
 ---

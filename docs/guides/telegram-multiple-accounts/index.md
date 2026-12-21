@@ -14,5 +14,7 @@ steps:
   - "Before sending, check the avatar and open the intended group under that profile."
 question: "Do I need another number for my work groups?"
 tip: "Only if you want a separate account. Chat folders can organize one account, but everyone still sees the same sender. Signing in on a laptop also keeps the same identity."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+illustration: "Navo 4.3.4 interface preview with fictional data"
 ---

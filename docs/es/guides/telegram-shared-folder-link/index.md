@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cómo elegir grupos de una carpeta compartida de Telegram"
 short: "Carpetas compartidas"
 search_terms: "carpeta compartida de Telegram cómo unirme a un solo grupo desde el enlace de una carpeta de Telegram"
-description: "Abre en Navo una invitación de confianza. Los chats nuevos vienen marcados. Pulsa Deseleccionar todo, marca los que quieras y elige Añadir carpeta."
+description: "En la versión de prueba de Navo 4.3.4, los chats nuevos de la carpeta compartida ya vienen marcados. Desmarca todos y elige solo los grupos o canales que quieras."
 heading: "Comprueba a qué grupos te vas a unir"
 steps:
   - "Revisa tu cuenta y quién envió el enlace. Ábrelo y lee el nombre de la carpeta y los de los grupos y canales."

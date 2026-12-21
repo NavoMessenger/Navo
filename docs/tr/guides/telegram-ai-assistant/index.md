@@ -14,5 +14,7 @@ steps:
   - "Bir kişiyle özel sohbeti açın. Taslaktaki isim ve sayıları kontrol edip düzenleyerek gönderin."
 question: "Yanıt önerisi neden görünmüyor?"
 tip: "Bu sohbette akıllı yanıtların açık olduğunu ve bir model seçtiğinizi doğrulayın. Her mesajı kendiniz onaylamak istiyorsanız otomatik gönderimi kapalı tutun."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "“İkisini de getiririm” iki bisiklet sözü verir. Elinizde tek bisiklet varsa taslağı göndermeden düzeltin."
 ---

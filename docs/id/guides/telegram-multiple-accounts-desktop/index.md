@@ -15,7 +15,9 @@ steps:
   - "Beralih profil, periksa foto di obrolan yang Anda kenal, lalu uji akun mana yang menerima notifikasi."
 question: "Mengapa obrolan pribadi saya muncul lagi?"
 tip: "Anda mungkin mengonfirmasi dari akun pribadi. Periksa daftar akun di komputer, lalu pilih akun kerja di HP sebelum mencoba lagi."
-example: "Jika kedua akun tergabung dalam grup proyek yang sama, periksa profil saat membuka notifikasi. Nama grup saja tidak menunjukkan akun yang akan mengirim balasan."
+example: "Kedua profil bernama Alex. Tanda centang berpindah dari nomor berakhiran 01 ke 02. Angka 3 menunjukkan pesan belum dibaca. Buka satu notifikasi dari tiap akun dan periksa centang sebelum membalas."
 last_modified_at: "2026-12-21"
 session: "Untuk menutup satu sesi, buka menu di samping akun tersebut lalu pilih keluar dan cabut sesi. Beralih profil saja akan membuat kedua sesi tetap aktif."
+illustration: "Contoh tampilan Navo 4.3.4 dengan data fiktif"
+published_on: "2026-12-21"
 ---

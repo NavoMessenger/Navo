@@ -10,6 +10,7 @@
   <div class="support-shell">
     <div class="support-card support-card--checklist">
       <h2>{{ page.checklist | escape }}</h2>
+      {% include edition.html %}
       <ul class="support-checklist">
         {% for fix in page.fixes %}<li>{{ fix | escape }}</li>{% endfor %}
       </ul>

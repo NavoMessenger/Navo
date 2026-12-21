@@ -20,5 +20,6 @@ comparison:
   - ["Traducción", "Telegram Premium permite traducir chats completos.", "Elige el idioma de destino y configura la traducción automática por chat."]
   - ["Resúmenes con IA", "Resume publicaciones largas de canales y páginas de Vista rápida.", "Resume mensajes sin leer o un periodo del chat. El proveedor de IA elegido puede recibir fragmentos."]
 last_modified_at: "2026-12-21"
-cost: "Antes de activar la IA, consulta con el proveedor las tarifas de suscripción y consumo."
+cost: "Compara el mismo mensaje del grupo con la misma cuenta. Revisa el aviso de Premium en Telegram y las tarifas del proveedor de IA en Navo. Las fuentes de Telegram describen la aplicación oficial."
+published_on: "2026-12-21"
 ---

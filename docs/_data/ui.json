@@ -46,7 +46,19 @@
     "versionNote": "Based on a development build. Features and menus may differ in released versions.",
     "safety": "Account privacy and security",
     "groups": "Groups and message filters",
-    "showAnswer": "See the recommended action"
+    "showAnswer": "See the recommended action",
+    "os": [
+      "Choose a camera",
+      "Switch front and back",
+      "Start screen sharing",
+      "Available",
+      "Unavailable",
+      "What the 4.3.4 controls support. Check audio separately with the other person."
+    ],
+    "edition": "Check the version on your device first. The APK and DMG linked here are 4.3.3. The Windows installer and ZIP are 4.2.2. Store versions may differ.",
+    "menu": "English menu labels",
+    "shotHeight": 452,
+    "translationTest": "Please send the new route map before Friday."
   },
   "zh-CN": {
     "language": "选择语言",
@@ -95,7 +107,19 @@
     "versionNote": "本文依据开发版编写，已发布版本的功能和菜单可能不同。",
     "safety": "账号与隐私",
     "groups": "群组与消息管理",
-    "showAnswer": "查看建议做法"
+    "showAnswer": "查看建议做法",
+    "os": [
+      "按名称选摄像头",
+      "切换前后摄像头",
+      "发起屏幕共享",
+      "支持",
+      "不支持",
+      "表中列出 4.3.4 的操作入口。请让对方单独确认能否听到声音。"
+    ],
+    "edition": "先看设备上安装的版本。这里的 APK 和 DMG 为 4.3.3，Windows 安装包与 ZIP 为 4.2.2，商店版本请以当地页面为准。",
+    "menu": "英文界面对应选项",
+    "shotHeight": 420,
+    "translationTest": "请在周五之前发一下新的路线图。"
   },
   "ru": {
     "language": "Выберите язык",
@@ -144,7 +168,19 @@
     "versionNote": "Руководство составлено по версии в разработке. В выпущенных версиях меню и функции могут отличаться.",
     "safety": "Защита аккаунта и конфиденциальность",
     "groups": "Группы и фильтры сообщений",
-    "showAnswer": "Как поступить"
+    "showAnswer": "Как поступить",
+    "os": [
+      "Выбор камеры по имени",
+      "Смена передней и задней камер",
+      "Запуск демонстрации экрана",
+      "Да",
+      "Нет",
+      "Возможности интерфейса 4.3.4. Отдельно спросите собеседника, слышен ли звук."
+    ],
+    "edition": "Сначала проверьте версию приложения. Здесь доступны APK и DMG 4.3.3, а также установщик и ZIP для Windows 4.2.2. В магазинах версия может отличаться.",
+    "menu": "Названия в английском меню",
+    "shotHeight": 452,
+    "translationTest": "Пришлите новую карту маршрута до пятницы."
   },
   "es": {
     "language": "Elegir idioma",
@@ -193,7 +229,19 @@
     "versionNote": "Guía basada en una versión en desarrollo. Los menús y las funciones pueden variar en las versiones publicadas.",
     "safety": "Privacidad y seguridad de la cuenta",
     "groups": "Grupos y filtros de mensajes",
-    "showAnswer": "Ver qué hacer"
+    "showAnswer": "Ver qué hacer",
+    "os": [
+      "Elegir cámara por nombre",
+      "Alternar cámara frontal y trasera",
+      "Iniciar pantalla compartida",
+      "Sí",
+      "No",
+      "Controles de la versión 4.3.4. Pregunta por separado si se oye el audio."
+    ],
+    "edition": "Comprueba la versión instalada. Aquí encontrarás el APK y el DMG de la 4.3.3 y el instalador y el ZIP de Windows de la 4.2.2. Las tiendas pueden ofrecer otras versiones.",
+    "menu": "Nombres en la interfaz en inglés",
+    "shotHeight": 452,
+    "translationTest": "Envía el nuevo mapa de la ruta antes del viernes, por favor."
   },
   "pt-BR": {
     "language": "Escolha o idioma",
@@ -242,7 +290,19 @@
     "versionNote": "Guia baseado na versão em desenvolvimento. Os recursos e menus podem variar nas versões publicadas.",
     "safety": "Privacidade e segurança da conta",
     "groups": "Grupos e filtros de mensagens",
-    "showAnswer": "Ver como proceder"
+    "showAnswer": "Ver como proceder",
+    "os": [
+      "Selecionar câmera pelo nome",
+      "Alternar entre câmera frontal e traseira",
+      "Iniciar compartilhamento de tela",
+      "Sim",
+      "Não",
+      "Controles da versão 4.3.4. Confirme à parte se a outra pessoa ouve o áudio."
+    ],
+    "edition": "Confira a versão instalada. O APK e o DMG disponíveis aqui são da versão 4.3.3. O instalador e o ZIP para Windows são da 4.2.2. A versão nas lojas pode variar.",
+    "menu": "Opções no menu em inglês",
+    "shotHeight": 452,
+    "translationTest": "Por favor, envie o novo mapa do trajeto antes de sexta-feira."
   },
   "ar": {
     "language": "اختر اللغة",
@@ -291,7 +351,19 @@
     "versionNote": "يعتمد الدليل على إصدار قيد التطوير. قد تختلف القوائم والميزات في الإصدارات المنشورة.",
     "safety": "خصوصية الحساب وأمانه",
     "groups": "المجموعات وتصفية الرسائل",
-    "showAnswer": "عرض الإجراء المقترح"
+    "showAnswer": "عرض الإجراء المقترح",
+    "os": [
+      "اختيار الكاميرا بالاسم",
+      "التبديل بين الكاميرتين الأمامية والخلفية",
+      "بدء مشاركة الشاشة",
+      "متاح",
+      "غير متاح",
+      "خيارات الإصدار 4.3.4. اسأل الطرف الآخر أيضًا إن كان يسمع الصوت."
+    ],
+    "edition": "تحقّق من إصدار التطبيق المثبّت. يتوفر هنا ملفا APK وDMG للإصدار 4.3.3، ومثبّت Windows وملف ZIP للإصدار 4.2.2. قد يختلف الإصدار في المتاجر.",
+    "menu": "أسماء الخيارات في الواجهة الإنجليزية",
+    "shotHeight": 452,
+    "translationTest": "يرجى إرسال خريطة المسار الجديدة قبل يوم الجمعة."
   },
   "fa": {
     "language": "انتخاب زبان",
@@ -340,7 +412,19 @@
     "versionNote": "این راهنما بر اساس نسخهٔ در حال توسعه نوشته شده است. امکانات و منوها در نسخه‌های منتشرشده ممکن است متفاوت باشند.",
     "safety": "حریم خصوصی و امنیت حساب",
     "groups": "گروه‌ها و فیلتر پیام‌ها",
-    "showAnswer": "مشاهدهٔ راهکار پیشنهادی"
+    "showAnswer": "مشاهدهٔ راهکار پیشنهادی",
+    "os": [
+      "انتخاب دوربین با نام",
+      "جابه‌جایی بین دوربین جلو و پشت",
+      "شروع اشتراک‌گذاری صفحه",
+      "دارد",
+      "ندارد",
+      "گزینه‌های نسخهٔ 4.3.4. جداگانه از طرف مقابل بپرسید که صدا را هم می‌شنود یا خیر."
+    ],
+    "edition": "نسخهٔ نصب‌شده را بررسی کنید. فایل‌های APK و DMG اینجا برای نسخهٔ 4.3.3 و فایل نصب و ZIP ویندوز برای نسخهٔ 4.2.2 هستند. نسخهٔ فروشگاه ممکن است متفاوت باشد.",
+    "menu": "نام گزینه‌ها در منوی انگلیسی",
+    "shotHeight": 452,
+    "translationTest": "لطفاً نقشهٔ جدید مسیر را پیش از جمعه بفرستید."
   },
   "tr": {
     "language": "Dil seçin",
@@ -389,7 +473,19 @@
     "versionNote": "Bu rehber geliştirme sürümüne dayanır. Yayımlanan sürümlerde menüler ve özellikler değişebilir.",
     "safety": "Hesap gizliliği ve güvenlik",
     "groups": "Gruplar ve mesaj filtreleri",
-    "showAnswer": "Önerilen adımı göster"
+    "showAnswer": "Önerilen adımı göster",
+    "os": [
+      "Adıyla kamera seçme",
+      "Ön ve arka kamera arasında geçiş",
+      "Ekran paylaşımı başlatma",
+      "Var",
+      "Yok",
+      "4.3.4 sürümündeki seçenekler. Sesin iletilip iletilmediğini ayrıca sorun."
+    ],
+    "edition": "Önce yüklü sürümü kontrol edin. Buradaki APK ve DMG dosyaları 4.3.3, Windows yükleyicisi ve ZIP dosyası 4.2.2 sürümüne aittir. Mağaza sürümleri farklı olabilir.",
+    "menu": "İngilizce menü adları",
+    "shotHeight": 452,
+    "translationTest": "Lütfen yeni rota haritasını cumadan önce gönderin."
   },
   "id": {
     "language": "Pilih bahasa",
@@ -438,7 +534,19 @@
     "versionNote": "Panduan ini mengacu pada versi pengembangan. Menu dan fitur pada versi yang sudah dirilis bisa berbeda.",
     "safety": "Privasi dan keamanan akun",
     "groups": "Grup dan filter pesan",
-    "showAnswer": "Lihat langkah yang disarankan"
+    "showAnswer": "Lihat langkah yang disarankan",
+    "os": [
+      "Pilih kamera berdasarkan nama",
+      "Beralih kamera depan dan belakang",
+      "Mulai berbagi layar",
+      "Tersedia",
+      "Tidak tersedia",
+      "Kontrol di versi 4.3.4. Tanyakan secara terpisah apakah suara terdengar."
+    ],
+    "edition": "Periksa versi yang terpasang. APK dan DMG di sini menggunakan versi 4.3.3, sedangkan penginstal Windows dan ZIP menggunakan 4.2.2. Versi di toko aplikasi bisa berbeda.",
+    "menu": "Nama menu dalam bahasa Inggris",
+    "shotHeight": 452,
+    "translationTest": "Tolong kirim peta rute yang baru sebelum hari Jumat."
   },
   "ja": {
     "language": "言語を選択",
@@ -487,6 +595,18 @@
     "versionNote": "開発版をもとにしたガイドです。公開版ではメニューや使える機能が異なる場合があります。",
     "safety": "アカウントとプライバシー",
     "groups": "グループとメッセージの管理",
-    "showAnswer": "対応方法を見る"
+    "showAnswer": "対応方法を見る",
+    "os": [
+      "カメラ名で選択",
+      "前面と背面を切り替え",
+      "画面共有を開始",
+      "対応",
+      "非対応",
+      "4.3.4 の操作項目です。音声も届くかどうかは相手に別途確認します。"
+    ],
+    "edition": "インストール済みのバージョンを確認してください。掲載中の APK と DMG は 4.3.3、Windows のインストーラーと ZIP は 4.2.2 です。ストア版は異なる場合があります。",
+    "menu": "英語表示の項目名",
+    "shotHeight": 452,
+    "translationTest": "金曜日までに新しいルートの地図を送ってください。"
   }
 }

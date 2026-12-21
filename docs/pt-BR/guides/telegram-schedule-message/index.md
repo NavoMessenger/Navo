@@ -19,4 +19,5 @@ question: "Como editar o texto de uma mensagem agendada?"
 tip: "A lista oferece reagendamento e cancelamento. Cancele a mensagem original, confira se saiu da lista e agende o texto corrigido. Se o horário já passou, consulte o histórico antes de enviar outra vez."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "18h em UTC+8 equivalem a 10h UTC. Escreva o fuso do evento no texto e confira separadamente a hora de envio."
 ---

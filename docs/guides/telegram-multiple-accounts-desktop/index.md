@@ -15,7 +15,9 @@ steps:
   - "Switch profiles, open a familiar chat and check the sender avatar. Test which account receives a notification."
 question: "Why did my personal chats appear again?"
 tip: "The phone may have approved the QR code under your personal profile. Check the account list and select the work profile on the phone before trying again."
-example: "If both accounts belong to the same project group, check your profile before replying to a desktop notification. The group name alone cannot tell you who will send the reply."
+example: "Two profiles named Alex. The check mark moves from the number ending in 01 to 02. The 3 is an unread count. Open a notification from each account and verify the check mark before replying."
 last_modified_at: "2026-12-21"
 session: "To end one session, open the menu next to that profile and choose Log out and revoke session. Simply selecting a different profile keeps both signed in."
+illustration: "Navo 4.3.4 interface preview with fictional data"
+published_on: "2026-12-21"
 ---

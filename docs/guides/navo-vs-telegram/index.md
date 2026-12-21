@@ -20,5 +20,6 @@ comparison:
   - ["Translation", "Telegram Premium offers whole-chat translation.", "Choose a target language and set automatic translation per chat."]
   - ["AI summaries", "Summarize long channel posts and Instant View pages.", "Summarize unread messages or a period of group history. Excerpts may go to your selected AI provider."]
 last_modified_at: "2026-12-21"
-cost: "Check any subscription or usage fees with the selected provider before enabling AI."
+cost: "Compare the same group, account and message. Check the Premium label in Telegram and the selected AI provider’s fees in Navo before enabling either feature. Telegram links below describe the official app."
+published_on: "2026-12-21"
 ---

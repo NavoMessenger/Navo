@@ -19,4 +19,5 @@ question: "Can I edit the text of a scheduled message?"
 tip: "The pending list offers Reschedule and Cancel. To change the wording, cancel the original before it sends, verify it is gone and schedule the corrected text. Check chat history first if the time has already passed."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "18:00 in UTC+8 is 10:00 UTC. If the group spans time zones, include the event’s time zone in the text and double-check the scheduled send time separately."
 ---

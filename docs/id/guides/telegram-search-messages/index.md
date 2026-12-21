@@ -18,4 +18,5 @@ question: "Bisakah saya mencari hanya berdasarkan pengirim atau tanggal?"
 tip: "Pencarian dalam chat Navo memerlukan kata kunci. Nama dan tanggal yang terlihat membantu memilih hasil. Coba nama tempat, kata asli atau nama file. Teks terjemahan, tulisan dalam gambar, dan pesan terhapus mungkin tidak muncul."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Jika nama tempat terjemahan tidak ditemukan, salin kata khas dari pesan asli. Cari nama berkas beserta ekstensinya secara terpisah."
 ---

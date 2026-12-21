@@ -18,4 +18,5 @@ question: "¿Se puede buscar solo por remitente o fecha?"
 tip: "La búsqueda del chat necesita texto. Usa el nombre y la fecha visibles para elegir entre resultados. Prueba con un lugar o un nombre de archivo. La traducción, el texto en imágenes o los mensajes borrados pueden no aparecer."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Si el nombre traducido del lugar no da resultados, copia una palabra distintiva del original. Prueba aparte el nombre del archivo con su extensión."
 ---

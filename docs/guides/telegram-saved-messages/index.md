@@ -18,4 +18,5 @@ question: "Will the saved copy reflect later edits?"
 tip: "Check the source chat for changes. A forward captures the message at the time you saved it. Save an independent file if you need a local copy. Respect forwarding restrictions on protected content."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Save a test message that says “08:00”. Have the author change it to “08:30”. Compare the forwarded copy with the source before using it as a reminder."
 ---

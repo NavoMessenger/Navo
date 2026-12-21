@@ -454,11 +454,6 @@ body:has(.language-sheet[open]) { overflow:hidden; }
   .product .support-contact__actions { min-width:0; width:100%; }
 }
 .chapter header small { display:block; margin-block-start:.85rem; color:var(--navo-muted); }
-.profiles { margin:1.5rem 0; padding:1.25rem; background:var(--mist); border-radius:1.25rem; }
-.profiles figcaption { margin:0 0 .85rem; color:var(--navo-muted); font-size:.95rem; }
-.profiles div { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; padding:.85rem; border-radius:.9rem; background:var(--paper); }
-.profiles div+div { margin-top:.6rem; color:var(--navo-blue-deep); box-shadow:inset 0 0 0 2px var(--navo-blue); }
-.profiles svg { margin-inline-start:auto; }
 .language-list p { text-align:match-parent; }
 .product .support-contact .home-btn--secondary { background:transparent; color:white; }
 
@@ -475,3 +470,24 @@ body:has(.language-sheet[open]) { overflow:hidden; }
   .guide-jumps { gap:.45rem; margin-block-end:1.6rem; }
   .guide-jumps a { font-size:.88rem; padding:.5rem .75rem; }
 }
+
+/* Release context and reproducible examples in the guide column. */
+.release-info, .chapter .control-names { font-size:.92rem; line-height:1.65; color:var(--navo-ink-soft); overflow-wrap:anywhere; }
+.release-info a { color:var(--navo-blue-deep); margin-inline-end:.45rem; }
+.home-platforms .release-info { text-align:center; margin:0 auto 1.2rem; max-width:46rem; }
+.chapter .control-names { margin:-.5rem 0 1.1rem; }
+.chapter .field-check { border-inline-start:3px solid var(--navo-blue); padding-inline-start:1rem; margin-block:1.45rem; }
+.sequence { margin:.8rem 0; }
+.sequence dt,.switch-frames b { font-size:.94rem; font-weight:600; color:var(--navo-blue-deep); }
+.sequence dd { margin:.15rem 0 1rem; color:var(--navo-ink); }
+.platform-matrix { margin-block:1.4rem; }
+.platform-matrix caption { padding:.6rem; text-align:start; }
+.platform-matrix thead th { font-size:.95rem; }
+.platform-matrix tbody td { border-block-end:1px solid var(--navo-line); }
+.switch-frames { margin:1.4rem 0; padding:1rem; background:var(--mist); border-radius:1.25rem; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.8rem; }
+.switch-frames figcaption { grid-column:1/-1; margin:0; }
+.switch-frames img,.share-preview img { display:block; width:100%; height:auto; border-radius:.85rem; margin-top:.5rem; }
+.share-preview { margin:.85rem 0; }
+.worked pre { border-radius:.85rem; padding:.85rem; font-size:.88rem; background:var(--paper); color:var(--navo-ink); white-space:pre-wrap; overflow-wrap:anywhere; text-align:left; }
+.chapter .sources+.implementation { margin-top:.5rem; }
+@media (max-width:720px) { .switch-frames { grid-template-columns:minmax(0,1fr); } }

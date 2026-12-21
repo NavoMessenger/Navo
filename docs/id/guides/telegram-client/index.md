@@ -14,5 +14,6 @@ steps:
   - "AI bersifat opsional. Tinjau kebijakan penyedia sebelum mengaktifkannya. Aplikasi resmi tetap bisa digunakan."
 question: "Apa yang perlu diperiksa sebelum masuk?"
 tip: "Navo menggunakan Flutter dan pustaka TDLib dari Telegram. Periksa sumber unduhan, baca kode sumber, dan pelajari data yang dapat diterima penyedia terjemahan atau AI. Izinkan notifikasi jika diperlukan. Setelah mencoba, Anda bisa keluar dari Navo lewat menu di samping akun."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
 ---

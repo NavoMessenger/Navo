@@ -1,0 +1,42 @@
+{% if page.timeline %}
+  <section class="worked">
+    <h2>{{ page.illustration | escape }}</h2>
+    <dl class="sequence">
+      {% for i in (0..2) %}
+        {% assign pos = i | times: 2 %}
+        {% assign message = pos | plus: 1 %}
+        <dt>{{ page.timeline[pos] | escape }}</dt>
+        <dd>{{ page.timeline[message] | escape }}</dd>
+      {% endfor %}
+    </dl>
+    <p>{{ page.timeline[6] | escape }}</p>
+  </section>
+{% elsif page.network %}
+  <section class="worked">
+    <h2>{{ ui.example }}</h2>
+    <dl class="sequence">
+      <dt>{{ page.network[0] }} · {{ page.network[1] }}</dt>
+      <dd>{{ page.network[2] }}</dd>
+      <dt><bdi>Wi-Fi</bdi> · {{ page.network[3] }}</dt>
+      <dd>{{ page.network[4] }}</dd>
+    </dl>
+  </section>
+{% elsif page.view == 'call' or page.view == 'screen' %}
+  <div class="comparison platform-matrix">
+    <table>
+      <caption>{{ ui.os[5] | escape }}</caption>
+      <thead><tr>
+        <th scope="col">{{ page.short | escape }}</th><th scope="col"><bdi>Windows / macOS</bdi></th><th scope="col"><bdi>Android / iOS</bdi></th>
+      </tr></thead>
+      <tbody>
+        {% for i in (0..2) %}
+        <tr>
+          <th scope="row">{{ ui.os[i] | escape }}</th>
+          <td>{% if i == 1 %}{{ ui.os[4] }}{% else %}{{ ui.os[3] }}{% endif %}</td>
+          <td>{% if i == 1 %}{{ ui.os[3] }}{% else %}{{ ui.os[4] }}{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endif %}

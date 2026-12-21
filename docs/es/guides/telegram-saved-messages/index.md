@@ -18,4 +18,5 @@ question: "¿Se actualiza la copia si cambia el original?"
 tip: "El reenvío conserva el contenido de ese momento. Vuelve al grupo para comprobar cambios. Para tener el archivo en el dispositivo, guarda una copia aparte. Respeta las restricciones de reenvío."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Guarda un mensaje de prueba que diga «8:00». Pide al autor que lo cambie a «8:30». Compara la copia con el original antes de crear un recordatorio."
 ---

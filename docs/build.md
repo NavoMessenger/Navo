@@ -1,93 +1,87 @@
 ---
 layout: default
-title: Build
+lang: en
+title: Build Navo Messenger from source
+description: Get the Navo client source, check your Flutter toolchain and choose a build target for Android, iOS, macOS or Windows.
 permalink: /build.html
 nav_order: 3
+last_modified_at: "2026-12-21"
 ---
 
-# Building from source
+# Build Navo Messenger from source
 
-**End users should use [prebuilt Releases](https://github.com/NavoMessenger/Navo/releases/latest).** This guide is for developers and contributors.
+For an everyday installation, [choose a download for your device](/download.html). To compile Navo, use the [Navo-Client source repository](https://github.com/NavoMessenger/Navo-Client). The separate [Navo releases repository](https://github.com/NavoMessenger/Navo/releases) hosts the website and published packages.
 
-Source of truth: **[NavoMessenger/Navo](https://github.com/NavoMessenger/Navo)**.
+## Check the target and tools
 
-## Prerequisites
+Use the [build instructions for your checkout](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.md) to match Flutter, native dependencies and signing tools. A successful Flutter check alone does not verify the TDLib libraries for your target.
 
-- [Flutter](https://docs.flutter.dev/get-started/install) stable (match the version in the main repo’s `pubspec.yaml` / CI)
-- Platform toolchains:
-  - **Android:** Android SDK, NDK as required by the project
-  - **Windows:** Visual Studio with Desktop development C++
-  - **macOS / iOS:** Xcode + CocoaPods
-- Telegram API credentials from [my.telegram.org](https://my.telegram.org) (`api_id`, `api_hash`)
-- Git, CMake / platform build tools for TDLib native libraries
+| Target | Build host | Check first |
+| --- | --- | --- |
+| Android APK or AAB | Linux x86_64 or Apple silicon Mac | JDK, Android SDK, NDK and the Firebase configuration |
+| iOS IPA | macOS | Xcode, CocoaPods and provisioning |
+| macOS DMG or PKG | Apple silicon Mac | Xcode, CocoaPods and the signing identity for your distribution channel |
+| Windows EXE or ZIP | Windows x64 | Visual Studio C++ tooling, Git Bash and [the Windows Flutter pin](https://github.com/NavoMessenger/Navo-Client/blob/main/windows/flutter_sdk.version) |
 
-Exact dependency pins and env vars live in the main repository — follow its README and CI workflows when they differ from this summary.
-
-## Clone & setup
+## Prepare a checkout {#clone--setup}
 
 ```bash
-git clone https://github.com/NavoMessenger/Navo.git
-cd Navo
+git clone https://github.com/NavoMessenger/Navo-Client.git
+cd Navo-Client
+flutter doctor -v
 flutter pub get
+dart pub get --directory buildscripts
+python3 scripts/release/credentials.py client-env
 ```
 
-Configure `api_id` / `api_hash` as documented in the main repo (typically via local config or dart-define; **do not commit secrets**).
+Use your own [Telegram API credentials](https://my.telegram.org/apps). Follow the [credential setup instructions](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.md#credentials) for the selected platform. Keep signing keys and passwords out of source control and out of the distributed app.
 
-## Build: Android
+## Android {#build-android}
+
+For a single ARM64 APK, initialize the Android target and complete its local configuration before running the build.
 
 ```bash
-flutter build apk
-# or
-flutter build appbundle
+python3 scripts/release/credentials.py init --platform android
+python3 scripts/release/credentials.py run android -- --arch=arm64
 ```
 
-Outputs are under `build/app/outputs/`. For signed store builds, use your keystore and the project’s signing config.
+For an Android App Bundle, use the Android build command with `--aab` in place of `--arch=arm64`.
 
-## Build: Windows
+## Windows {#build-windows}
+
+Run these commands in PowerShell. For a portable build, extract the entire ZIP and keep the libraries beside the executable.
+
+```powershell
+python scripts/release/credentials.py init --platform windows
+python scripts/release/credentials.py run windows -- --arch=amd64
+```
+
+## macOS {#build-macos}
+
+Choose the distribution channel before configuring signing. This command targets Apple silicon.
 
 ```bash
-flutter build windows
+python3 scripts/release/credentials.py init --platform macos
+python3 scripts/release/credentials.py run macos -- --arch=arm64
 ```
 
-Requires a Windows machine with the Flutter desktop toolchain. Packaging into an installer (`.exe` / `.msi`) is handled by the project’s release scripts or CI when available.
+## iOS {#ios}
 
-## Build: macOS
+Check that the bundle identifier, signing team and provisioning profile agree in Xcode before creating an archive.
 
 ```bash
-flutter build macos
+python3 scripts/release/credentials.py init --platform ios
+python3 scripts/release/credentials.py run ios
 ```
-
-Optional: code-sign with an Apple Developer ID for distribution outside the App Store. Unsigned builds work for local use; first-run Gatekeeper prompts are expected.
-
-## Build: iOS {#ios}
-
-> **For developers only.** End users should install the public beta through [TestFlight](https://testflight.apple.com/join/mC3AXH8K). An Apple Developer Program membership is required to run a source build on devices and to ship through Apple distribution.
-
-1. Join the [Apple Developer Program](https://developer.apple.com/programs/).
-2. Open the iOS project in Xcode and configure signing (team, bundle id).
-3. Build:
-
-```bash
-flutter build ios
-```
-
-Then archive / distribute via Xcode as usual. The public App Store release is in preparation; this path is not a substitute for end-user distribution.
 
 ## TDLib native libraries
 
-Navo talks to Telegram through **TDLib** (`libtdjson`) via Dart FFI. Native libraries are **built from source per platform** and are not committed to the repository.
-
-Follow the main repo’s scripts or CI jobs (for example the Android APK workflow) to compile TDLib for your target. Rebuild TDLib when upgrading TDLib versions.
+If a build cannot load TDLib, check the target architecture and native library paths in the [native build reference](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.md#native-libraries-and-symbols) before changing Dart dependencies.
 
 ## CI
 
-Automated builds run on GitHub Actions in the main repo, including:
-
-- [master-apk.yml](https://github.com/NavoMessenger/Navo/actions/workflows/master-apk.yml)
-
-Use CI logs as the reference for exact Flutter versions, NDK, and TDLib steps.
+See the [client workflow instructions](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.md#github-actions) for automation and packaging. A local build does not publish a release.
 
 ## Related
 
-- [Download & install](download.html) — prebuilt packages for users
-- [Navo on GitHub](https://github.com/NavoMessenger/Navo)
+[English](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.md) · [简体中文](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.zh-CN.md) · [Русский](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.ru.md) · [Español](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.es.md) · [Português](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.pt-BR.md) · [العربية](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.ar.md) · [فارسی](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.fa.md) · [Türkçe](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.tr.md) · [Bahasa Indonesia](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.id.md) · [日本語](https://github.com/NavoMessenger/Navo-Client/blob/main/docs/BUILD.ja.md)

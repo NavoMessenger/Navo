@@ -14,5 +14,7 @@ steps:
   - "Göndermeden önce profil resmini kontrol edip doğru grubu açın."
 question: "İş gruplarını ayırmak için ikinci numara gerekir mi?"
 tip: "Sohbetleri düzenlemek için klasörler yeterlidir. Başka bir hesaptan yazmak için farklı bir numara gerekir. Bilgisayardan aynı numarayla giriş yaptığınızda kimliğiniz değişmez."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+illustration: "Kurgusal verilerle Navo 4.3.4 arayüzü"
 ---

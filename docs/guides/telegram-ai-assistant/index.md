@@ -14,5 +14,7 @@ steps:
   - "Open a private chat with a person. Review the proposed reply, correct any promises or numbers, then send it."
 question: "Why is there no suggested reply?"
 tip: "Check that smart replies are on for this conversation and that a model is selected. Keep Auto-send off if every reply needs your approval."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "“I’ll bring both” commits you to a second bike. If you only have one, change the draft before sending."
 ---

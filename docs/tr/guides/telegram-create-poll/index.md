@@ -8,7 +8,7 @@ kind: "guide"
 title: "Telegram grubunda anonim anket nasıl oluşturulur?"
 short: "Grup anketi"
 search_terms: "Telegram anket oluşturma Telegram grubunda tek seçenekli anonim anket nasıl yapılır"
-description: "Navo’da grubun ek menüsünden Poll seçeneğini açın. Soruyu ve 2 ila 10 seçeneği girin. Bu sürümde anket anonimdir ve her kişi tek yanıt seçer."
+description: "Navo 4.3.4 geliştirme sürümünde grubun ek menüsünden anketi seçip 2 ila 10 seçenek girin. Bu düzenleyici anonim ve tek seçimli anket oluşturur."
 heading: "Karar verebileceğiniz bir soru hazırlayın"
 steps:
   - "Grubu açıp mesaj alanının yanındaki ek düğmesine dokunun. Poll yoksa grupta anket gönderme izninizi kontrol edin."

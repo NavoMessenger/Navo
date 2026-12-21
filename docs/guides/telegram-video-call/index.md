@@ -8,7 +8,7 @@ kind: "guide"
 title: "How to start a Telegram video call and switch cameras"
 short: "Video calls"
 search_terms: "Telegram video call how to select a camera for a Telegram call on a laptop"
-description: "In Navo, open a private chat and choose Video call from the top menu. For a group, use Video chat to join a call or start one if you have permission."
+description: "In the Navo 4.3.4 preview, choose Video call for one person or Video chat for a group. Group permissions control who can start the call."
 heading: "Check your camera and microphone before the conversation starts"
 steps:
   - "Open the contact’s chat and select Video call. The option depends on whether the person can receive calls and supports video."

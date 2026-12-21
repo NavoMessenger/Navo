@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cómo compartir pantalla en una llamada de Telegram desde el PC o Mac"
 short: "Compartir pantalla"
 search_terms: "compartir pantalla en Telegram cómo compartir la pantalla del PC en una llamada de Telegram"
-description: "En Navo para Windows y Mac puedes mostrar una ventana o toda la pantalla. Esta versión para Android y iPhone no permite iniciar la transmisión de pantalla."
+description: "La versión de prueba de Navo 4.3.4 permite compartir una ventana o toda la pantalla en Windows y Mac. En Android y iPhone no se puede iniciar la presentación."
 heading: "Elige una ventana y deja de compartir al terminar"
 steps:
   - "Abre el documento y silencia las notificaciones privadas. Durante la llamada, pulsa Compartir pantalla y localiza la ventana o el monitor."

@@ -19,4 +19,5 @@ question: "Por que as mensagens só aparecem quando abro o aplicativo?"
 tip: "Compare o teste com a tela bloqueada e com o Navo aberto. Experimente outra rede. Informe ao suporte o aparelho, as versões do sistema e do Navo, o tipo de conversa e o atraso, sem enviar a conversa."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Peça que enviem A ao grupo silenciado e B à conversa com avisos. Anote os horários com a tela bloqueada. Se só B gerar alerta, confira primeiro as opções do grupo A."
 ---

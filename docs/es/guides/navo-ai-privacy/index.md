@@ -8,7 +8,7 @@ kind: "guide"
 title: "¿Qué mensajes de Telegram recibe el proveedor de IA de Navo?"
 short: "Privacidad de la IA"
 search_terms: "privacidad de la IA en Navo qué mensajes recibe el proveedor de IA al resumir un chat en Navo"
-description: "El asistente de IA de Navo viene desactivado. Al activarlo, los resúmenes y las respuestas pueden enviar fragmentos al proveedor elegido. La traducción se configura por separado."
+description: "En Navo 4.3.4 en desarrollo, la IA está desactivada al inicio. Los resúmenes y borradores pueden enviar fragmentos al proveedor. La traducción se configura aparte."
 heading: "Revisa los datos que usa cada función y cómo desactivarla"
 steps:
   - "Los resúmenes pueden incluir mensajes sin leer o del período elegido, el título del chat y tus instrucciones. En los ajustes del asistente puedes ver el servicio o apagar la IA. La versión 4.3.4 en desarrollo usa NVIDIA de forma predeterminada. Otras anteriores pueden usar Ollama. Si configuras otra dirección, las solicitudes irán allí."

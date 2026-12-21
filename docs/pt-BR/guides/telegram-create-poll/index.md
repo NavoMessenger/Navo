@@ -8,7 +8,7 @@ kind: "guide"
 title: "Como criar uma enquete anônima no grupo do Telegram"
 short: "Enquetes em grupos"
 search_terms: "enquete no Telegram como fazer enquete anônima com uma resposta no grupo do Telegram"
-description: "Abra os anexos do grupo e escolha Poll. Digite a pergunta e de 2 a 10 opções. Nesta versão do Navo, cada pessoa vota em uma opção de forma anônima."
+description: "Na prévia do Navo 4.3.4, escolha Enquete nos anexos do grupo e inclua de 2 a 10 opções. O editor cria enquetes anônimas de resposta única."
 heading: "Prepare a pergunta e as alternativas"
 steps:
   - "Abra o grupo e toque no botão de anexos ao lado da mensagem. Se faltar a opção de enquete, confira se o grupo permite que você publique uma."

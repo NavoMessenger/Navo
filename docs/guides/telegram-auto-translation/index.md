@@ -15,5 +15,7 @@ steps:
   - "Check a new message from another member. Open a second group to make sure it has no previous override."
 question: "How do I stop translation for just this group?"
 tip: "Open the group info screen and switch off Auto-translate in this chat. The default applies to chats without their own setting."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "Leave group A on the default setting and turn translation on in group B. With the default off, compare the same new sentence in both. Only B should show a translation."
 ---

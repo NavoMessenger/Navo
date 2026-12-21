@@ -19,4 +19,6 @@ question: "Mengapa gambar mini video masih terlihat?"
 tip: "Pratinjau dan media lama di cache bisa tetap terlihat. Perubahan ini mempertahankan unduhan lama. Memutar video secara manual masih bisa memakai kuota."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: ["Data seluler", "Video nonaktif, berkas aktif", "Video yang dikirim sebagai dokumen masih bisa diunduh.", "Video aktif", "Uji dengan video baru yang belum ada di cache."]
+network: ["Data seluler", "Video nonaktif, berkas aktif", "Video yang dikirim sebagai dokumen masih bisa diunduh.", "Video aktif", "Uji dengan video baru yang belum ada di cache."]
 ---

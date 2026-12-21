@@ -8,7 +8,7 @@ kind: "guide"
 title: "Como escolher grupos no link de uma pasta do Telegram"
 short: "Pasta compartilhada"
 search_terms: "pasta compartilhada do Telegram como entrar em só um grupo pelo link de pasta do Telegram"
-description: "Abra um convite confiável no Navo. Os novos chats já vêm marcados. Use Deselect all, escolha os grupos ou canais desejados e toque em Add Folder."
+description: "Na prévia do Navo 4.3.4, as novas conversas da pasta compartilhada vêm marcadas. Desmarque todas e selecione apenas os grupos ou canais desejados."
 heading: "Veja em quais conversas você vai entrar"
 steps:
   - "Confira a conta ativa e o remetente do convite. Abra o link e leia os nomes da pasta, dos grupos e dos canais."

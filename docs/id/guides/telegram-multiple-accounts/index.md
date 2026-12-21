@@ -14,5 +14,7 @@ steps:
   - "Periksa foto profil lalu buka grup tujuan sebelum mengirim."
 question: "Perlukah nomor lain untuk memisahkan grup kerja?"
 tip: "Folder cukup untuk mengelompokkan obrolan. Nomor lain diperlukan jika Anda ingin mengirim pesan dari akun terpisah. Masuk di laptop dengan nomor yang sama tetap menggunakan identitas yang sama."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+illustration: "Contoh tampilan Navo 4.3.4 dengan data fiktif"
 ---

@@ -14,5 +14,8 @@ steps:
   - "For a recap, open Chat summary and choose 24 hours or 7 days. Verify the decisions against the original messages before sharing an image."
 question: "Can I get a summary after reading the chat?"
 tip: "Yes. Choose a time range in Chat summary. Look up the last message about the decision in case someone changed the meeting time after the initial vote."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+timeline: ["Read 2 days ago", "Meet at 08:00 at the bridge.", "Read 3 hours ago", "Bridge closed. New meeting point at the east gate, 08:30.", "Unread, 10 minutes ago", "Who still needs lunch?", "An unread briefing can miss the change of plan. A 24-hour summary includes the correction. In a 7-day recap, check that the later time wins."]
+illustration: "Navo 4.3.4 interface preview with fictional data"
 ---

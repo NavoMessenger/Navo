@@ -1,3 +1,4 @@
+{% assign snapshot = 'https://github.com/NavoMessenger/Navo-Client/blob/56aebbce4f810b921078dea0abc0186606071846/' %}
 {% assign ui = site.data.ui[page.lang] %}
 {% assign t = site.data.product[page.lang] %}
 {% assign suffix = '' %}
@@ -49,16 +50,23 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "@id": "{{ t.root | absolute_url }}#app",
+    "@type": "WebPage",
+    "@id": "{{ url }}#page",
+    "url": {{ url | jsonify }},
+    "name": {{ title | jsonify }},
+    "description": {{ description | jsonify }},
     "inLanguage": {{ page.lang | jsonify }},
-    "name": "Navo Messenger",
-    "url": {{ t.root | absolute_url | jsonify }},
-    "description": {{ t.lead | jsonify }},
-    "image": "{{ '/images/banner.png' | absolute_url }}",
-    "applicationCategory": "CommunicationApplication",
-    "operatingSystem": ["Android", "iOS", "macOS", "Windows"],
-    "downloadUrl": "{{ t.root | append: 'download.html' | absolute_url }}"
+    "isPartOf": {"@type":"WebSite","@id":"{{ t.root | absolute_url }}#site","name":"Navo Messenger","url":{{ t.root | absolute_url | jsonify }}},
+    "about": {
+      "@type": "SoftwareApplication",
+      "@id": "{{ t.root | absolute_url }}#app",
+      "name": "Navo Messenger",
+      "url": {{ t.root | absolute_url | jsonify }},
+      "image": "{{ '/images/banner.png' | absolute_url }}",
+      "applicationCategory": "CommunicationApplication",
+      "operatingSystem": ["Android", "iOS", "macOS", "Windows"],
+      "downloadUrl": {{ t.root | append: 'download.html' | absolute_url | jsonify }}
+    }
   }
   </script>
   {% endif %}

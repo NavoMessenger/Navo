@@ -8,7 +8,7 @@ kind: "guide"
 title: "Telegram’da görüntülü arama nasıl yapılır, kamera nasıl değiştirilir?"
 short: "Görüntülü arama"
 search_terms: "Telegram görüntülü arama bilgisayarda Telegram araması için kamera nasıl seçilir"
-description: "Navo’da özel sohbetin üst menüsünden görüntülü aramayı seçin. Gruplarda süren görüntülü sohbete katılabilir veya yetkiniz varsa sohbeti başlatabilirsiniz."
+description: "Navo 4.3.4 geliştirme sürümünde özel sohbette görüntülü aramayı, grupta görüntülü sohbeti seçin. Grup araması başlatmak için yetki gerekir."
 heading: "Görüşme sırasında kamerayı ve mikrofonu kontrol edin"
 steps:
   - "Aramak istediğiniz kişinin sohbetini açın. Görüntülü arama seçeneği karşı tarafın arama izinlerine ve video desteğine bağlıdır."

@@ -16,4 +16,6 @@ steps:
 question: "Gizli sohbette çeviri menüsü neden yok?"
 tip: "Navo gizli sohbetlerde bu menüyü göstermez. Özel yazışmaları aktarmadan normal bir sohbette sıradan bir cümleyle deneyin."
 last_modified_at: "2026-12-21"
+check: "Aynı kişiden iki yeni mesaj isteyin. Yalnız “OK” çevrilmezse uzunluğu, ikisi de çevrilmezse sohbet ayarını ve hariç tutulan dilleri kontrol edin."
+published_on: "2026-12-21"
 ---

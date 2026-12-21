@@ -8,7 +8,7 @@ kind: "guide"
 title: "Navo hangi Telegram mesajlarını yapay zekâ hizmetine gönderiyor?"
 short: "Yapay zekâ ve gizlilik"
 search_terms: "Navo yapay zekâ gizliliği Navo özet çıkarırken hangi mesajları yapay zekâ hizmetine gönderiyor"
-description: "Navo’nun yapay zekâ asistanı başlangıçta kapalıdır. Açıldığında özetler ve yanıtlar için seçilen hizmete mesaj parçaları gönderilebilir. Çeviri ayrı ayarlanır."
+description: "Navo 4.3.4 geliştirme sürümünde yapay zekâ varsayılan olarak kapalıdır. Özet ve taslaklar için sağlayıcıya mesaj parçaları gönderilebilir. Çeviri ayrı ayarlanır."
 heading: "Her özelliğin kullandığı verileri ve kapatma yolunu inceleyin"
 steps:
   - "Özetler okunmamış veya seçilen döneme ait mesajları, sohbet başlığını ve talimatlarınızı içerebilir. Asistan ayarlarından hizmet adresini kontrol edin veya asistanı kapatın. 4.3.4 geliştirme sürümünde varsayılan hizmet NVIDIA’dır. Eski sürümler Ollama kullanabilir. Özel adres girerseniz istekler oraya gider."

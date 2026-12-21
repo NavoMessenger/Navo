@@ -8,7 +8,7 @@ kind: "guide"
 title: "Telegram aramasında bilgisayar ekranı nasıl paylaşılır?"
 short: "Ekran paylaşımı"
 search_terms: "Telegram ekran paylaşımı Telegram aramasında bilgisayar ekranı nasıl paylaşılır"
-description: "Windows ve Mac için Navo’da tek bir pencereyi veya ekranın tamamını paylaşabilirsiniz. Bu sürümde Android ve iPhone’dan ekran paylaşımı başlatılamaz."
+description: "Navo 4.3.4 geliştirme sürümünde Windows ve Mac’te bir pencereyi veya tüm ekranı paylaşın. Android ve iPhone’da paylaşım başlatılamaz."
 heading: "Pencereyi seçin ve görüşmeyi kapatmadan paylaşımı bitirin"
 steps:
   - "Dosyayı açıp özel bildirimleri sessize alın. Görüşmede ekran paylaşımı düğmesine basın ve pencereyi veya ekranı bulun."

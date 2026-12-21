@@ -8,7 +8,7 @@ kind: "guide"
 title: "How to create an anonymous Telegram group poll in Navo"
 short: "Group polls"
 search_terms: "Telegram group poll how to make an anonymous single choice poll in a Telegram group"
-description: "Choose Poll from the group’s attachment menu. Enter a question and 2 to 10 options. This Navo composer creates an anonymous poll with one choice per voter."
+description: "The Navo 4.3.4 preview creates anonymous, single-choice group polls. Open the attachment menu, choose Poll and enter 2 to 10 options."
 heading: "Write a question the group can act on"
 steps:
   - "Open the right group and use the attachment control beside the message field. If Poll is missing, check whether you have permission to send polls there."

@@ -17,4 +17,5 @@ question: "Mengapa beberapa tombol masih dalam bahasa Inggris?"
 tip: "Paket Telegram mengatur teks milik Telegram. Periksa daftar bahasa Navo untuk tombol khusus aplikasi. Pilihan bahasa di situs ini bisa berbeda dari aplikasi."
 example: "Anda bisa memakai menu Navo dalam bahasa Inggris, memilih paket bahasa Indonesia untuk Telegram jika tersedia, dan menerjemahkan pesan ke bahasa Indonesia."
 last_modified_at: "2026-12-21"
+published_on: "2026-12-21"
 ---

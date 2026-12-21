@@ -15,5 +15,7 @@ steps:
   - "Comprueba una frase nueva de otro miembro. Revisa que el segundo grupo no tenga una configuración propia anterior."
 question: "¿Cómo dejo de traducir solo este grupo?"
 tip: "Desactiva la traducción automática en el menú del grupo. La opción general se aplica a los chats sin ajustes propios."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "Deja el grupo A con la traducción predeterminada desactivada y actívala solo en B. Compara una frase nueva en ambos grupos. Solo B debería mostrar la traducción."
 ---

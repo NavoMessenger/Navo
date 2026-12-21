@@ -19,4 +19,5 @@ question: "What if the QR code expires or won’t scan?"
 tip: "Choose Refresh QR code on the computer, check camera permission and scan the new code. Keep login screenshots private and never scan a login code sent to you in a message."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "If you see an unfamiliar computer after scanning, end that specific session from the trusted phone before trying again."
 ---

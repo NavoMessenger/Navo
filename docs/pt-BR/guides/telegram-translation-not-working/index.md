@@ -16,4 +16,6 @@ steps:
 question: "Por que não vejo a opção em conversas secretas?"
 tip: "O Navo oculta o menu de tradução em conversas secretas. Teste uma frase neutra em uma conversa comum, sem copiar mensagens particulares."
 last_modified_at: "2026-12-21"
+check: "Peça duas mensagens novas à mesma pessoa. Se só “OK” ficar sem tradução, veja a regra de tamanho. Se as duas falharem, confira a opção da conversa e os idiomas excluídos."
+published_on: "2026-12-21"
 ---

@@ -18,4 +18,5 @@ question: "Asıl mesaj düzenlenince kayıtlı kopya güncellenir mi?"
 tip: "İletilen kopya o anki içeriği saklar. Değişiklikler için kaynak grubu kontrol edin. Yerel bir dosya gerekiyorsa ayrıca kaydedin. Korumalı içeriklerin iletim kısıtlamalarına uyun."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "“08.00” yazan deneme mesajını kaydedin. Gönderen saati “08.30” olarak değiştirsin. Hatırlatıcı kurmadan önce kopyayı aslıyla karşılaştırın."
 ---

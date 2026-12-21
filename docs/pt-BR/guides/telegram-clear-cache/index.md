@@ -19,4 +19,5 @@ question: "Por que o cache volta a crescer?"
 tip: "Ver fotos e vídeos e baixar mídia automaticamente ocupa espaço de novo. Ajuste o download automático e guarde cópias dos arquivos permitidos que possam expirar ou ficar indisponíveis."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Anote o tamanho do cache antes da limpeza, logo depois e ao reabrir o PDF. Se o tamanho só aumentar na última etapa, confira o anexo que abriu."
 ---

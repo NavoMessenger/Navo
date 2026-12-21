@@ -8,7 +8,7 @@ kind: "guide"
 title: "Başka bir cihazdaki Telegram oturumu nasıl kapatılır?"
 short: "Açık oturumlar"
 search_terms: "Telegram açık oturumlar telefondan eski bilgisayardaki Telegram oturumu nasıl kapatılır"
-description: "Navo ayarlarında gizlilik ve güvenlik bölümünü açın. Logged-in devices listesinden eski bilgisayardaki oturumu seçin ve Terminate ile kapatmayı onaylayın."
+description: "Navo 4.3.4 geliştirme sürümünde eski bilgisayardan çıkış yapmak için gizlilik ve güvenlik ayarlarında bağlı cihazları açıp ilgili oturumu sonlandırın."
 heading: "Kapatacağınız oturumu belirleyin"
 steps:
   - "Güvendiğiniz bir cihazda etkin hesabı kontrol edin. Mevcut cihaz ayrı gösterilir. Eski bilgisayarda kullandığınız her hesabı inceleyin."
@@ -20,4 +20,5 @@ question: "Diğer tüm oturumları kapatırsam telefonumdan da çıkış yapıl�
 tip: "İşlemi yaptığınız oturum açık kalır. Diğer telefonlar dahil aynı hesabın kalan oturumları kapanır. Tek bir oturumu kaldırmak için onu ayrı seçin."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Telegram yeni oturumdan diğerlerini kapatmayı engellerse daha önce giriş yaptığınız güvenilir bir cihazı kullanın veya kısıtlamanın bitmesini bekleyin. Mevcut oturumu açık tutun."
 ---

@@ -19,4 +19,5 @@ question: "Why does the cache fill up again?"
 tip: "Viewing photos, playing videos and automatic downloads can rebuild it. Adjust your media settings. Keep a separate copy of permitted files that might expire or become inaccessible."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Write down the cache size before clearing, just after clearing and after opening the PDF again. If only the third value rises, check which attachment you just reopened."
 ---

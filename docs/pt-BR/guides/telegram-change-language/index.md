@@ -17,4 +17,5 @@ question: "Por que alguns botões continuam em inglês?"
 tip: "O pacote do Telegram cobre os textos do Telegram. Os controles do Navo têm outra lista de idiomas, que pode ser diferente da lista deste site."
 example: "Você pode manter o Navo em inglês, escolher um pacote do Telegram em português, quando disponível, e traduzir mensagens para português."
 last_modified_at: "2026-12-21"
+published_on: "2026-12-21"
 ---

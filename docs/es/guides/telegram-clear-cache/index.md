@@ -19,4 +19,5 @@ question: "¿Por qué vuelve a crecer la caché?"
 tip: "Ver fotos o vídeos y descargar contenido automáticamente vuelve a ocupar espacio. Ajusta las descargas y guarda por separado los archivos permitidos que puedan caducar o dejar de estar disponibles."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Anota el espacio antes de borrar la caché, justo después y al volver a abrir el PDF. Si solo aumenta en el último paso, revisa el archivo que abriste."
 ---

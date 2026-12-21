@@ -8,7 +8,7 @@ kind: "guide"
 title: "How to share a screen or window in a Telegram call"
 short: "Screen sharing"
 search_terms: "Telegram screen sharing why is my screen missing from the share menu on Mac"
-description: "Navo on Windows and Mac lets you share a window or a whole display during a call. Starting a screen share is unavailable on Android and iPhone in this build."
+description: "Share a window or an entire screen on Windows and Mac with the Navo 4.3.4 preview. Android and iPhone can’t start a share in this build."
 heading: "Choose a source and stop sharing without ending the call"
 steps:
   - "Open the file first and silence private notifications. In the call, select Share screen and find the window or display you want to show."

@@ -19,4 +19,5 @@ question: "¿Cómo edito el texto de un mensaje programado?"
 tip: "La lista permite cambiar la hora o cancelar. Cancela el original, comprueba que se haya retirado y programa la versión corregida. Si la hora ya pasó, revisa el chat para evitar duplicados."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Las 18:00 en UTC+8 son las 10:00 UTC. Escribe la zona horaria del evento en el mensaje y comprueba aparte la hora de envío."
 ---

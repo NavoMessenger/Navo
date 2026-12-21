@@ -14,5 +14,7 @@ steps:
   - "Abra uma conversa privada com uma pessoa, confira nomes e números, edite e envie o rascunho."
 question: "Por que a sugestão não apareceu?"
 tip: "Veja se as respostas inteligentes estão ativadas nessa conversa e se há um modelo selecionado. Deixe o envio automático desligado para aprovar cada resposta."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "“Levo as duas” é uma promessa. Se você só tem uma bicicleta, ajuste o rascunho antes de enviar."
 ---

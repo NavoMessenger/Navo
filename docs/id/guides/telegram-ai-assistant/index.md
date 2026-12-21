@@ -14,5 +14,7 @@ steps:
   - "Buka percakapan pribadi dengan seseorang. Cek nama dan angka, edit draf, lalu kirim."
 question: "Mengapa saran balasan belum muncul?"
 tip: "Pastikan balasan cerdas aktif untuk obrolan ini dan model sudah dipilih. Matikan pengiriman otomatis jika Anda ingin menyetujui setiap balasan."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "“Saya bawa keduanya” berarti menjanjikan dua sepeda. Jika hanya punya satu, ubah draf sebelum mengirim."
 ---

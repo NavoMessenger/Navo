@@ -20,5 +20,6 @@ comparison:
   - ["Terjemahan", "Telegram Premium dapat menerjemahkan seluruh obrolan.", "Pilih bahasa tujuan dan atur terjemahan otomatis per obrolan."]
   - ["Ringkasan AI", "Merangkum kiriman kanal yang panjang dan halaman Tampilan Instan.", "Merangkum pesan belum dibaca atau periode tertentu. Penyedia AI pilihan Anda bisa menerima kutipan obrolan."]
 last_modified_at: "2026-12-21"
-cost: "Periksa biaya langganan dan pemakaian penyedia pilihan Anda sebelum mengaktifkan AI."
+cost: "Bandingkan pesan grup yang sama dengan akun yang sama. Periksa keterangan Premium di Telegram dan biaya penyedia AI di Navo. Tautan Telegram menjelaskan aplikasi resmi."
+published_on: "2026-12-21"
 ---

@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cómo crear una encuesta anónima en un grupo de Telegram"
 short: "Encuestas en grupos"
 search_terms: "encuesta en Telegram cómo hacer una encuesta anónima de opción única en un grupo de Telegram"
-description: "En el menú de adjuntos del grupo, elige Encuesta. Escribe una pregunta y entre 2 y 10 opciones. En esta versión de Navo el voto es anónimo y de opción única."
+description: "El editor de Navo 4.3.4 en desarrollo crea encuestas anónimas de respuesta única. Abre los adjuntos del grupo y añade de 2 a 10 opciones."
 heading: "Haz una pregunta que sirva para tomar una decisión"
 steps:
   - "Abre el grupo y pulsa el botón de adjuntos junto al cuadro de mensaje. Si falta Encuesta, comprueba si puedes publicar encuestas en ese grupo."

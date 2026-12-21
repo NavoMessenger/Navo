@@ -18,4 +18,5 @@ question: "Posso buscar só pelo nome da pessoa ou pela data?"
 tip: "A busca dentro da conversa exige texto. Use o remetente e a data exibidos para escolher o resultado. Tente um lugar, uma palavra original ou o nome do arquivo. Traduções, texto em fotos e mensagens apagadas podem não aparecer."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Se o nome traduzido do local não der resultado, copie uma palavra específica do original. Tente também o nome do arquivo com a extensão."
 ---

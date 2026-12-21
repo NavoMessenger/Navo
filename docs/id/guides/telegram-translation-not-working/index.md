@@ -16,4 +16,6 @@ steps:
 question: "Mengapa menu terjemahan tidak ada di obrolan rahasia?"
 tip: "Navo menyembunyikan menu ini di obrolan rahasia. Gunakan kalimat biasa tanpa informasi sensitif untuk menguji di obrolan lain tanpa menyalin pesan pribadi."
 last_modified_at: "2026-12-21"
+check: "Minta dua pesan baru dari orang yang sama. Jika hanya “OK” yang tidak diterjemahkan, periksa panjang pesan. Jika keduanya gagal, periksa pengaturan obrolan dan bahasa yang dikecualikan."
+published_on: "2026-12-21"
 ---

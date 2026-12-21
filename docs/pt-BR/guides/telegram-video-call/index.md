@@ -8,7 +8,7 @@ kind: "guide"
 title: "Como fazer uma chamada de vídeo no Telegram e trocar de câmera"
 short: "Chamada de vídeo"
 search_terms: "chamada de vídeo no Telegram como trocar a câmera do Telegram no computador"
-description: "No Navo, abra o menu da conversa privada e escolha a chamada de vídeo. Em grupos, entre no chat de vídeo em andamento ou inicie um se tiver permissão."
+description: "Na prévia do Navo 4.3.4, use a chamada de vídeo na conversa privada e o chat de vídeo no grupo. Para iniciar a chamada em grupo, verifique suas permissões."
 heading: "Confira a câmera e o microfone durante a chamada"
 steps:
   - "Abra a conversa com a pessoa e procure a chamada de vídeo. A opção depende das configurações de chamadas do contato e do suporte a vídeo."

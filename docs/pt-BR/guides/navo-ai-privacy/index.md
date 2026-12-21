@@ -8,7 +8,7 @@ kind: "guide"
 title: "Quais mensagens do Telegram o Navo envia ao provedor de IA?"
 short: "Privacidade da IA"
 search_terms: "privacidade da IA no Navo quais mensagens vão para o provedor de IA ao gerar um resumo no Navo"
-description: "O assistente de IA do Navo vem desativado. Quando ligado, pode enviar trechos de conversas para gerar resumos e respostas. A tradução tem configurações próprias."
+description: "A IA vem desativada na prévia do Navo 4.3.4. Resumos e rascunhos podem enviar trechos da conversa ao provedor. A tradução tem ajustes próprios."
 heading: "Veja o que cada recurso usa e como desativá-lo"
 steps:
   - "Os resumos podem incluir mensagens não lidas ou do período escolhido, título da conversa e instruções. Confira o serviço ou desligue a IA nas configurações do assistente. A versão 4.3.4 em desenvolvimento usa a NVIDIA por padrão. Versões anteriores podem usar a Ollama. Se definir outro endereço, os pedidos irão para ele."

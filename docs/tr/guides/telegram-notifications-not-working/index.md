@@ -19,4 +19,5 @@ question: "Mesajları neden sadece uygulamayı açınca görüyorum?"
 tip: "Kilitli ekranı ve Navo açıkken gelen mesajları karşılaştırın. Başka bir ağ deneyin. Sorun sürerse cihazı, sistem ve uygulama sürümünü, sohbet türünü ve gecikmeyi yazışmaları paylaşmadan bildirin."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Sessizdeki gruba A, bildirimleri açık sohbete B gönderilmesini isteyin. Ekran kilitliyken saatleri kaydedin. Yalnızca B uyarı verirse önce A grubunun ayarlarına bakın."
 ---

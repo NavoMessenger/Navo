@@ -1,6 +1,8 @@
 ---
 layout: default
-title: Terms
+lang: en
+title: Navo terms of service
+description: "Read the terms for using Navo Messenger, including eligibility, account responsibilities, third-party services and acceptable use."
 permalink: /terms.html
 nav_order: 5
 ---

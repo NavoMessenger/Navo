@@ -17,4 +17,6 @@ question: "Why does an unrelated group appear in Work?"
 tip: "A category can include new groups automatically. Remove the broad category or exclude that group, then save and check again."
 example: "For a client project, include the client chat and the design group by name. A cycling group will stay out even if you join it later."
 last_modified_at: "2026-12-21"
+check: "Remove the “Groups” category but keep one group by name. Reopen the folder. Only the named group should remain among the groups you tested."
+published_on: "2026-12-21"
 ---

@@ -17,4 +17,6 @@ question: "¿Por qué aparece un grupo nuevo en Trabajo?"
 tip: "Una categoría puede incluir nuevos grupos automáticamente. Quita la categoría o excluye ese grupo y vuelve a guardar."
 example: "Añade por nombre el chat de tu cliente y el grupo de diseño. Si luego te unes a un club ciclista, su grupo quedará fuera."
 last_modified_at: "2026-12-21"
+check: "Quita la categoría Grupos y conserva un grupo por nombre. Al volver a abrir la carpeta, de los grupos de prueba solo debería quedar el elegido."
+published_on: "2026-12-21"
 ---

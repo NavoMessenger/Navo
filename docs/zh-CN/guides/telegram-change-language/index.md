@@ -17,4 +17,5 @@ question: "为什么安装了中文语言包，部分按钮还是英文？"
 tip: "Telegram 语言包只覆盖对应的 Telegram 文本。请再检查「Navo 语言」。官网支持的语言与客户端可选的界面语言可能不同。"
 example: "想看中文菜单，同时把群消息翻译成日语，可以将 Navo 设为简体中文，让 Telegram 跟随 Navo，翻译目标语言单独选日语。"
 last_modified_at: "2026-12-21"
+published_on: "2026-12-21"
 ---

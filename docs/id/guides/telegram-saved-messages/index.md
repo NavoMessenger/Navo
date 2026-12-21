@@ -18,4 +18,5 @@ question: "Apakah salinan ikut berubah jika pesan asli diedit?"
 tip: "Pesan terusan menyimpan isi pada waktu diteruskan. Periksa grup asal untuk melihat perubahan. Simpan file secara terpisah jika perlu salinan di HP dan patuhi pembatasan penerusan konten."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Simpan pesan uji bertuliskan “08.00”. Minta pengirim mengubahnya ke “08.30”. Bandingkan salinan dengan pesan asli sebelum membuat pengingat."
 ---

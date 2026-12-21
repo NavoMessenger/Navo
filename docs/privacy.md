@@ -1,13 +1,16 @@
 ---
 layout: default
-title: Privacy
+lang: en
+title: Navo privacy policy
+description: "How Navo handles Telegram sessions, messages, optional AI features, translation, permissions and anonymous website counts."
+last_modified_at: 2026-12-21
 permalink: /privacy.html
 nav_order: 4
 ---
 
 # Navo Privacy Policy
 
-**Last updated:** 15 December 2026
+**Last updated:** 21 December 2026
 
 [简体中文](zh-CN/privacy.html)
 
@@ -137,7 +140,7 @@ We use Supabase to count page views and the first download link clicked per page
 
 ## 8. Optional AI features
 
-Smart summaries, briefings, reply suggestions, and similar AI features are disabled by default. When you enable and invoke one, Navo may send the recent or selected message excerpts, chat context/title, requested range, and your instruction to the AI endpoint configured in the app. The default compatible endpoint may be operated by **Ollama**; you can configure another provider, in which case that provider's terms and privacy policy apply.
+Smart summaries, briefings, reply suggestions, and similar AI features are disabled by default. When you enable and invoke one, Navo may send the recent or selected message excerpts, chat context/title, requested range, and your instruction to the AI endpoint configured in the app. The built-in endpoint depends on the build. Older builds may use **Ollama**. The 4.3.4 development build uses an endpoint operated by **NVIDIA** by default. Check the configured provider before enabling AI. If you select a custom endpoint, its provider receives these requests. See the [NVIDIA Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/).
 
 This transmission is separate from ordinary Telegram message delivery. Do not use an AI feature for content you do not want the configured provider to process. Ollama states different practices for locally run and cloud-hosted models; see [Ollama's Privacy Policy](https://ollama.com/privacy). A custom endpoint may retain or train on inputs according to its own policy.
 
@@ -189,7 +192,7 @@ To delete the Telegram account itself, use **Settings → Privacy & Security →
 
 ## 12. International processing
 
-Navo uses providers with infrastructure in multiple countries. Information sent to Telegram, Supabase, Google, Apple, Sentry, OpenStreetMap, Ollama, GitHub, or a provider you configure may be processed outside your country. The applicable provider safeguards and privacy policy govern that processing. Exact locations can vary with the selected project region, routing, redundancy, and the provider's subprocessors.
+Navo uses providers with infrastructure in multiple countries. Information sent to Telegram, Supabase, Google, Apple, Sentry, OpenStreetMap, Ollama, NVIDIA, GitHub, or a provider you configure may be processed outside your country. The applicable provider safeguards and privacy policy govern that processing. Exact locations can vary with the selected project region, routing, redundancy, and the provider's subprocessors.
 
 ## 13. Your privacy rights
 

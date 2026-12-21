@@ -14,5 +14,8 @@ steps:
   - "Pilih 24 jam atau 7 hari di ringkasan obrolan. Cek keputusan di pesan asli sebelum membagikan gambar."
 question: "Bagaimana jika semua pesan sudah dibaca?"
 tip: "Pilih rentang waktu pada ringkasan obrolan. Cari konfirmasi terakhir di pesan asli karena jam pertemuan mungkin berubah setelah pemungutan suara."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+timeline: ["Sudah dibaca 2 hari lalu", "Bertemu di jembatan pukul 08.00.", "Sudah dibaca 3 jam lalu", "Jembatan ditutup. Pindah ke gerbang timur pukul 08.30.", "Belum dibaca, 10 menit lalu", "Siapa lagi yang mau pesan makan siang?", "Ringkasan pesan belum dibaca mungkin hanya membahas makan siang. Rentang 24 jam mencakup perubahan. Untuk 7 hari, cocokkan waktunya dengan kesepakatan terakhir."]
+illustration: "Contoh tampilan Navo 4.3.4 dengan data fiktif"
 ---

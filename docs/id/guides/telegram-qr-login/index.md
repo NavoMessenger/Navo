@@ -19,4 +19,5 @@ question: "Bagaimana jika kode QR kedaluwarsa atau tidak terbaca?"
 tip: "Perbarui kode QR di komputer, periksa izin kamera dan pindai kode baru. Jangan bagikan tangkapan layar kode login atau memindai kode login yang dikirim orang lain melalui chat."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Jika komputer asing muncul setelah pemindaian, akhiri sesi itu dari ponsel tepercaya sebelum mencoba lagi."
 ---

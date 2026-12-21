@@ -19,4 +19,6 @@ question: "Por que ainda vejo miniaturas?"
 tip: "Prévias e mídias já armazenadas podem continuar visíveis. O ajuste mantém os arquivos anteriores. Iniciar a reprodução manualmente ainda pode gastar dados móveis."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: ["Dados móveis", "Vídeos desativados, arquivos ativados", "Um vídeo enviado como documento ainda pode ser baixado.", "Vídeos ativados", "Teste com um vídeo novo fora do cache."]
+network: ["Dados móveis", "Vídeos desativados, arquivos ativados", "Um vídeo enviado como documento ainda pode ser baixado.", "Vídeos ativados", "Teste com um vídeo novo fora do cache."]
 ---

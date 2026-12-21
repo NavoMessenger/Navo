@@ -1,31 +1,31 @@
-- {view: client,      icon: globe,     group: basics,   related: [compare, accounts, translation]}
-- {view: compare,     icon: compare,   group: basics,   related: [client, translation, summaries]}
-- {view: language,    icon: globe,     group: basics,   related: [translation, fix]}
-- {view: qr,          icon: scan,      group: access,   related: [desktop, login, accounts, devices], source: 'https://core.telegram.org/api/qr-login'}
-- {view: login,       icon: code,      group: access,   related: [qr, accounts, applock], source: 'https://telegram.org/faq#login-and-sms'}
-- {view: notify,      icon: bell,      group: access,   related: [accounts, desktop, folders, call, filter], source: 'https://telegram.org/faq#notification-problems'}
-- {view: devices,     icon: devices,   group: safety,   related: [qr, desktop, applock, phone], version: '4.3.4', source: 'https://telegram.org/faq#i-have-access-to-telegram-on-another-device'}
-- {view: phone,       icon: handset,   group: safety,   related: [accounts, devices, privacy], version: '4.3.4', source: 'https://telegram.org/faq#q-who-can-see-my-phone-number'}
-- {view: applock,     icon: padlock,   group: safety,   related: [devices, login, accounts], version: '4.3.4', source: 'https://telegram.org/faq#q-how-do-i-log-out'}
-- {view: call,        icon: camera,    group: calls,    related: [screen, notify, desktop], version: '4.3.4', source: 'https://telegram.org/blog/group-video-calls'}
-- {view: screen,      icon: present,   group: calls,    related: [call, windows, macos], version: '4.3.4', source: 'https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac', publisher: Apple}
-- {view: accounts,    icon: people,    group: organize, related: [desktop, login, notify, folders, phone]}
-- {view: desktop,     icon: desktop,   group: organize, related: [qr, accounts, folders, mini, windows, macos]}
-- {view: folders,     icon: folder,    group: organize, related: [search, saved, accounts, desktop, invite]}
-- {view: badge,       icon: badge,     group: organize, related: [accounts, schedule, summaries, share, invite]}
-- {view: invite,      icon: folderAdd, group: groups,   related: [folders, accounts, badge], version: '4.3.4', source: 'https://telegram.org/blog/shareable-folders-custom-wallpapers'}
-- {view: poll,        icon: chart,     group: groups,   related: [schedule, share, summaries], version: '4.3.4', source: 'https://telegram.org/blog/polls-2-0-vmq'}
-- {view: filter,      icon: funnel,    group: groups,   related: [notify, search, folders], version: '4.3.4'}
-- {view: search,      icon: search,    group: messages, related: [saved, folders, summaries, export]}
-- {view: saved,       icon: bookmark,  group: messages, related: [search, schedule, cache, export], source: 'https://telegram.org/blog/new-saved-messages-and-9-more'}
-- {view: schedule,    icon: clock,     group: messages, related: [saved, search, notify, poll], source: 'https://telegram.org/blog/scheduled-reminders-themes'}
-- {view: cache,       icon: storage,   group: storage,  related: [media, saved, search], source: 'https://telegram.org/blog/cache-and-stickers'}
-- {view: media,       icon: transfer,  group: storage,  related: [cache, search, accounts]}
-- {view: export,      icon: archive,   group: tools,    related: [search, cache, saved], version: '4.3.4'}
-- {view: mini,        icon: windows2,  group: tools,    related: [desktop, windows, macos], version: '4.3.4', source: 'https://telegram.org/tos/mini-apps'}
-- {view: translation, icon: translate, group: reading,  related: [fix, language, privacy]}
-- {view: fix,         icon: check,     group: reading,  related: [translation, language]}
-- {view: summaries,   icon: notes,     group: reading,  related: [assistant, search, share, privacy]}
-- {view: assistant,   icon: spark,     group: reading,  related: [summaries, schedule, translation, privacy]}
-- {view: privacy,     icon: shield,    group: reading,  related: [assistant, summaries, translation], version: '4.3.4'}
-- {view: share,       icon: picture,   group: reading,  related: [summaries, badge, privacy, poll], version: '4.3.4'}
+- {view: client,      icon: globe,     group: basics,   related: [compare, accounts, translation], evidence: pubspec.yaml}
+- {view: compare,     icon: compare,   group: basics,   related: [client, translation, summaries], evidence: lib/summary/summary_controller.dart}
+- {view: language,    icon: globe,     group: basics,   related: [translation, fix], evidence: lib/l10n/app_localizations.dart, controls: "Language / Navo language / Telegram language"}
+- {view: qr,          icon: scan,      group: access,   related: [desktop, login, accounts, devices], source: 'https://core.telegram.org/api/qr-login', evidence: lib/settings/privacy_security_view.dart, controls: "Logged-in devices / Scan login QR code / Refresh QR code"}
+- {view: login,       icon: code,      group: access,   related: [qr, accounts, applock], source: 'https://telegram.org/faq#login-and-sms', evidence: lib/auth/login_view.dart}
+- {view: notify,      icon: bell,      group: access,   related: [accounts, desktop, folders, call, filter], source: 'https://telegram.org/faq#notification-problems', evidence: lib/settings/notification_settings_view.dart, controls: "Message notifications"}
+- {view: devices,     icon: devices,   group: safety,   related: [qr, desktop, applock, phone], version: '4.3.4', source: 'https://telegram.org/faq#i-have-access-to-telegram-on-another-device', evidence: lib/settings/privacy_security_view.dart, controls: "Logged-in devices / Terminate"}
+- {view: phone,       icon: handset,   group: safety,   related: [accounts, devices, privacy], version: '4.3.4', source: 'https://telegram.org/faq#q-who-can-see-my-phone-number', evidence: lib/settings/privacy_rule_options.dart, controls: "Privacy and security / Phone number"}
+- {view: applock,     icon: padlock,   group: safety,   related: [devices, login, accounts], version: '4.3.4', source: 'https://telegram.org/faq#q-how-do-i-log-out', evidence: lib/settings/app_lock_controller.dart, controls: "App Lock / Lock with PIN / Forgot PIN?"}
+- {view: call,        icon: camera,    group: calls,    related: [screen, notify, desktop], version: '4.3.4', source: 'https://telegram.org/blog/group-video-calls', evidence: test/call_device_policy_test.dart, controls: "Video call / Video chat"}
+- {view: screen,      icon: present,   group: calls,    related: [call, windows, macos], version: '4.3.4', source: 'https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac', publisher: Apple, evidence: lib/call/call_device_policy.dart, controls: "Share screen"}
+- {view: accounts,    icon: people,    group: organize, related: [desktop, login, notify, folders, phone], evidence: lib/profile/profile_view.dart, controls: "Add account"}
+- {view: desktop,     icon: desktop,   group: organize, related: [qr, accounts, folders, mini, windows, macos], evidence: lib/profile/profile_view.dart, controls: "Add account / Log out and revoke session"}
+- {view: folders,     icon: folder,    group: organize, related: [search, saved, accounts, desktop, invite], evidence: lib/tdlib/chat_folder_rules.dart, controls: "Chat folders"}
+- {view: badge,       icon: badge,     group: organize, related: [accounts, schedule, summaries, share, invite], evidence: lib/chat/group_management_view.dart}
+- {view: invite,      icon: folderAdd, group: groups,   related: [folders, accounts, badge], version: '4.3.4', source: 'https://telegram.org/blog/shareable-folders-custom-wallpapers', evidence: test/chat_folder_invite_selection_test.dart, controls: "Deselect all / Add Folder"}
+- {view: poll,        icon: chart,     group: groups,   related: [schedule, share, summaries], version: '4.3.4', source: 'https://telegram.org/blog/polls-2-0-vmq', evidence: lib/chat/poll_composer_view.dart, controls: "Poll / Create poll"}
+- {view: filter,      icon: funnel,    group: groups,   related: [notify, search, folders], version: '4.3.4', evidence: test/keyword_blocker_test.dart, controls: "Anti-spam filter / Keyword Blocker"}
+- {view: search,      icon: search,    group: messages, related: [saved, folders, summaries, export], evidence: lib/chat/chat_search_view.dart, controls: "Search chat history"}
+- {view: saved,       icon: bookmark,  group: messages, related: [search, schedule, cache, export], source: 'https://telegram.org/blog/new-saved-messages-and-9-more', evidence: lib/chats/saved_messages_tab_root.dart, controls: "Saved Messages"}
+- {view: schedule,    icon: clock,     group: messages, related: [saved, search, notify, poll], source: 'https://telegram.org/blog/scheduled-reminders-themes', evidence: lib/chat/scheduled_messages_sheet.dart, controls: "Scheduled messages"}
+- {view: cache,       icon: storage,   group: storage,  related: [media, saved, search], source: 'https://telegram.org/blog/cache-and-stickers', evidence: lib/settings/general_settings_view.dart, controls: "Storage / Clear cache"}
+- {view: media,       icon: transfer,  group: storage,  related: [cache, search, accounts], evidence: lib/settings/auto_download_media_controller.dart, controls: "Auto-download media / Mobile data / Wi-Fi"}
+- {view: export,      icon: archive,   group: tools,    related: [search, cache, saved], version: '4.3.4', evidence: test/chat_history_export_test.dart}
+- {view: mini,        icon: windows2,  group: tools,    related: [desktop, windows, macos], version: '4.3.4', source: 'https://telegram.org/tos/mini-apps', evidence: lib/miniapp/mini_app_launcher.dart}
+- {view: translation, icon: translate, group: reading,  related: [fix, language, privacy], evidence: lib/settings/translation_settings_view.dart, controls: "Message Translation / Auto-translate in this chat"}
+- {view: fix,         icon: check,     group: reading,  related: [translation, language], evidence: test/auto_translate_gate_test.dart, controls: "Target Language / Don't translate these languages"}
+- {view: summaries,   icon: notes,     group: reading,  related: [assistant, search, share, privacy], evidence: lib/summary/summary_controller.dart, controls: "Unread briefing / Chat summary"}
+- {view: assistant,   icon: spark,     group: reading,  related: [summaries, schedule, translation, privacy], evidence: lib/ai/smart_reply/smart_reply_controller.dart, controls: "AI assistant / Suggest only"}
+- {view: privacy,     icon: shield,    group: reading,  related: [assistant, summaries, translation], version: '4.3.4', evidence: lib/summary/summary_controller.dart, controls: "AI assistant / Message Translation"}
+- {view: share,       icon: picture,   group: reading,  related: [summaries, badge, privacy, poll], version: '4.3.4', evidence: lib/summary/summary_share_render.dart, controls: "Chat summary / Share image"}

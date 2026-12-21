@@ -19,4 +19,5 @@ question: "Önbellek neden yeniden büyüyor?"
 tip: "Fotoğrafları görüntülemek, video izlemek ve otomatik indirmeler yeniden yer kaplar. İndirme ayarlarını düzenleyin. Erişimi sona erebilecek dosyaları, izin veriliyorsa ayrıca saklayın."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Önbellek boyutunu temizlemeden önce, hemen sonra ve PDF’yi yeniden açınca kaydedin. Yalnızca son ölçümde artış varsa açtığınız eki kontrol edin."
 ---

@@ -19,4 +19,6 @@ question: "Why can I still see video thumbnails?"
 tip: "Previews and previously cached media may still appear. Changing this setting keeps existing downloads in place. Starting playback manually can still use mobile data."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: ["Mobile data", "Video off, files on", "A clip sent as a document can still download.", "Video on", "Test with a new clip that is not in the cache."]
+network: ["Mobile data", "Video off, files on", "A clip sent as a document can still download.", "Video on", "Test with a new clip that is not in the cache."]
 ---

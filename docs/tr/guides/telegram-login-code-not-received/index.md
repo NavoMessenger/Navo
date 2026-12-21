@@ -19,4 +19,5 @@ question: "Navo desteği yeni bir kod gönderebilir mi?"
 tip: "Kodu Telegram gönderir. Ekranla ilgili bir hata için Navo sürümünü ve kişisel bilgileri çıkarılmış hata metnini iletebilirsiniz. Kod, parola veya oturum bilgilerinizi kimseyle paylaşmayın."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Sayaç yeniden başlarsa gönderim yöntemini ve kalan süreyi not edin. Kodu veya giriş ekranının görüntüsünü paylaşmayın."
 ---

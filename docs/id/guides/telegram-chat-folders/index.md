@@ -17,4 +17,6 @@ question: "Mengapa grup baru muncul di folder Kerja?"
 tip: "Kategori dapat menyertakan grup baru secara otomatis. Hapus kategori dari aturan atau kecualikan grup tersebut, lalu simpan kembali."
 example: "Tambahkan chat klien dan grup desain berdasarkan nama. Grup sepeda yang Anda ikuti nanti akan tetap berada di luar folder Kerja."
 last_modified_at: "2026-12-21"
+check: "Hapus kategori Grup dan sisakan satu grup berdasarkan nama. Saat folder dibuka kembali, hanya grup pilihan itu yang seharusnya tersisa di antara grup uji."
+published_on: "2026-12-21"
 ---

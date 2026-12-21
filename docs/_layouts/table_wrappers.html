@@ -1,0 +1,9 @@
+---
+layout: vendor/compress
+---
+{% comment %}The inherited document layout uses site.lang for every document.
+Keep the theme's table wrappers and set each document's actual language.{% endcomment %}
+{% assign locale = page.lang | default: site.lang | default: 'en-US' %}
+{% capture lang_tag %}<html lang="{{ locale | escape }}">{% endcapture %}
+{% capture original_tag %}<html lang="{{ site.lang | default: 'en-US' }}">{% endcapture %}
+{{ content | replace_first: original_tag, lang_tag | replace: '<table', '<div class="table-wrapper"><table' | replace: '</table>', '</table></div>' }}

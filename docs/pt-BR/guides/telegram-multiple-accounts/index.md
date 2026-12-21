@@ -14,5 +14,7 @@ steps:
   - "Confira a foto do perfil e abra o grupo certo antes de enviar."
 question: "Preciso de outro número para organizar os grupos de trabalho?"
 tip: "Para separar conversas, use pastas. Para enviar mensagens com outra conta, é preciso ter outro número. Entrar no computador com o mesmo número mantém o mesmo perfil."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+illustration: "Exemplo do Navo 4.3.4 com dados fictícios"
 ---

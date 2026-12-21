@@ -8,7 +8,7 @@ kind: "guide"
 title: "Telegram klasör bağlantısından yalnızca seçili gruplara nasıl katılırım?"
 short: "Paylaşılan klasör"
 search_terms: "Telegram paylaşılan klasör Telegram klasör davetinden sadece bir gruba nasıl katılırım"
-description: "Navo’da güvenilir daveti açın. Yeni sohbetler seçilidir. Deselect all ile seçimi temizleyin, istediklerinizi seçip Add Folder düğmesine dokunun."
+description: "Navo 4.3.4 geliştirme sürümünde paylaşılmış klasördeki yeni sohbetler önceden seçilidir. Seçimi kaldırıp yalnızca katılacağınız grupları veya kanalları işaretleyin."
 heading: "Katılacağınız sohbetleri doğrulayın"
 steps:
   - "Etkin hesabı ve daveti gönderen kişiyi kontrol edin. Klasör, grup ve kanal adlarını okuyun."

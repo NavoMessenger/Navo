@@ -19,4 +19,5 @@ question: "O que fazer se o QR Code vencer ou não funcionar?"
 tip: "Atualize o código no computador, verifique a permissão da câmera e tente de novo. Nunca envie uma captura do código nem escaneie códigos de acesso recebidos em conversas."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Se aparecer um computador desconhecido após a leitura, encerre essa sessão no celular de confiança antes de tentar de novo."
 ---

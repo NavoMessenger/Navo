@@ -17,4 +17,6 @@ question: "Yeni katıldığım grup neden İş klasöründe?"
 tip: "Bir kategori yeni grupları otomatik olarak kapsayabilir. Kategoriyi kaldırın veya o grubu hariç tutup yeniden kaydedin."
 example: "Müşteri sohbetini ve tasarım grubunu adlarıyla ekleyin. Böylece sonradan katıldığınız bisiklet grubu iş klasörüne girmez."
 last_modified_at: "2026-12-21"
+check: "Gruplar kategorisini kaldırıp tek bir grubu adıyla tutun. Klasörü yeniden açtığınızda denediğiniz gruplardan yalnız seçtiğiniz kalmalı."
+published_on: "2026-12-21"
 ---

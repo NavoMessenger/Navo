@@ -8,7 +8,7 @@ kind: "guide"
 title: "Telegram の通話中にパソコンの画面やウインドウを共有するには"
 short: "画面共有"
 search_terms: "テレグラム 画面共有 MacでTelegramの画面共有ができない場合の確認点"
-description: "Windows 版と Mac 版の Navo では、特定のウインドウか画面全体を選んで共有できます。この版の Android と iPhone からは共有を開始できません。"
+description: "Navo 4.3.4 開発版の Windows と Mac ではウインドウか画面全体を共有できます。Android と iPhone からは共有を開始できません。"
 heading: "共有する範囲を選び、通話を続けたまま停止する"
 steps:
   - "資料を開き、個人的な通知をオフにします。通話中に「画面共有」を選び、一覧からウインドウかディスプレイを探します。"

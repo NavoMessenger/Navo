@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cara memilih grup dari tautan folder bersama Telegram"
 short: "Folder bersama"
 search_terms: "tautan folder Telegram cara masuk satu grup saja dari undangan folder Telegram"
-description: "Buka undangan tepercaya di Navo. Chat baru sudah dicentang. Tekan Deselect all, pilih grup atau channel yang diinginkan, lalu tekan Add Folder."
+description: "Versi pengembangan Navo 4.3.4 otomatis mencentang obrolan baru di folder bersama. Hapus semua centang, lalu pilih hanya grup atau kanal yang ingin Anda ikuti."
 heading: "Periksa chat yang akan Anda ikuti"
 steps:
   - "Cek akun aktif dan pengirim undangan. Buka tautan lalu baca nama folder dan judul tiap chat."

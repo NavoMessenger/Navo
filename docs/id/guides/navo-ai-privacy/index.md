@@ -8,7 +8,7 @@ kind: "guide"
 title: "Pesan Telegram apa saja yang dikirim Navo ke penyedia AI?"
 short: "Privasi AI"
 search_terms: "privasi AI Navo pesan apa yang diterima penyedia AI saat Navo merangkum chat"
-description: "Asisten AI Navo awalnya nonaktif. Setelah diaktifkan, fitur ringkasan dan balasan bisa mengirim cuplikan chat ke layanan yang dipilih. Terjemahan punya pengaturan sendiri."
+description: "AI dinonaktifkan secara default di versi pengembangan Navo 4.3.4. Ringkasan dan draf balasan bisa mengirim kutipan ke penyedia. Terjemahan diatur terpisah."
 heading: "Periksa data yang dipakai setiap fitur dan cara menonaktifkannya"
 steps:
   - "Ringkasan bisa menyertakan pesan yang belum dibaca atau dari periode pilihan, judul chat, rentang waktu, dan instruksi. Periksa alamat layanan atau matikan AI di pengaturan asisten. Versi pengembangan 4.3.4 memakai NVIDIA secara bawaan. Versi lama bisa memakai Ollama. Jika Anda mengatur alamat lain, permintaan dikirim ke sana."

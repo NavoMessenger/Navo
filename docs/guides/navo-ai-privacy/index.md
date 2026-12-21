@@ -8,7 +8,7 @@ kind: "guide"
 title: "Which Telegram messages does Navo share with AI providers?"
 short: "AI and chat privacy"
 search_terms: "Navo AI privacy which messages does Navo send to an AI provider for a summary"
-description: "Navo’s AI assistant is off by default. When enabled, briefings and replies can send excerpts to the configured provider. Translation has separate settings."
+description: "AI is off by default in the Navo 4.3.4 preview. Summaries and reply drafts may send chat excerpts to your provider. Translation has its own settings."
 heading: "Check what each feature sends and how to turn it off"
 steps:
   - "Briefings and summaries can include unread or selected messages, the chat title, time range and instructions. Check the endpoint or disable AI under Settings → AI assistant. The 4.3.4 development build points to NVIDIA by default. Older versions may use Ollama. A custom endpoint determines who receives those requests."

@@ -14,5 +14,7 @@ steps:
   - "Abre un chat privado con una persona, revisa nombres y cifras, edita el borrador y envíalo."
 question: "¿Por qué no aparece ninguna sugerencia?"
 tip: "Comprueba que las respuestas inteligentes estén activadas en ese chat y que hayas elegido un modelo. Desactiva el envío automático si quieres revisar cada respuesta."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "«Llevaré las dos» compromete dos bicicletas. Si solo tienes una, corrige el borrador antes de enviarlo."
 ---

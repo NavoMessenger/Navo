@@ -16,4 +16,6 @@ steps:
 question: "Why is there no Translation menu in a secret chat?"
 tip: "Navo leaves this menu out of secret chats. Test with a non-sensitive sentence in a regular chat without copying private messages across."
 last_modified_at: "2026-12-21"
+check: "Try two new messages from the same person. If only “OK” stays unchanged, check the short-message rule. If neither is translated, check the chat switch and excluded languages."
+published_on: "2026-12-21"
 ---

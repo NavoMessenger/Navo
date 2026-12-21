@@ -19,4 +19,5 @@ question: "Mengapa pesan baru terlihat saat aplikasi dibuka?"
 tip: "Bandingkan hasil saat layar terkunci dan saat Navo terbuka, lalu coba jaringan lain. Jika masih terlambat, laporkan model HP, versi sistem dan Navo, jenis chat, serta lama penundaan tanpa menyertakan isi chat."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Minta teman mengirim A ke grup yang dibisukan dan B ke obrolan dengan notifikasi aktif. Catat waktunya saat layar terkunci. Jika hanya B yang berbunyi, periksa grup A dahulu."
 ---

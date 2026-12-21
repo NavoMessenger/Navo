@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cómo hacer una videollamada en Telegram y cambiar de cámara"
 short: "Videollamadas"
 search_terms: "videollamada en Telegram cómo cambiar de cámara en una videollamada de Telegram en PC"
-description: "En Navo, abre el menú superior del chat privado y elige Videollamada. En un grupo puedes unirte a un videochat en curso o iniciarlo si tienes permiso."
+description: "En la versión de prueba de Navo 4.3.4, elige videollamada en un chat privado o videochat en un grupo. Necesitas permisos para iniciar el del grupo."
 heading: "Comprueba la imagen y el sonido"
 steps:
   - "Abre la conversación con la persona a la que quieres llamar. La opción Videollamada depende de si ese contacto admite llamadas y vídeo."

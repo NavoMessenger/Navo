@@ -1,13 +1,16 @@
 ---
 layout: default
-title: 隐私政策
+lang: zh-CN
+title: Navo 隐私政策
+description: "了解 Navo 如何处理 Telegram 会话、聊天消息、可选 AI 功能、翻译、设备权限和官网汇总统计，以及如何管理自己的数据。"
+last_modified_at: 2026-12-21
 permalink: /zh-CN/privacy.html
 nav_exclude: true
 ---
 
 # Navo 隐私政策
 
-**最后更新：** 2026 年 12 月 15 日
+**最后更新：** 2026 年 12 月 21 日
 
 [English](../privacy.html)
 
@@ -137,7 +140,7 @@ SDK 数据的保留由相应 Navo 项目配置和服务商条款决定；Navo �
 
 ## 8. 可选 AI 功能
 
-智能摘要、简报、回复建议等 AI 功能默认关闭。当您启用并主动调用相关功能时，Navo 可能把近期或选中的消息片段、聊天上下文/标题、所选时间范围和您的指令发送至应用中配置的 AI 端点。默认的兼容端点可能由 **Ollama** 运营；您也可以配置其他服务商，届时以该服务商的条款和隐私政策为准。
+智能摘要、简报、回复建议等 AI 功能默认关闭。当您启用并主动调用相关功能时，Navo 可能把近期或选中的消息片段、聊天上下文/标题、所选时间范围和您的指令发送至应用中配置的 AI 端点。内置接口取决于版本。旧版可能使用 **Ollama**，4.3.4 开发版默认指向 **NVIDIA** 运营的接口。请在开启 AI 前核对所选服务商。如果选择自定义接口，相关请求会发送给该接口的服务商。请参阅 [NVIDIA 隐私政策](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/)。
 
 该传输独立于普通 Telegram 消息投递。请勿对不希望配置服务商处理的内容使用 AI 功能。Ollama 对本地运行和云托管模型说明了不同处理方式，详见 [Ollama 隐私政策](https://ollama.com/privacy)。自定义端点可能依其自身政策保留输入或用于训练。
 
@@ -189,7 +192,7 @@ Navo 通过您的 Telegram 账号读取 Telegram 联系人列表，不需要为�
 
 ## 12. 跨境处理
 
-Navo 使用在多个国家或地区设有基础设施的服务商。发送至 Telegram、Supabase、Google、Apple、Sentry、OpenStreetMap、Ollama、GitHub 或您自行配置服务商的信息，可能在您所在国家或地区之外处理。相应处理适用服务商的保障措施及隐私政策；确切地点可能因所选项目地区、网络路由、冗余安排及服务商的子处理者而变化。
+Navo 使用在多个国家或地区设有基础设施的服务商。发送至 Telegram、Supabase、Google、Apple、Sentry、OpenStreetMap、Ollama、NVIDIA、GitHub 或您自行配置服务商的信息，可能在您所在国家或地区之外处理。相应处理适用服务商的保障措施及隐私政策；确切地点可能因所选项目地区、网络路由、冗余安排及服务商的子处理者而变化。
 
 ## 13. 您的隐私权利
 

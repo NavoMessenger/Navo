@@ -8,7 +8,7 @@ kind: "guide"
 title: "Cara video call Telegram dan ganti kamera di laptop atau HP"
 short: "Panggilan video"
 search_terms: "video call Telegram cara ganti kamera saat video call Telegram di laptop"
-description: "Di Navo, buka menu atas chat pribadi lalu pilih panggilan video. Di grup, Anda bisa bergabung ke obrolan video atau memulainya jika punya izin."
+description: "Di versi pengembangan Navo 4.3.4, pilih panggilan video untuk obrolan pribadi atau obrolan video untuk grup. Memulai panggilan grup memerlukan izin."
 heading: "Periksa kamera dan mikrofon saat menelepon"
 steps:
   - "Buka chat dengan orang yang ingin Anda hubungi. Opsi panggilan video bergantung pada izin panggilan dan dukungan video di pihak kontak."

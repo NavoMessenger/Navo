@@ -18,4 +18,5 @@ question: "Can I search by sender or date alone?"
 tip: "Navo’s in-chat search needs a keyword. Use the sender and date shown in results to narrow it down. Try an original phrase, place or filename. Translated wording, text inside images and deleted posts may not match."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "If a translated location returns no results, copy one distinctive word from the original message. Try the filename separately, including the extension."
 ---

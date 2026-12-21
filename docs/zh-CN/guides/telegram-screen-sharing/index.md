@@ -8,7 +8,7 @@ kind: "guide"
 title: "Telegram 通话怎么共享电脑屏幕或单个窗口？"
 short: "屏幕共享"
 search_terms: "Telegram 屏幕共享 Mac 上电报通话找不到要共享的屏幕怎么办"
-description: "Navo 支持在 Windows 和 Mac 通话中选窗口或整块屏幕共享。Android 和 iPhone 端暂不提供发起共享的按钮。"
+description: "Navo 4.3.4 开发版可在 Windows 和 Mac 通话中共享窗口或整个屏幕。这个版本的 Android 和 iPhone 客户端暂不提供发起共享的入口。"
 heading: "选对窗口，结束后停止共享"
 steps:
   - "先打开要展示的文件，关掉私人通知。进入通话后点「屏幕共享」，在可用来源里找对应窗口或显示器。"

@@ -19,4 +19,5 @@ question: "QR kodun süresi dolduysa veya kamera kodu okumuyorsa ne yapmalıyım
 tip: "Bilgisayarda kodu yenileyin, kamera iznini kontrol edin ve yeni kodu okutun. Giriş kodunun ekran görüntüsünü paylaşmayın. Mesajla gönderilen giriş kodlarını taramayın."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Taramadan sonra tanımadığınız bir bilgisayar görürseniz tekrar denemeden önce güvenilir telefonunuzdan o oturumu sonlandırın."
 ---

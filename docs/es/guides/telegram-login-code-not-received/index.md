@@ -19,4 +19,5 @@ question: "¿Puede Navo enviarme otro código?"
 tip: "La entrega depende de Telegram. Para informar de un fallo de la pantalla, indica la versión de Navo y el error sin datos personales. Nunca compartas códigos, contraseñas ni datos de sesión."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Si el contador se reinicia, anota el método de entrega y el tiempo restante. No compartas el código ni capturas de la pantalla de acceso."
 ---

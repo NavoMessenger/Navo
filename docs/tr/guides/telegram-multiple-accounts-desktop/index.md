@@ -15,7 +15,9 @@ steps:
   - "Profil değiştirip tanıdık bir sohbette profil fotoğrafını kontrol edin. Deneme bildiriminin hangi hesaba geldiğine bakın."
 question: "Kişisel sohbetlerim neden tekrar açıldı?"
 tip: "Girişi kişisel hesabınızla onaylamış olabilirsiniz. Bilgisayardaki hesap listesine bakın ve tekrar denemeden önce telefonda iş hesabına geçin."
-example: "İki hesabınız da proje grubundaysa bildirimi açtığınızda profilinizi kontrol edin. Yalnızca grup adına bakarak hangi hesaptan yanıt vereceğinizi anlayamazsınız."
+example: "İki profilin de adı Alex. Onay işareti 01 ile biten numaradan 02’ye geçer. 3 sayısı okunmamış mesajları gösterir. Her hesaptan bir bildirim açıp yanıtlamadan önce işareti kontrol edin."
 last_modified_at: "2026-12-21"
 session: "Tek bir oturumu sonlandırmak için hesabın yanındaki menüden çıkış yapıp oturumu iptal etme seçeneğini seçin. Profil değiştirirseniz iki oturum da açık kalır."
+illustration: "Kurgusal verilerle Navo 4.3.4 arayüzü"
+published_on: "2026-12-21"
 ---

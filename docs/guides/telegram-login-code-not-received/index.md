@@ -19,4 +19,5 @@ question: "Can Navo support issue a new Telegram code?"
 tip: "Only Telegram controls delivery. You can report a Navo display error with the app version and a redacted error message. Keep codes, passwords and session details private."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "If a timer restarts after a retry, record the delivery method and remaining time. Share neither the code nor a screenshot of the login screen."
 ---

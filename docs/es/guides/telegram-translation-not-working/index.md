@@ -16,4 +16,6 @@ steps:
 question: "¿Por qué no veo Traducción en un chat secreto?"
 tip: "Navo oculta ese menú en los chats secretos. Haz la prueba con una frase neutra en un chat normal sin copiar mensajes privados."
 last_modified_at: "2026-12-21"
+check: "Pide dos mensajes nuevos a la misma persona. Si solo queda «OK» sin traducir, revisa la longitud. Si fallan ambos, comprueba el ajuste del chat y los idiomas excluidos."
+published_on: "2026-12-21"
 ---

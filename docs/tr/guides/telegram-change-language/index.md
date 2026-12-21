@@ -17,4 +17,5 @@ question: "Bazı düğmeler neden hâlâ İngilizce?"
 tip: "Telegram dil paketi Telegram metinlerini kapsar. Navo’ya özgü düğmeler için Navo dil listesine bakın. Sitedeki dillerle uygulamadaki seçenekler farklı olabilir."
 example: "Navo menüsünü İngilizce tutabilir, varsa Türkçe Telegram paketini kullanabilir ve mesajları Türkçeye çevirebilirsiniz."
 last_modified_at: "2026-12-21"
+published_on: "2026-12-21"
 ---

@@ -19,4 +19,5 @@ question: "¿Qué hago si el código QR ha caducado?"
 tip: "Pulsa Actualizar código QR en el ordenador y comprueba el permiso de la cámara. Evita compartir capturas del código o escanear códigos de acceso que te lleguen por chat."
 published_on: "2026-12-21"
 last_modified_at: "2026-12-21"
+check: "Si aparece un equipo desconocido al escanear, cierra esa sesión desde tu teléfono de confianza antes de repetir el proceso."
 ---

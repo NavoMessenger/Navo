@@ -20,5 +20,6 @@ comparison:
   - ["Çeviri", "Telegram Premium tüm sohbeti çevirebilir.", "Hedef dili seçip otomatik çeviriyi sohbet bazında ayarlayabilirsiniz."]
   - ["Yapay zekâ özetleri", "Uzun kanal gönderilerini ve Anında Görünüm sayfalarını özetler.", "Okunmamış mesajları veya belirli bir dönemi özetler. Seçtiğiniz sağlayıcıya konuşmadan kesitler iletilebilir."]
 last_modified_at: "2026-12-21"
-cost: "Yapay zekâyı açmadan önce sağlayıcının abonelik ve kullanım ücretlerini inceleyin."
+cost: "Aynı hesapla gruptaki aynı mesajı karşılaştırın. Telegram’daki Premium uyarısını ve Navo’da seçtiğiniz yapay zekâ hizmetinin ücretlerini kontrol edin. Telegram bağlantıları resmî uygulamayı anlatır."
+published_on: "2026-12-21"
 ---

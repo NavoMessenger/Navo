@@ -15,5 +15,7 @@ steps:
   - "Veja uma nova frase enviada por outro participante. Confira se outro grupo já tinha uma regra própria."
 question: "Como parar de traduzir só esse grupo?"
 tip: "Desligue a tradução automática no menu do grupo. A configuração padrão vale para conversas sem uma regra própria."
+published_on: "2026-12-15"
 last_modified_at: "2026-12-21"
+check: "Deixe o grupo A com o padrão desativado e ligue a tradução só no B. Compare a mesma frase nova nos dois grupos. Só o B deve exibir a tradução."
 ---

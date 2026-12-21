@@ -4,7 +4,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 <meta name="theme-color" content="#2D7FF9">
 <meta property="og:site_name" content="Navo">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{% if page.kind == 'guide' %}article{% else %}website{% endif %}">
 <meta property="og:image" content="{{ '/images/banner.png' | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ '/images/banner.png' | absolute_url }}">

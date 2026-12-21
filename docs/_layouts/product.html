@@ -2,6 +2,7 @@
 {% assign t = site.data.product[page.lang] %}
 {% assign suffix = '' %}
 {% assign help = '/' %}
+{% assign local_pages = site.pages | where: 'lang', page.lang %}
 {% if page.lang == 'zh-CN' %}{% assign help = t.root %}{% endif %}
 {% capture title %}Navo Messenger | {{ t.title }}{% endcapture %}
 {% assign description = t.lead %}
@@ -34,32 +35,26 @@
   <meta property="og:title" content="{{ title | escape }}">
   <meta property="og:description" content="{{ description | escape }}">
   <meta property="og:url" content="{{ url }}">
+  <meta property="og:locale" content="{{ ui.ogLocale }}">
+  {% for item in site.data.ui %}{% unless item[0] == page.lang %}
+  <meta property="og:locale:alternate" content="{{ item[1].ogLocale }}">
+  {% endunless %}{% endfor %}
+  <meta name="twitter:title" content="{{ title | escape }}">
+  <meta name="twitter:description" content="{{ description | escape }}">
   {% include head_custom.html %}
   <link rel="stylesheet" href="/assets/css/product.css?v={{ site.github.build_revision | slice: 0, 10 }}">
-  {% if page.kind == 'library' %}
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"CollectionPage","name":{{ ui.heading | jsonify }},"url":{{ url | jsonify }},"inLanguage":{{ page.lang | jsonify }}}
-  </script>
-  {% elsif page.kind == 'guide' %}
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": {{ page.title | jsonify }},
-    "description": {{ page.description | jsonify }},
-    "inLanguage": {{ page.lang | jsonify }},
-    "url": {{ url | jsonify }},
-    "author": {"@type": "Organization", "name": "Navo Messenger"}
-  }
-  </script>
+  {% if page.kind == 'library' or page.kind == 'guide' or page.kind == 'support' %}
+  {% include page-schema.html %}
   {% else %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "{{ t.root | absolute_url }}#app",
+    "inLanguage": {{ page.lang | jsonify }},
     "name": "Navo Messenger",
-    "url": {{ url | jsonify }},
-    "description": {{ description | jsonify }},
+    "url": {{ t.root | absolute_url | jsonify }},
+    "description": {{ t.lead | jsonify }},
     "image": "{{ '/images/banner.png' | absolute_url }}",
     "applicationCategory": "CommunicationApplication",
     "operatingSystem": ["Android", "iOS", "macOS", "Windows"],
@@ -76,7 +71,7 @@
     <a class="home-nav__brand" aria-label="Navo" href="{{ t.root }}"><img src="/images/navo.png" width="36" height="36" alt="">Navo</a>
     <nav class="home-nav__links">
       <a href="{{ t.root }}guides/" class="guide-link"{% if page.kind == "library" %} aria-current="page"{% endif %}>{{ t.guides }}</a>
-      <a class="home-nav__desktop-link" href="{{ help }}support.html">{{ t.support }}</a>
+      <a class="home-nav__desktop-link" href="{{ t.root }}support.html">{{ t.support }}</a>
       {% include languages.html %}
       <a class="nav-get" href="{% if page.view == 'download' %}#download{% else %}{{ t.root }}download.html{% endif %}">{{ t.download }}</a>
     </nav>
@@ -91,7 +86,7 @@
         <article class="home-feature"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><h3><a href="{{ t.root }}{{ site.data.routes.summaries }}">{{ t.ai }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a></h3><p>{{ t.summary }}</p></article>
         <article class="home-feature"><svg class="icon" aria-hidden="true"><use href="#translate"/></svg><h3><a href="{{ t.root }}{{ site.data.routes.translation }}">{{ t.translate }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a></h3><p>{{ t.translation }}</p></article>
         <article class="home-feature"><svg class="icon" aria-hidden="true"><use href="#people"/></svg><h3><a href="{{ t.root }}{{ site.data.routes.accounts }}">{{ t.accounts }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a></h3><p>{{ t.switching }}</p></article>
-        <article class="home-feature"><svg class="icon" aria-hidden="true"><use href="#badge"/></svg><h3>{{ t.badges }}</h3><p>{{ t.badge }}</p></article>
+        <article class="home-feature"><svg class="icon" aria-hidden="true"><use href="#badge"/></svg><h3><a href="{{ t.root }}{{ site.data.routes.badge }}">{{ t.badges }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a></h3><p>{{ t.badge }}</p></article>
       </div>
     </div>
   </section>
@@ -129,16 +124,16 @@
     </div>
   </section>
   {% endif %}
-  {% if page.kind == 'library' %}{% include library.html %}{% elsif page.kind %}{% include guide.html %}{% endif %}
+  {% if page.kind == 'support' %}{% include support.html %}{% elsif page.kind == 'library' %}{% include library.html %}{% elsif page.kind %}{% include guide.html %}{% endif %}
   {% if page.view == 'index' %}{% include topics.html %}{% endif %}
-  {% include downloads.html %}
+  {% unless page.kind == 'support' %}{% include downloads.html %}{% endunless %}
   {% if page.view == 'download' %}{% include topics.html %}{% endif %}
 </main>
 <footer class="home-footer" id="open-source">
   <div class="home-footer__inner">
     <p class="home-footer__note">{{ t.notice }}</p>
     <nav class="home-footer__links">
-      <a href="{{ help }}support.html">{{ t.support }}</a>
+      <a href="{{ t.root }}support.html">{{ t.support }}</a>
       <a href="{{ help }}privacy.html">{{ t.privacy }}</a>
       <a href="/terms.html">{{ t.terms }}</a>
       <a href="https://github.com/NavoMessenger/Navo-Client">GitHub</a>

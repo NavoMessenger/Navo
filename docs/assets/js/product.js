@@ -10,7 +10,10 @@
   const mobile = matchMedia('(max-width: 680px)');
 
   function normalize(word) {
-    return word.trim().toLowerCase().normalize('NFKD').replace(/\p{M}/gu, '');
+    return word.trim().toLocaleLowerCase(document.documentElement.lang)
+      .normalize('NFKD').replace(/\p{M}/gu, '').replaceAll('ي', 'ی')
+      .replaceAll('ك', 'ک').replaceAll('‌', ' ')
+      .replace(/电报|телеграм(м)?/gu, 'telegram');
   }
 
   document.querySelectorAll('[data-filter]').forEach(root => {

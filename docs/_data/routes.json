@@ -8,5 +8,12 @@
   "ios": "download/ios/",
   "macos": "download/macos/",
   "windows": "download/windows/",
-  "guides": "guides/"
+  "guides": "guides/",
+  "compare": "guides/navo-vs-telegram/",
+  "fix": "guides/telegram-translation-not-working/",
+  "desktop": "guides/telegram-multiple-accounts-desktop/",
+  "folders": "guides/telegram-chat-folders/",
+  "language": "guides/telegram-change-language/",
+  "badge": "guides/navo-community-badges/",
+  "support": "support.html"
 }

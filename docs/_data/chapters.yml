@@ -1,0 +1,11 @@
+- {view: client,      icon: globe,     group: basics,   related: [compare, accounts, translation]}
+- {view: compare,     icon: compare,   group: basics,   related: [client, translation, summaries]}
+- {view: language,    icon: globe,     group: basics,   related: [translation, fix]}
+- {view: accounts,    icon: people,    group: organize, related: [desktop, folders]}
+- {view: desktop,     icon: desktop,   group: organize, related: [accounts, folders, windows, macos]}
+- {view: folders,     icon: folder,    group: organize, related: [accounts, desktop]}
+- {view: badge,       icon: badge,     group: organize, related: [accounts, summaries]}
+- {view: translation, icon: translate, group: reading,  related: [fix, language]}
+- {view: fix,         icon: check,     group: reading,  related: [translation, language]}
+- {view: summaries,   icon: notes,     group: reading,  related: [assistant, badge]}
+- {view: assistant,   icon: spark,     group: reading,  related: [summaries, translation]}

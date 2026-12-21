@@ -8,24 +8,24 @@
     </label>
   </header>
   <div class="home-section__inner">
+    {% assign groups = site.data.chapters | group_by: 'group' %}
+    {% for group in groups %}
     <div data-group>
-      <h2>{{ ui.features }}</h2>
+      <h2>{{ ui[group.name] }}</h2>
       <nav class="catalog">
-        {% assign topics = 'client,accounts,translation,summaries,assistant' | split: ',' %}
-        {% assign icons = 'globe,people,translate,notes,spark' | split: ',' %}
-        {% assign articles = site.pages | where: 'lang', page.lang %}
-        {% for topic in topics %}
-          {% assign article = articles | where: 'view', topic | first %}
-          <a href="{{ t.root }}{{ site.data.routes[topic] }}" data-match="{{ topic }} {{ article.steps | join: ' ' | escape }} {{ article.tip | escape }}">
-            <svg class="icon tile" aria-hidden="true"><use href="#{{ icons[forloop.index0] }}"/></svg>
+        {% for chapter in group.items %}
+          {% assign article = local_pages | where: 'view', chapter.view | first %}
+          <a href="{{ article.url }}" data-match="{{ article.short | escape }} {{ article.heading | escape }} {{ article.example | escape }} {{ article.steps | join: ' ' | escape }} {{ article.question | escape }} {{ article.tip | escape }}">
+            <svg class="icon tile" aria-hidden="true"><use href="#{{ chapter.icon }}"/></svg>
             <div><strong>{{ article.title | escape }}</strong><span>{{ article.description | escape }}</span></div>
             <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg>
           </a>
         {% endfor %}
       </nav>
     </div>
+    {% endfor %}
     <div data-group>
-      <h2>{{ ui.install }}</h2>
+      <h2>{{ ui.install }} · {{ t.support }}</h2>
       <nav class="catalog install">
         {% for platform in site.data.packages %}
           <a href="{{ t.root }}{{ site.data.routes[platform.id] }}" data-match="{{ t[platform.id] | escape }} {{ platform.links | map: 'name' | join: ' ' }}">
@@ -34,6 +34,12 @@
             <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg>
           </a>
         {% endfor %}
+        {% assign support = local_pages | where: 'view', 'support' | first %}
+        <a href="{{ support.url }}" data-match="{{ support.fixes | join: ' ' | escape }}">
+          <svg class="icon tile" aria-hidden="true"><use href="#check"/></svg>
+          <div><strong>{{ support.title | escape }}</strong><span>{{ support.description | escape }}</span></div>
+          <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
       </nav>
     </div>
     <p role="status" hidden>{{ ui.empty }}</p>

@@ -413,3 +413,49 @@ body:has(.language-sheet[open]) { overflow:hidden; }
   .chapter-view { gap:.75rem; }
   .chapter .home-shot__frame { border-radius:.45rem; }
 }
+
+/* Keep the guide text, examples, and next steps readable in both directions. */
+.trail,.catalog a,.support-shell,.chapters a { overflow-wrap:anywhere; }
+.trail span:last-child { min-width:0; }
+.catalog:not(.install):has(a:nth-child(even):last-child) a:first-child { grid-column:auto; background:transparent; }
+.related { margin-top:1.6rem; }
+.related a {
+  display:flex; align-items:center; justify-content:space-between; gap:1rem;
+  border-top:1px solid var(--navo-line); padding-block:.75rem;
+  color:var(--navo-blue-deep); text-decoration:none; line-height:1.45;
+}
+.related a:hover { text-decoration:underline; }
+.worked { padding:1.3rem; background:var(--wash); border-radius:1.25rem; }
+.worked h2 { font-size:1.1rem; margin:0; }
+.worked p { color:var(--navo-ink); }
+.comparison table { width:100%; border-collapse:collapse; table-layout:fixed; font-size:.96rem; line-height:1.6; }
+.comparison th,.comparison td { text-align:start; padding:.8rem; vertical-align:top; }
+.comparison thead th { color:var(--navo-blue-deep); font-size:1.1rem; }
+.comparison tbody th { background:var(--mist); }
+.comparison td { color:var(--navo-ink-soft); }
+.comparison td+td { border-inline-start:1px solid var(--navo-line); }
+.sources { font-size:.92rem; }
+.product .support-content { background:var(--mist); }
+.product .support-card { background:var(--paper); }
+.product .support-card h2 { color:var(--navo-ink); }
+.product .support-contact { background:#0d2043; }
+.product .support-contact__actions { flex:0 1 auto; max-width:100%; }
+.product .support-contact .home-btn { white-space:normal; text-align:center; }
+.product .support-checklist li,.product .support-details-list li { padding-inline:2rem 0; }
+.product .support-checklist li::before,.product .support-details-list li::before { inset-inline:0 auto; }
+.product .support-card__note { border:0; border-inline-start:3px solid #e67b38; }
+[dir=rtl] .chapter h1,[dir=rtl] .library h1,[dir=rtl] .support-hero h1 { letter-spacing:normal; line-height:1.45; }
+@media (max-width:540px) {
+  .comparison th,.comparison td { padding:.6rem .45rem; }
+  .comparison table { font-size:.9rem; }
+  .product .support-hero { padding-block:2rem; }
+  .product .support-contact__actions { min-width:0; width:100%; }
+}
+.chapter header small { display:block; margin-block-start:.85rem; color:var(--navo-muted); }
+.profiles { margin:1.5rem 0; padding:1.25rem; background:var(--mist); border-radius:1.25rem; }
+.profiles figcaption { margin:0 0 .85rem; color:var(--navo-muted); font-size:.95rem; }
+.profiles div { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; padding:.85rem; border-radius:.9rem; background:var(--paper); }
+.profiles div+div { margin-top:.6rem; color:var(--navo-blue-deep); box-shadow:inset 0 0 0 2px var(--navo-blue); }
+.profiles svg { margin-inline-start:auto; }
+.language-list p { text-align:match-parent; }
+.product .support-contact .home-btn--secondary { background:transparent; color:white; }

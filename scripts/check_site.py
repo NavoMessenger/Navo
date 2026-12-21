@@ -1,0 +1,120 @@
+"""Check the production Jekyll build with Python 3 and beautifulsoup4.
+
+Usage: python3 scripts/check_site.py /path/to/_site
+"""
+import json
+import sys
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
+from xml.etree import ElementTree
+
+from bs4 import BeautifulSoup
+
+
+ORIGIN = "https://www.navo.im"
+LANGS = ("en", "zh-CN", "ru", "es", "pt-BR", "ar", "fa", "tr", "id", "ja")
+PLATFORMS = {"android", "ios", "windows", "macos"}
+ROOTS = {lang: "/" if lang == "en" else f"/{lang}/" for lang in LANGS}
+
+
+def read_html(site, path):
+    file = site / path.lstrip("/")
+    if path.endswith("/"):
+        file /= "index.html"
+    return BeautifulSoup(file.read_text(encoding="utf-8"), "html.parser")
+
+
+def verify(site, routes):
+    sitemap = ElementTree.parse(site / "sitemap.xml")
+    urls = [item.text for item in sitemap.findall(".//{*}loc")]
+    assert len(urls) == len(set(urls)), "Duplicate sitemap URL"
+    assert ORIGIN + "/pass.html" not in urls
+    assert "noindex" in read_html(site, "/pass.html").select_one('meta[name="robots"]')["content"]
+    assert ORIGIN + "/sitemap.xml" in (site / "robots.txt").read_text()
+    articles = {slug for slug in routes.values() if slug.startswith("guides/") and slug != "guides/"}
+    assert len(articles) == 11
+    titles, descriptions, inbound, expected = set(), set(), set(), set()
+    links = 0
+    for view, suffix in routes.items():
+        paths = {lang: root + suffix for lang, root in ROOTS.items()}
+        targets = {lang: ORIGIN + path for lang, path in paths.items()}
+        for lang, path in paths.items():
+            root, url = ROOTS[lang], targets[lang]
+            doc = read_html(site, path)
+            expected.add(url)
+            assert url in urls and doc.html["lang"] == lang, path
+            assert (doc.html.get("dir") == "rtl") == (lang in ("ar", "fa")), path
+            assert doc.body["data-section"] == view, path
+            assert len(doc.select("h1")) == 1 and doc.h1.get_text(strip=True), path
+            assert not doc.select('meta[name="robots"][content*="noindex"]'), path
+            assert [n["href"] for n in doc.select('link[rel="canonical"]')] == [url], path
+            alts = doc.select("link[hreflang]")
+            assert len(alts) == len(LANGS) + 1, path
+            assert {n["hreflang"]: n["href"] for n in alts} == dict(targets, **{"x-default": targets["en"]}), path
+            assert {a["lang"]: a["href"] for a in doc.select(".language-grid a")} == paths, path
+            title = doc.title.get_text(strip=True)
+            desc = doc.select_one('meta[name="description"]')["content"]
+            assert title and desc, path
+            assert doc.select_one('meta[property="og:url"]')["content"] == url, path
+            assert doc.select_one('meta[property="og:locale"]')["content"].startswith(lang.split("-")[0]), path
+            for name, value in (("title", title), ("description", desc)):
+                assert doc.select_one(f'meta[property="og:{name}"]')["content"] == value, path
+                assert doc.select_one(f'meta[name="twitter:{name}"]')["content"] == value, path
+            ids = [n["id"] for n in doc.select("[id]")]
+            assert len(ids) == len(set(ids)), (path, [i for i in ids if ids.count(i) > 1])
+            for node in doc.select("a[href], use[href], img[src], script[src], link[rel=stylesheet]"):
+                ref = node.get("href", node.get("src"))
+                assert ref and ref.strip(), (path, node)
+                target = urlsplit(urljoin(url, ref))
+                if target.netloc != "www.navo.im":
+                    continue
+                dest = site / unquote(target.path).lstrip("/")
+                if target.path.endswith("/"):
+                    dest /= "index.html"
+                assert dest.is_file(), (path, ref)
+                if target.path == path and target.fragment:
+                    assert target.fragment in ids, (path, ref)
+                if node.name == "a" and target.path != path and not node.has_attr("hreflang"):
+                    inbound.add(ORIGIN + target.path)
+                links += 1
+            schema = [json.loads(n.string) for n in doc.select('script[type="application/ld+json"]')]
+            assert schema[0]["inLanguage"] == lang, path
+            if view in PLATFORMS or view in ("index", "download"):
+                assert schema[0]["@type"] == "SoftwareApplication", path
+                continue
+            assert title not in titles and desc not in descriptions, path
+            titles.add(title)
+            descriptions.add(desc)
+            entity = schema[0]
+            assert entity["url"] == url and entity["description"] == desc, path
+            assert entity["name"] == doc.h1.get_text(strip=True), path
+            if view == "guides":
+                assert entity["@type"] == "CollectionPage", path
+                assert {item["url"] for item in entity["hasPart"]} == {ORIGIN + root + s for s in articles}, path
+                assert {a["href"] for a in doc.select(".catalog a")} == {
+                    root + slug for key, slug in routes.items() if key not in ("guides", "index", "download")
+                }, path
+            elif view == "support":
+                assert entity["@type"] == "ContactPage", path
+                assert len(doc.select(".support-checklist li")) == 4, path
+                assert doc.select_one('a[href="mailto:support@navo.im"]'), path
+            else:
+                assert entity["@type"] == "TechArticle" and entity["headline"] == entity["name"], path
+                assert entity["dateModified"].startswith(doc.time["datetime"]), path
+                assert schema[1]["@type"] == "BreadcrumbList", path
+                assert [i["item"] for i in schema[1]["itemListElement"]] == [
+                    ORIGIN + root, ORIGIN + root + "guides/", url
+                ], path
+                assert len(doc.select(".instructions li")) >= 3 and doc.select_one(".chapter-tip h2"), path
+                assert len(doc.select(".related a")) >= 3 and doc.select_one(".turn-page a"), path
+                assert doc.select_one(".chapters a[aria-current]")["href"] == path, path
+                for a in doc.select(".related a, .turn-page a, .chapters a"):
+                    assert a["href"].startswith(root) and a.get_text(strip=True), path
+    assert expected.issubset(inbound), expected - inbound
+    print(f"{len(urls)} sitemap URLs, {len(expected)} localized pages, "
+          f"{len(LANGS)*len(articles)} guides, {links} local links and assets checked.")
+
+
+if __name__ == "__main__":
+    routes_file = Path(__file__).resolve().parents[1] / "docs/_data/routes.json"
+    verify(Path(sys.argv[1]), dict(json.loads(routes_file.read_text()), index="", download="download.html"))

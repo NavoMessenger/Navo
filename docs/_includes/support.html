@@ -1,0 +1,48 @@
+<section class="support-hero">
+  <div class="support-hero__glow" aria-hidden="true"></div>
+  <div class="support-shell">
+    <a class="support-back" href="{{ t.root }}"><span aria-hidden="true" class="forward">←</span> Navo</a>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="support-lead">{{ page.description | escape }}</p>
+  </div>
+</section>
+<section class="support-content">
+  <div class="support-shell">
+    <div class="support-card support-card--checklist">
+      <h2>{{ page.checklist | escape }}</h2>
+      <ul class="support-checklist">
+        {% for fix in page.fixes %}<li>{{ fix | escape }}</li>{% endfor %}
+      </ul>
+      <nav class="related">
+        {% for topic in page.help_links %}
+          {% assign linked = local_pages | where: 'view', topic | first %}
+          <a href="{{ linked.url }}">{{ linked.title | escape }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+        {% endfor %}
+        <a href="{{ t.root }}download.html">{{ t.get }} <svg class="icon forward" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+    </div>
+    <div class="support-grid">
+      <article class="support-card">
+        <h2>{{ page.protect | escape }}</h2>
+        <p>{{ page.redact | escape }}</p>
+        <p class="support-card__note">{{ page.warning | escape }}</p>
+      </article>
+      <article class="support-card">
+        <h2>{{ page.details | escape }}</h2>
+        <ul class="support-details-list">
+          {% for detail in page.include_details %}<li>{{ detail | escape }}</li>{% endfor %}
+        </ul>
+      </article>
+    </div>
+    <section class="support-contact" aria-labelledby="support-contact-title">
+      <div>
+        <h2 id="support-contact-title">{{ page.contact | escape }}</h2>
+        <p>{{ page.channels | escape }}</p>
+      </div>
+      <div class="support-contact__actions">
+        <a class="home-btn home-btn--primary" href="https://github.com/NavoMessenger/Navo/issues/new">{{ page.github | escape }}</a>
+        <a class="home-btn home-btn--secondary" href="mailto:support@navo.im">{{ page.email | escape }}</a>
+      </div>
+    </section>
+  </div>
+</section>

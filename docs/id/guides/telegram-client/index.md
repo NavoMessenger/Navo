@@ -15,5 +15,6 @@ steps:
 question: "Apa yang perlu diperiksa sebelum masuk?"
 tip: "Navo menggunakan Flutter dan pustaka TDLib dari Telegram. Periksa sumber unduhan, baca kode sumber, dan pelajari data yang dapat diterima penyedia terjemahan atau AI. Izinkan notifikasi jika diperlukan. Setelah mencoba, Anda bisa keluar dari Navo lewat menu di samping akun."
 published_on: "2026-12-15"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
+check: "Mencari Telegram Web? Navo perlu dipasang di Android, iOS, Windows, atau macOS. Jika memakai Telegram Web resmi di komputer pinjaman, akhiri sesi browser setelah selesai."
 ---

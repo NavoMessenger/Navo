@@ -15,5 +15,6 @@ steps:
 question: "¿Qué compruebo antes de iniciar sesión?"
 tip: "Navo utiliza Flutter y TDLib, la biblioteca de Telegram. Verifica el origen de la descarga, consulta el código y revisa qué datos pueden recibir los proveedores de traducción e IA. Permite las notificaciones si las necesitas. Para terminar la prueba, cierra sesión en Navo desde el menú junto a tu cuenta."
 published_on: "2026-12-15"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
+check: "¿Buscas Telegram Web? Navo se instala en Android, iOS, Windows y macOS. Si usas la versión web oficial de Telegram en un equipo prestado, cierra la sesión del navegador al terminar."
 ---

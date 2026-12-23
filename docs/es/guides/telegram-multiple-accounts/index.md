@@ -15,6 +15,7 @@ steps:
 question: "¿Necesito otro número para separar los grupos del trabajo?"
 tip: "Si solo quieres ordenar los chats, utiliza carpetas. Para escribir desde otra cuenta necesitas otro número. Iniciar sesión en el ordenador con el mismo número conserva tu identidad."
 published_on: "2026-12-15"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
 illustration: "Ejemplo de Navo 4.3.4 con datos ficticios"
+check: "El mismo número abre la misma cuenta en otro dispositivo. Al añadir un segundo número, los historiales se mantienen separados. Esta opción no fusiona las cuentas."
 ---

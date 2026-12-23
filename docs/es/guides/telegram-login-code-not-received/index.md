@@ -15,9 +15,9 @@ steps:
   - "Si indica SMS, comprueba la SIM y los mensajes bloqueados. Si indica correo, revisa la dirección parcialmente oculta y la carpeta de spam."
   - "Espera a que termine la cuenta atrás y usa la opción de reenvío disponible. Si sigues sin poder entrar, contacta con Telegram mediante el enlace de abajo."
 example: "Al cambiar de móvil, el anterior puede seguir conectado por Wi-Fi. Si la pantalla indica que se envió a otro dispositivo, revisa allí los mensajes de servicio."
-question: "¿Puede Navo enviarme otro código?"
-tip: "La entrega depende de Telegram. Para informar de un fallo de la pantalla, indica la versión de Navo y el error sin datos personales. Nunca compartas códigos, contraseñas ni datos de sesión."
+question: "¿Puedo pedir el código de Telegram por teléfono?"
+tip: "Si fallan las opciones de envío, usa el formulario oficial de Telegram que aparece abajo. Indica cómo debía llegar el código y el error exacto. Navo no puede emitir códigos. No compartas contraseñas ni códigos."
 published_on: "2026-12-21"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
 check: "Si el contador se reinicia, anota el método de entrega y el tiempo restante. No compartas el código ni capturas de la pantalla de acceso."
 ---

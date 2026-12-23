@@ -35,5 +35,9 @@
   "applock": "guides/telegram-passcode-lock/",
   "poll": "guides/telegram-create-poll/",
   "invite": "guides/telegram-shared-folder-link/",
-  "filter": "guides/telegram-keyword-filter/"
+  "filter": "guides/telegram-keyword-filter/",
+  "logout": "guides/telegram-log-out/",
+  "twostep": "guides/telegram-two-step-verification/",
+  "translate": "guides/telegram-translate-message/",
+  "timer": "guides/telegram-auto-delete-messages/"
 }

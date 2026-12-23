@@ -15,9 +15,9 @@ steps:
   - "If it says SMS, check the correct SIM and blocked messages. For email, match the masked address and check the spam folder."
   - "Wait for the countdown to finish. Use the resend option offered on screen. If you still cannot sign in, use the Telegram support link below."
 example: "After a phone upgrade, your old phone may still be signed in over Wi-Fi. Check the Telegram service chat there when the new phone says the code went to another device."
-question: "Can Navo support issue a new Telegram code?"
-tip: "Only Telegram controls delivery. You can report a Navo display error with the app version and a redacted error message. Keep codes, passwords and session details private."
+question: "Is there a Telegram support number for login codes?"
+tip: "Use Telegram’s official support form below if the delivery options fail. Navo cannot issue codes. Include the delivery method and exact error, and keep codes and passwords out of your report."
 published_on: "2026-12-21"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
 check: "If a timer restarts after a retry, record the delivery method and remaining time. Share neither the code nor a screenshot of the login screen."
 ---

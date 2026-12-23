@@ -15,5 +15,6 @@ steps:
 question: "Girişten önce neleri kontrol etmeliyim?"
 tip: "Navo, Flutter ve Telegram’ın TDLib kitaplığını kullanır. Uygulamayı nereden indirdiğinizi doğrulayın, kaynak koduna ve çeviri ya da yapay zekâ sağlayıcısına hangi verilerin iletilebileceğine bakın. Bildirimleri almak istiyorsanız izin verin. Denemeyi bitirince hesabın yanındaki menüden Navo oturumunu kapatabilirsiniz."
 published_on: "2026-12-15"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
+check: "Telegram Web mi arıyorsunuz? Navo Android, iOS, Windows ve macOS’a kurulur. Ödünç bir bilgisayarda Telegram’ın resmî web sürümünü kullanırsanız işiniz bittiğinde tarayıcı oturumunu kapatın."
 ---

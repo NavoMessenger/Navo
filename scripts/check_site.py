@@ -27,14 +27,15 @@ def read_html(site, path):
 def verify(site, routes):
     sitemap = ElementTree.parse(site / "sitemap.xml")
     urls = [item.text for item in sitemap.findall(".//{*}loc")]
-    assert len(urls) == 394
+    assert len(urls) == len(routes) * len(LANGS) + 4
     assert len(urls) == len(set(urls)), "Duplicate sitemap URL"
     assert ORIGIN + "/pass.html" not in urls
     assert "noindex" in read_html(site, "/pass.html").select_one('meta[name="robots"]')["content"]
     assert ORIGIN + "/sitemap.xml" in (site / "robots.txt").read_text()
     articles = {slug for slug in routes.values() if slug.startswith("guides/") and slug != "guides/"}
-    assert len(articles) == 31
-    scenarios = {"devices", "phone", "applock", "poll", "invite", "filter"}
+    assert len(articles) == 35
+    task_guides = {"translate", "logout", "twostep", "timer"}
+    scenarios = task_guides | {"devices", "phone", "applock", "poll", "invite", "filter"}
     versioned = scenarios | {"call", "screen", "export", "mini", "privacy", "share"}
     workflows = versioned | {"qr", "login", "notify", "cache", "media", "search", "saved", "schedule"}
     assert {routes[k] for k in workflows} <= articles
@@ -120,6 +121,9 @@ def verify(site, routes):
                 references = {a["href"] for a in doc.select(".sources a")}
                 assert entity["citation"] in references, path
                 assert any("/Navo-Client/blob/" in ref for ref in references), path
+                if lang == "fa" and view in ("translation", "fix"):
+                    assert doc.select_one(".conversation > p[lang=zh-CN]"), path
+                    assert doc.select_one(".conversation details p[lang=en]"), path
                 if view == "desktop":
                     assert len(doc.select(".switch-frames img")) == 2, path
                 if view == "share":
@@ -142,7 +146,17 @@ def verify(site, routes):
                     assert doc.select_one("#example details p").get_text(strip=True), path
                     assert entity["headline"] == doc.h1.get_text(strip=True), path
                 if view in versioned:
-                    assert "4.3.4" in desc, path
+                    if view not in task_guides:
+                        assert "4.3.4" in desc, path
+                    else:
+                        assert doc.select_one(".field-check").get_text(strip=True), path
+                        assert doc.select_one(".guide-version").get_text(strip=True) != "Navo 4.3.4", path
+                        if view == "timer":
+                            assert [n.text for n in doc.select("#example dt")] == ["08:55", "09:00", "09:10"], path
+                            assert len(doc.select("#example dd")) == 3, path
+                        if view == "translate":
+                            source = doc.select_one("#example > p[dir=auto]")
+                            assert source["lang"] == {"en": "es", "fa": "fa"}.get(lang, "en"), path
                     assert doc.select_one(".guide-version bdi").text == "Navo 4.3.4", path
                     assert doc.select_one("article header p").get_text(strip=True) == desc, path
                     if view in {"privacy", "share"}:
@@ -171,6 +185,9 @@ def verify(site, routes):
     for root in ROOTS.values():
         for key in scenarios:
             assert root + routes[key] in related_guides, (root, key)
+    assert set(urls) - expected == {ORIGIN + p for p in (
+        "/privacy.html", "/zh-CN/privacy.html", "/terms.html", "/build.html"
+    )}
     assert expected.issubset(inbound), expected - inbound
     print(f"{len(urls)} sitemap URLs, {len(expected)} localized pages, "
           f"{len(LANGS)*len(articles)} guides, {links} local links and assets checked.")

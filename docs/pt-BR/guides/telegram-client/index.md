@@ -15,5 +15,6 @@ steps:
 question: "O que devo conferir antes de entrar?"
 tip: "O Navo usa Flutter e a biblioteca TDLib do Telegram. Confira a origem do aplicativo, consulte o código e veja quais dados os serviços de tradução e IA podem receber. Permita notificações se quiser receber avisos. Depois do teste, saia do Navo pelo menu ao lado da conta."
 published_on: "2026-12-15"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
+check: "Procurando o Telegram Web? O Navo é instalado no Android, iOS, Windows e macOS. Se usar a versão web oficial do Telegram em um computador emprestado, encerre a sessão no navegador ao terminar."
 ---

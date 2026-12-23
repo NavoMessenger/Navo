@@ -15,6 +15,7 @@ steps:
 question: "Perlukah nomor lain untuk memisahkan grup kerja?"
 tip: "Folder cukup untuk mengelompokkan obrolan. Nomor lain diperlukan jika Anda ingin mengirim pesan dari akun terpisah. Masuk di laptop dengan nomor yang sama tetap menggunakan identitas yang sama."
 published_on: "2026-12-15"
-last_modified_at: "2026-12-21"
+last_modified_at: "2026-12-23"
 illustration: "Contoh tampilan Navo 4.3.4 dengan data fiktif"
+check: "Nomor yang sama di perangkat lain membuka akun yang sama. Jika Anda menambahkan nomor kedua, riwayat obrolan tetap terpisah. Menambahkan akun tidak menggabungkan keduanya."
 ---

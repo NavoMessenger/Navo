@@ -4,7 +4,10 @@ import worker, {destination} from './index.mjs';
 
 const sitemap = readFileSync(process.argv[2], 'utf8');
 const urls = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1]);
-assert.equal(new Set(urls).size, 394);
+const data = name => JSON.parse(readFileSync(new URL('../../docs/_data/' + name + '.json', import.meta.url), 'utf8'));
+const expected = Object.keys(data('product')).length * (Object.keys(data('routes')).length + 2) + 4;
+assert.equal(urls.length, expected);
+assert.equal(new Set(urls).size, expected);
 let count = 0;
 for (const url of urls) {
   const path = new URL(url).pathname;

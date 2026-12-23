@@ -52,6 +52,12 @@
         {% endfor %}
         <h2>{{ t.start }}</h2>
         <p>{{ page.detail | escape }}</p>
+        {% if page.view == 'windows' or page.view == 'macos' %}
+          {% assign account_guide = local_pages | where: 'view', 'desktop' | first %}
+        {% else %}
+          {% assign account_guide = local_pages | where: 'view', 'accounts' | first %}
+        {% endif %}
+        <p><a href="{{ account_guide.url }}">{{ account_guide.title | escape }}</a></p>
         {% if page.view == 'windows' %}
           <dl class="files" dir="ltr">
           {% for platform in site.data.packages %}{% if platform.id == 'windows' %}
@@ -137,25 +143,27 @@
             {% endfor %}
             <figcaption>{{ page.illustration | escape }}</figcaption>
           </figure>
-          <p>{{ page.session | escape }}</p>
+          {% assign logout_guide = local_pages | where: 'view', 'logout' | first %}
+          <p>{{ page.session | escape }} <a href="{{ logout_guide.url }}">{{ logout_guide.title | escape }}</a></p>
         {% elsif page.view == 'folders' %}
           <figure class="platform-view">
             <a class="home-shot__frame" href="/images/preview/macos/drawer.webp"><img loading="lazy" decoding="async" width="1586" height="992" src="/images/preview/macos/drawer.webp" alt="macOS · {{ ui.folders }}"></a>
             <figcaption>macOS · {{ ui.illustration }}</figcaption>
           </figure>
-        {% elsif page.view == 'accounts' or page.view == 'client' %}
+        {% elsif page.view == 'accounts' %}
+          <p class="field-check">{{ page.check | escape }}</p>
+          <figure class="platform-view">
+            <a class="home-shot__frame" href="/images/preview/mobile/drawer.webp"><img loading="lazy" decoding="async" width="910" height="1729" src="/images/preview/mobile/drawer.webp" alt="{{ page.short | escape }} · Maya ✓ · Alex · {{ ui.accounts | escape }}"></a>
+            <figcaption>{{ ui.illustration | escape }}</figcaption>
+          </figure>
+        {% elsif page.view == 'client' %}
           <figure class="chapter-view">
-            {% if page.view == 'accounts' %}
-              <a class="home-shot__frame" href="/images/preview/mobile/drawer.webp"><img loading="lazy" decoding="async" width="910" height="1729" src="/images/preview/mobile/drawer.webp" alt="{{ ui.accounts }}"></a>
-              <a class="home-shot__frame" href="/images/preview/macos/drawer.webp"><img loading="lazy" decoding="async" width="1586" height="992" src="/images/preview/macos/drawer.webp" alt="{{ ui.folders }}"></a>
-            {% else %}
-              <a class="home-shot__frame" href="/images/preview/mobile/chat.webp"><img loading="lazy" decoding="async" width="909" height="1730" src="/images/preview/mobile/chat.webp" alt="{{ t.phone }} · {{ t.chat }}"></a>
-              <a class="home-shot__frame" href="/images/preview/macos/chat.webp"><img loading="lazy" decoding="async" width="1586" height="992" src="/images/preview/macos/chat.webp" alt="macOS · {{ t.chat }}"></a>
-            {% endif %}
+            <a class="home-shot__frame" href="/images/preview/mobile/chat.webp"><img loading="lazy" decoding="async" width="909" height="1730" src="/images/preview/mobile/chat.webp" alt="{{ t.phone }} · {{ t.chat }}"></a>
+            <a class="home-shot__frame" href="/images/preview/macos/chat.webp"><img loading="lazy" decoding="async" width="1586" height="992" src="/images/preview/macos/chat.webp" alt="macOS · {{ t.chat }}"></a>
             <figcaption>{{ ui.illustration }}</figcaption>
           </figure>
         {% endif %}
-        {% if page.check and page.view != 'export' %}<p class="field-check">{{ page.check | escape }}</p>{% endif %}
+        {% if page.check and page.view != 'export' and page.view != 'accounts' %}<p class="field-check">{{ page.check | escape }}</p>{% endif %}
         {% include evidence.html %}
         {% if page.example or page.events or page.phrase %}
           <section class="worked" id="example">
@@ -205,6 +213,10 @@ attachments/42/route.pdf</code></pre>
         <aside class="chapter-tip" id="question">
           <h2>{{ page.question | escape }}</h2>
           <p>{{ page.tip | escape }}</p>
+          {% if page.view == 'accounts' %}
+            {% assign folders_guide = local_pages | where: 'view', 'folders' | first %}
+            <p><a href="{{ folders_guide.url }}">{{ folders_guide.title | escape }}</a></p>
+          {% endif %}
           {% if page.view == 'assistant' or page.view == 'summaries' or page.view == 'privacy' or page.view == 'share' %}
             <p>{{ t.aiNotice }} <a href="{{ help }}privacy.html">{{ t.privacy }}</a></p>
           {% elsif page.view == 'client' or page.view == 'compare' %}

@@ -10,7 +10,7 @@
 {% if page.view == 'download' %}
   {% assign suffix = 'download.html' %}
   {% capture title %}{{ t.get }} · Android APK, iOS, Windows, macOS{% endcapture %}
-  {% capture description %}{{ t.get }} · Google Play / APK ARM64 · iPhone / iPad (App Store) · Windows x64 (EXE, ZIP) · macOS (Apple Silicon DMG).{% endcapture %}
+  {% assign description = t.downloadLead %}
 {% elsif page.kind == 'library' %}
   {% assign suffix = site.data.routes.guides %}
   {% capture title %}{{ ui.heading }} | Navo Messenger{% endcapture %}

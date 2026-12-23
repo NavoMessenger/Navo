@@ -3,7 +3,7 @@
     <header class="home-section__header">
       {% if page.view == 'download' %}
       <h1>{{ t.get }}</h1>
-      <p>{{ t.title }}</p>
+      <p>{{ t.downloadLead | escape }}</p>
       {% elsif page.kind == "platform" %}
       <h2>{{ ui.choose }}</h2>
       {% else %}

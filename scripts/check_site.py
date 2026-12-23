@@ -103,6 +103,14 @@ def verify(site, routes):
                 assert entity["about"]["@type"] == "SoftwareApplication", path
                 assert entity["about"]["downloadUrl"] == ORIGIN + root + "download.html", path
                 assert doc.select_one(".release-info"), path
+                if view in PLATFORMS:
+                    guide = "desktop" if view in {"windows", "macos"} else "accounts"
+                    assert doc.select_one(f'.chapter a[href="{root + routes[guide]}"]'), path
+                if view in {"index", "download"}:
+                    for guide in ("accounts", "desktop"):
+                        assert doc.select_one(f'main a[href="{root + routes[guide]}"]'), path
+                if view == "download":
+                    assert doc.select_one(".home-platforms header p").get_text(strip=True) == desc, path
                 continue
             assert entity["name"] == doc.h1.get_text(strip=True), path
             if view == "guides":
@@ -124,8 +132,14 @@ def verify(site, routes):
                 if lang == "fa" and view in ("translation", "fix"):
                     assert doc.select_one(".conversation > p[lang=zh-CN]"), path
                     assert doc.select_one(".conversation details p[lang=en]"), path
+                if view == "accounts":
+                    image = doc.select_one(".platform-view img")["src"]
+                    assert "/mobile/" in image and entity["image"] == ORIGIN + image, path
+                    assert doc.select_one('meta[property="og:image"]')["content"] == entity["image"], path
+                    assert doc.select_one(".field-check").get_text(strip=True), path
                 if view == "desktop":
-                    assert len(doc.select(".switch-frames img")) == 2, path
+                    frames = [ORIGIN + img["src"] for img in doc.select(".switch-frames img")]
+                    assert len(frames) == 2 and entity["image"] == frames, path
                 if view == "share":
                     assert ORIGIN + doc.select_one(".share-preview img")["src"] == entity["image"], path
                 if view == "export":
@@ -141,7 +155,12 @@ def verify(site, routes):
                     assert len(doc.select(".platform-matrix tbody tr")) == 3, path
                 assert entity["articleSection"] in [n.get_text(strip=True) for n in doc.select(".chapters strong")], path
                 related_guides.update(a["href"] for a in doc.select(".related a"))
-                if view in scenarios:
+                if view in {"accounts", "desktop"}:
+                    other, context = ("desktop", "folders") if view == "accounts" else ("accounts", "logout")
+                    assert doc.select_one(f'.related a[href="{root + routes[other]}"]'), path
+                    assert doc.select_one(f'.chapter p a[href="{root + routes[context]}"]'), path
+                    assert doc.select_one("article header p").get_text(strip=True) == desc, path
+                if view in scenarios | {"accounts", "desktop"}:
                     assert doc.select_one("#example details summary").get_text(strip=True), path
                     assert doc.select_one("#example details p").get_text(strip=True), path
                     assert entity["headline"] == doc.h1.get_text(strip=True), path

@@ -17,7 +17,9 @@
   {% assign social_image = '/images/guides/share-' | append: page.lang | append: '.png' %}
 {% elsif page.view == 'desktop' %}
   {% assign social_image = '/images/guides/account-2.png' %}
-{% elsif page.view == 'folders' or page.view == 'accounts' %}
+{% elsif page.view == 'accounts' %}
+  {% assign social_image = '/images/preview/mobile/drawer.webp' %}
+{% elsif page.view == 'folders' %}
   {% assign social_image = '/images/preview/macos/drawer.webp' %}
 {% endif %}
 <meta property="og:image" content="{{ social_image | absolute_url }}">
